@@ -47,7 +47,7 @@ async function expand(page) {
   for (let i = 0; i < 4; i++) {
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight)).catch(() => {});
     await page.waitForTimeout(700);
-    const btn = page.locator('button, a').filter({ hasText: /^\s*(load more|show more|view more|see more|more jobs|next)\s*$/i }).first();
+    const btn = page.locator('button, a').filter({ hasText: /^\s*(load more|show more|show more results|view more|see more|more jobs|next)\s*$/i }).first();
     if (await btn.count().catch(() => 0)) { await btn.click({ timeout: 2000 }).catch(() => {}); await page.waitForTimeout(1200); } else if (i > 0) break;
   }
 }
@@ -88,7 +88,53 @@ async function portalLinks(page, here) {
   return out.slice(0, 2);
 }
 
-async function scanOne(browser, c) {
+
+// ---- Oracle HCM direct search (reads Oracle's own job list, no clicking, newest first, real posted dates) ----
+const ORACLE_KEYWORDS = ['learning', 'talent', 'training', 'development', 'organization', 'organisation', 'capability', 'instructional', 'leadership', 'succession', 'human resources', 'hr business partner'];
+const UAE_LOC = /(united arab emirates|\buae\b|dubai|abu dhabi|sharjah|ajman|al ain|ras al khaimah|fujairah|umm al quwain|al dhafra)/i;
+const MAX_AGE_DAYS = 21;
+function oraclePortal(u) {
+  const m = String(u || '').match(/^(https?:\/\/[^/]*oraclecloud[^/]*)\/hcmUI\/CandidateExperience\/[a-z-]+\/sites\/([^/?#]+)/i);
+  return m ? { origin: m[1], site: m[2] } : null;
+}
+async function oracleFetch(url) {
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const r = await fetch(url, { headers: { Accept: 'application/json', 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124 Safari/537.36' }, signal: AbortSignal.timeout(25000) });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return await r.json();
+    } catch (e) { if (attempt) throw e; await new Promise((res) => setTimeout(res, 1500)); }
+  }
+}
+async function oracleSearch({ origin, site }) {
+  const found = new Map();
+  const cutoff = Date.now() - MAX_AGE_DAYS * 86400000;
+  for (const kw of ORACLE_KEYWORDS) {
+    let offset = 0, total = 1;
+    while (offset < total && offset < 150) {
+      const url = `${origin}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=${encodeURIComponent(site)},limit=50,offset=${offset},sortBy=POSTING_DATES_DESC,keyword=${encodeURIComponent('"' + kw + '"')}`;
+      const j = await oracleFetch(url);
+      const it = (j.items || [])[0] || {};
+      total = Number(it.TotalJobsCount || 0);
+      const list = it.requisitionList || [];
+      for (const r of list) {
+        const posted = r.PostedDate ? Date.parse(r.PostedDate) : NaN;
+        if (!(posted >= cutoff)) continue;                       // too old or no date: skip
+        const loc = r.PrimaryLocation || '';
+        if (!(r.PrimaryLocationCountry === 'AE' || UAE_LOC.test(loc))) continue; // UAE only
+        const title = String(r.Title || '').replace(/\s+/g, ' ').trim();
+        if (!ROLE.test(title) || NOISE.test(title)) continue;
+        const href = `${origin}/hcmUI/CandidateExperience/en/sites/${site}/job/${r.Id}`;
+        found.set(href, { text: title, href, context: `Posted ${r.PostedDate} | ${loc} | Oracle API` });
+      }
+      if (!list.length) break;
+      offset += 50;
+    }
+  }
+  return [...found.values()];
+}
+
+async function scanBrowser(browser, c) {
   const ctx = await browser.newContext({ userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36', locale: 'en-US' });
   const page = await ctx.newPage();
   const t0 = Date.now();
@@ -126,6 +172,21 @@ async function scanOne(browser, c) {
   } finally {
     await ctx.close();
   }
+}
+
+async function scanOne(browser, c) {
+  const b = await scanBrowser(browser, c);
+  const portals = new Map();
+  for (const u of [c.url, (b.note.match(/portal: (\S+)/) || [])[1]]) { const p = oraclePortal(u); if (p) portals.set(p.origin + '|' + p.site, p); }
+  let api = [], apiNote = '', apiOk = false;
+  for (const p of portals.values()) {
+    try { const f = await oracleSearch(p); api.push(...f); apiOk = true; apiNote += ` oracle-api:${p.site}=${f.length}`; }
+    catch (e) { apiNote += ` oracle-api-failed:${String(e.message).slice(0, 40)}`; }
+  }
+  const seen = new Set();
+  const found = [...api, ...b.found].filter((f) => (seen.has(f.href) ? false : seen.add(f.href)));
+  const status = (b.status === 'ok' || apiOk) ? 'ok' : 'failed';
+  return { status, matches: found.length, note: (b.note + apiNote).trim().slice(0, 240), found };
 }
 
 const browser = await chromium.launch();
