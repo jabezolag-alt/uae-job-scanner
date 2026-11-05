@@ -7,7 +7,7 @@ import { chromium } from 'playwright';
 
 const CONCURRENCY = Number(process.env.CONCURRENCY || 10);
 const PAGE_TIMEOUT = 30000;
-const TOPIC = /\b(l\s?&\s?d|learning|talent|training|trainer|organi[sz]ation(al)? development|people development|capability|instructional|e-?learning|leadership development|succession|hr business partner|hrbp|development)\b/i;
+const TOPIC = /\b(l\s?&\s?d|learning|talent|training|trainer|organi[sz]ation(al)? development|people development|capability|instructional|e-?learning|leadership development|succession|hr business partner|hrbp|learning experience|culture (and|&) engagement|development)\b/i;
 const TITLE = /\b(manager|specialist|executive|officer|lead|head|director|partner|coordinator|supervisor|advisor|adviser|consultant|designer|facilitator|trainer|analyst|assistant|vice president|vp|avp|senior|junior|associate|business partner|generalist)\b/i;
 const NOT_JOB = /(talent community|talent network|talent pool|talent pipeline|talent programs?|early (talent|career)|(our|group|company'?s|ethics|learning|inclusive|the \\w+) culture|culture (and|&) (values|diversity|inclusion)|talent acquisition|our values|join our|privacy|policy|academy|lms portal|learning hub|lifelong|digital learning|corporate training|personal training|training institute|certification|fitness|school for life|webinar|podcast|emiratis?ation|national talent community|career fair|graduate|internship|apprentice)/i;
 const ROLE = { test: (t) => TOPIC.test(t) && TITLE.test(t) && !NOT_JOB.test(t) };
@@ -34,7 +34,7 @@ const jobIdFrom = (u) => (u.match(/(\d{3,})(?!.*\d{3,})/) || [])[1] || '';
 const ATS = /(myworkdayjobs|oraclecloud|successfactors|taleo|lever\.co|greenhouse\.io|workable\.com|smartrecruiters|icims|eightfold|recruitee|teamtailor|jobvite|bamboohr|ultipro|peoplestrong|pageuppeople|cornerstone|zohorecruit|breezy)/i;
 const JOBLINK = /(view (all )?(jobs|vacancies|openings)|search (for )?jobs|current (openings|vacancies|opportunities)|job (openings|search|opportunities)|open (positions|roles|vacancies)|browse jobs|see (all )?(jobs|roles)|explore (jobs|roles|opportunities)|careers?|vacancies|join us)/i;
 const SOCIAL = /(linkedin|facebook|instagram|twitter|x\.com|youtube|tiktok|mailto:|tel:|javascript:|\.pdf$)/i;
-const KEYWORDS = ['learning', 'talent', 'training'];
+const KEYWORDS = ['learning', 'talent', 'training', 'culture and engagement'];
 const DEADLINE = 75000; // max ms of deep work per company
 
 async function settle(page) {
@@ -90,7 +90,7 @@ async function portalLinks(page, here) {
 
 
 // ---- Oracle HCM direct search (reads Oracle's own job list, no clicking, newest first, real posted dates) ----
-const ORACLE_KEYWORDS = ['learning', 'talent', 'training', 'development', 'organization', 'organisation', 'capability', 'instructional', 'leadership', 'succession', 'human resources', 'hr business partner'];
+const ORACLE_KEYWORDS = ['learning', 'talent', 'training', 'development', 'organization', 'organisation', 'capability', 'instructional', 'leadership', 'succession', 'human resources', 'hr business partner', 'learning experience', 'culture and engagement', 'culture & engagement'];
 const UAE_LOC = /(united arab emirates|\buae\b|dubai|abu dhabi|sharjah|ajman|al ain|ras al khaimah|fujairah|umm al quwain|al dhafra)/i;
 const MAX_AGE_DAYS = 21;
 function oraclePortal(u) {
