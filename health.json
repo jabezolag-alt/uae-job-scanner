@@ -1,0 +1,312 @@
+{
+ "generated": "2026-12-03T18:43:44.606Z",
+ "scan_by_day": [
+  {
+   "d": "2026-12-03T00:00:00.000Z",
+   "total": 1085,
+   "ok": 905,
+   "failed": 180
+  }
+ ],
+ "last_scan": [
+  {
+   "max": "2026-12-03T17:34:43.197Z"
+  }
+ ],
+ "unreviewed": [
+  {
+   "n": 1015
+  }
+ ],
+ "candidates_by_day": [
+  {
+   "d": "2026-12-03T00:00:00.000Z",
+   "n": 91
+  },
+  {
+   "d": "2026-12-02T00:00:00.000Z",
+   "n": 45
+  },
+  {
+   "d": "2026-12-01T00:00:00.000Z",
+   "n": 70
+  },
+  {
+   "d": "2026-11-30T00:00:00.000Z",
+   "n": 76
+  },
+  {
+   "d": "2026-11-29T00:00:00.000Z",
+   "n": 37
+  },
+  {
+   "d": "2026-11-28T00:00:00.000Z",
+   "n": 29
+  },
+  {
+   "d": "2026-11-27T00:00:00.000Z",
+   "n": 67
+  },
+  {
+   "d": "2026-11-26T00:00:00.000Z",
+   "n": 58
+  },
+  {
+   "d": "2026-11-25T00:00:00.000Z",
+   "n": 94
+  },
+  {
+   "d": "2026-11-24T00:00:00.000Z",
+   "n": 92
+  },
+  {
+   "d": "2026-11-23T00:00:00.000Z",
+   "n": 55
+  },
+  {
+   "d": "2026-11-22T00:00:00.000Z",
+   "n": 23
+  },
+  {
+   "d": "2026-11-21T00:00:00.000Z",
+   "n": 77
+  },
+  {
+   "d": "2026-11-20T00:00:00.000Z",
+   "n": 106
+  }
+ ],
+ "reviewed_old_unreviewed": [
+  {
+   "oldest_unreviewed": "2026-11-18T14:50:32.881Z"
+  }
+ ],
+ "seen_jobs_by_status": [
+  {
+   "status": "skipped",
+   "n": 3153
+  },
+  {
+   "status": "active",
+   "n": 38
+  },
+  {
+   "status": "new",
+   "n": 7
+  }
+ ],
+ "recent_active": [
+  {
+   "company_name": "Aldar Properties",
+   "job_title": "Vice President - Organization Development",
+   "posted_date": null
+  },
+  {
+   "company_name": "Amazon UAE",
+   "job_title": "Instructional Designer, MEATR FC Learning",
+   "posted_date": null
+  },
+  {
+   "company_name": "American Hospital Dubai",
+   "job_title": "Front Office Training Manager",
+   "posted_date": null
+  },
+  {
+   "company_name": "Apparel Group",
+   "job_title": "Assistant Manager - L&D",
+   "posted_date": null
+  },
+  {
+   "company_name": "Apparel Group",
+   "job_title": "Manager - L&D",
+   "posted_date": null
+  },
+  {
+   "company_name": "Apparel Group",
+   "job_title": "Area Brand Trainer",
+   "posted_date": "2026-11-03T00:00:00.000Z"
+  },
+  {
+   "company_name": "Apparel Group",
+   "job_title": "Senior Executive - L&D",
+   "posted_date": null
+  },
+  {
+   "company_name": "Atlantis, The Palm",
+   "job_title": "Cluster Manager, Learning & Development",
+   "posted_date": null
+  },
+  {
+   "company_name": "Bybit",
+   "job_title": "Senior Learning & Development Director",
+   "posted_date": "2026-11-05T00:00:00.000Z"
+  },
+  {
+   "company_name": "Chalhoub Group",
+   "job_title": "Trainer - Temporary Contract",
+   "posted_date": "2026-11-16T00:00:00.000Z"
+  },
+  {
+   "company_name": "First Abu Dhabi Bank (FAB)",
+   "job_title": "AVP, HR Business Partner (Emiratized Role)",
+   "posted_date": "2026-10-28T00:00:00.000Z"
+  },
+  {
+   "company_name": "Hyatt Hotels (UAE)",
+   "job_title": "HR & Learning Officer",
+   "posted_date": "2026-10-20T00:00:00.000Z"
+  },
+  {
+   "company_name": "Hyatt UAE",
+   "job_title": "HR & Learning Officer",
+   "posted_date": "2026-10-21T00:00:00.000Z"
+  },
+  {
+   "company_name": "IHG Hotels & Resorts UAE",
+   "job_title": "Training Manager - Holiday Inn & Suites Dubai Science Park",
+   "posted_date": null
+  },
+  {
+   "company_name": "Marriott International UAE",
+   "job_title": "Assistant Manager - L&D and Quality",
+   "posted_date": "2026-11-06T00:00:00.000Z"
+  },
+  {
+   "company_name": "Miral",
+   "job_title": "Talent Development Lead",
+   "posted_date": null
+  },
+  {
+   "company_name": "Miral",
+   "job_title": "Technical Training Senior Manager",
+   "posted_date": null
+  },
+  {
+   "company_name": "NMC Healthcare",
+   "job_title": "Associate Vice President - Learning and Development",
+   "posted_date": null
+  },
+  {
+   "company_name": "NMDC Group",
+   "job_title": "SR CAPABILITY DEVELOPMENT & CULTURE OFFICER",
+   "posted_date": null
+  },
+  {
+   "company_name": "NMDC Group",
+   "job_title": "SR CAPABILITY DEVELOPMENT & CULTURE OFFICER",
+   "posted_date": "2026-11-17T00:00:00.000Z"
+  },
+  {
+   "company_name": "NMDC Group",
+   "job_title": "CAPABILITY DEVELOPMENT & CULTURE OFFICER",
+   "posted_date": null
+  },
+  {
+   "company_name": "PureHealth Group / TalentOne",
+   "job_title": "Specialist — Learning & Development",
+   "posted_date": "2026-10-27T00:00:00.000Z"
+  },
+  {
+   "company_name": "Rixos Hotels",
+   "job_title": "Manager Learning and Development",
+   "posted_date": "2026-11-15T00:00:00.000Z"
+  },
+  {
+   "company_name": "Roads & Transport Authority (RTA)",
+   "job_title": "Chief Specialist - Talent Development Center",
+   "posted_date": "2026-10-20T00:00:00.000Z"
+  },
+  {
+   "company_name": "Roads & Transport Authority (RTA)",
+   "job_title": "Senior Officer- Talent Development Center",
+   "posted_date": "2026-11-15T00:00:00.000Z"
+  },
+  {
+   "company_name": "Roads & Transport Authority (RTA)",
+   "job_title": "Specialist- Talent Development Center",
+   "posted_date": "2026-10-23T00:00:00.000Z"
+  },
+  {
+   "company_name": "Roads & Transport Authority (RTA)",
+   "job_title": "Senior Manager - Talent Development Center",
+   "posted_date": "2026-10-28T00:00:00.000Z"
+  },
+  {
+   "company_name": "Roads & Transport Authority (RTA)",
+   "job_title": "Senior Team Leader - Evaluation and Individual Performance- Talent Development Center",
+   "posted_date": "2026-10-28T00:00:00.000Z"
+  },
+  {
+   "company_name": "SEHA (Abu Dhabi Health Services)",
+   "job_title": "Learning and Development Specialist-AHS-Human Resource(Sec)",
+   "posted_date": "2026-11-04T00:00:00.000Z"
+  },
+  {
+   "company_name": "Shangri-La Group",
+   "job_title": "Learning, Development, and Service Excellence Supervisor",
+   "posted_date": null
+  }
+ ],
+ "fail_notes": [
+  {
+   "note": "HTTP 403",
+   "n": 66
+  },
+  {
+   "note": "HTTP 404",
+   "n": 25
+  },
+  {
+   "note": "page.goto: Timeout 30000ms exceeded.\nCal",
+   "n": 22
+  },
+  {
+   "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
+   "n": 15
+  },
+  {
+   "note": "HTTP 429",
+   "n": 9
+  },
+  {
+   "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
+   "n": 9
+  },
+  {
+   "note": "page empty or blocked",
+   "n": 8
+  },
+  {
+   "note": "page.evaluate: Execution context was des",
+   "n": 5
+  },
+  {
+   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
+   "n": 5
+  },
+  {
+   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
+   "n": 4
+  },
+  {
+   "note": "HTTP 503",
+   "n": 2
+  },
+  {
+   "note": "HTTP 500",
+   "n": 2
+  },
+  {
+   "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
+   "n": 2
+  },
+  {
+   "note": "HTTP 521",
+   "n": 1
+  },
+  {
+   "note": "HTTP 401",
+   "n": 1
+  }
+ ]
+}
