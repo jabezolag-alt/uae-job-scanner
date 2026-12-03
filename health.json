@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T18:44:24.626Z",
+ "generated": "2026-12-03T18:49:45.036Z",
  "scan_by_day": [
   {
    "d": "2026-12-03T00:00:00.000Z",
@@ -15,7 +15,7 @@
  ],
  "unreviewed": [
   {
-   "n": 1015
+   "n": 167
   }
  ],
  "candidates_by_day": [
@@ -78,13 +78,13 @@
  ],
  "reviewed_old_unreviewed": [
   {
-   "oldest_unreviewed": "2026-11-18T14:50:32.881Z"
+   "oldest_unreviewed": "2026-11-18T15:03:55.418Z"
   }
  ],
  "seen_jobs_by_status": [
   {
    "status": "skipped",
-   "n": 3153
+   "n": 4000
   },
   {
    "status": "active",
