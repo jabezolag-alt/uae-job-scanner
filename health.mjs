@@ -14,7 +14,6 @@ const out = {
   recent_active: await q("select company_name, job_title, posted_date from seen_jobs where status='active' order by 1 limit 30").catch(()=>[]),
   fail_notes: await q("select left(note,40) note, count(*)::int n from scan_status where status='failed' and scanned_at > now()-interval '2 days' group by 1 order by 2 desc limit 15"),
 };
-fs.writeFileSync('candidates.json', JSON.stringify(await q("select fingerprint, company_id, company_name, title, url, left(context,160) ctx, found_at::date d from scan_candidates where reviewed=false order by found_at desc")));
 fs.writeFileSync('health.json', JSON.stringify(out, null, 1));
 await c.end();
 console.log('ok');

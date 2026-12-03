@@ -13,6 +13,24 @@ const NOT_JOB = /(talent community|talent network|talent pool|talent pipeline|ta
 const ROLE = { test: (t) => TOPIC.test(t) && TITLE.test(t) && !NOT_JOB.test(t) };
 const NOISE = /^(learn more|read more|apply now|view all|see all|search|home|careers?|jobs?|sign in|log ?in|menu|skip to|cookie|privacy|terms|about|contact)$/i;
 
+
+// Extra junk filter: keep only roles that could be a UAE L&D / people job.
+const BAD = /(business development|applications? development|software development|sales|recruit|acquisition|developer|engineer|talent partner|real estate development|product development|sourcing|new business|\baccount\b|\bdata\b|cloud|analyst|nurse|teacher|clinical|trainee|\bintern\b|machine learning|support assistant|instructional assistant|trainer cup|athletic|simulation|customer trainer|injector|capability support|delivery capability|racing|technical lead|\bplanner\b)/i;
+const NONUAE = /\b(US|USA|India|Brazil|Germany|Spain|Iberia|France|Poland|Mexico|China|Singapore|Canada|UK|London|Texas|VA|AUS|QLD|Hyderabad|Bangalore|Pune|Mumbai|Manila|Egypt|Cairo|Saudi|Riyadh|Qatar|Doha|Kuwait|Bahrain|Oman|Jordan|Pakistan|Nigeria|Kenya|South Africa|Vietnam|Ireland|Dublin|Turkiye|Türkiye|Istanbul|Kuala Lumpur|Malaysia|Costa Rica|Sao Paulo|LATAM|Netherlands|Sweden|Slovakia|Bucharest|Sofia|Buenos Aires|Argentina|Indiana|Florida|California|Ohio|Georgia|Noida|Broadbeach|m\/w\/d|H\/F)\b/i;
+const UAEWORD = /(uae|dubai|abu dhabi|sharjah|ajman|emirates|ras al|fujairah|al ain|united arab)/i;
+function isJunk(c, f) {
+  const t = f.text || '';
+  const all = `${t} ${f.context || ''} ${f.href || ''}`;
+  if (BAD.test(t)) return true;
+  if (NONUAE.test(all) && !UAEWORD.test(all)) return true;
+  const m = t.match(/\s+at\s+([A-Z][\w&'’. -]+)$/);
+  if (m) {
+    const first = c.name.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(' ').filter((w) => w.length > 2)[0] || '';
+    if (!m[1].toLowerCase().includes(first)) return true; // job list of another company
+  }
+  return false;
+}
+
 let companies = JSON.parse(fs.readFileSync('companies.json', 'utf8'));
 // test mode: if scan-only.txt lists company ids, scan just those
 if (fs.existsSync('scan-only.txt')) { const only = fs.readFileSync('scan-only.txt', 'utf8').split(/[\s,]+/).filter(Boolean); if (only.length) companies = companies.filter((c) => only.includes(c.id)); }
@@ -198,6 +216,7 @@ async function worker() {
     const r = await scanOne(browser, c);
     r.status === 'ok' ? ok++ : failed++;
     for (const f of r.found) {
+      if (isJunk(c, f)) continue;
       const words = f.text.toLowerCase().match(/[a-z0-9]+/g).slice(0, 4).join('-');
       const fp = [slug(c.id), words, jobIdFrom(f.href)].filter(Boolean).join('-').slice(0, 190);
       const res = await db.query(
