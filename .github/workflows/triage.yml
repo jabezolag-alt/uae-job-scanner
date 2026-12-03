@@ -1,0 +1,16 @@
+name: Triage backlog
+on:
+  push:
+    paths: ['run-triage.txt']
+  workflow_dispatch:
+jobs:
+  triage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install pg --no-save
+      - run: node triage.mjs
+        env:
+          NEON_DATABASE_URL: ${{ secrets.NEON_DATABASE_URL }}
