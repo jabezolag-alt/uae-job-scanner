@@ -193,7 +193,13 @@ async function scanBrowser(browser, c) {
 }
 
 async function scanOne(browser, c) {
-  const b = await scanBrowser(browser, c);
+  let b = await scanBrowser(browser, c);
+  // one polite retry for temporary problems only (slow page, rate limit, server error)
+  if (b.status !== 'ok' && /HTTP (429|500|502|503|521)|Timeout|HTTP2|Execution context/.test(b.note)) {
+    await new Promise((r) => setTimeout(r, 5000));
+    const b2 = await scanBrowser(browser, c);
+    if (b2.status === 'ok' || b2.found.length > b.found.length) b = b2;
+  }
   const portals = new Map();
   for (const u of [c.url, (b.note.match(/portal: (\S+)/) || [])[1]]) { const p = oraclePortal(u); if (p) portals.set(p.origin + '|' + p.site, p); }
   let api = [], apiNote = '', apiOk = false;
