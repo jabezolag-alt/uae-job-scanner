@@ -1,24 +1,34 @@
 {
- "generated": "2026-12-03T19:12:43.799Z",
+ "generated": "2026-12-04T05:57:31.299Z",
  "scan_by_day": [
   {
+   "d": "2026-12-04T00:00:00.000Z",
+   "total": 830,
+   "ok": 712,
+   "failed": 118
+  },
+  {
    "d": "2026-12-03T00:00:00.000Z",
-   "total": 1085,
-   "ok": 908,
-   "failed": 177
+   "total": 255,
+   "ok": 201,
+   "failed": 54
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-03T19:12:38.908Z"
+   "max": "2026-12-04T05:57:29.246Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 167
+   "n": 174
   }
  ],
  "candidates_by_day": [
+  {
+   "d": "2026-12-04T00:00:00.000Z",
+   "n": 7
+  },
   {
    "d": "2026-12-03T00:00:00.000Z",
    "n": 91
@@ -70,10 +80,6 @@
   {
    "d": "2026-11-21T00:00:00.000Z",
    "n": 77
-  },
-  {
-   "d": "2026-11-20T00:00:00.000Z",
-   "n": 106
   }
  ],
  "reviewed_old_unreviewed": [
@@ -297,12 +303,6 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://w"
   },
   {
-   "company_id": "b-braun",
-   "company_name": "B. Braun",
-   "url": "https://www.bbraun.com/en/career/your-opportunities/work-and-career.html",
-   "note": "HTTP 404"
-  },
-  {
    "company_id": "bin-hendi-group",
    "company_name": "Bin Hendi Group",
    "url": "https://www.binhendi.com",
@@ -513,6 +513,12 @@
    "note": "HTTP 404"
   },
   {
+   "company_id": "sharjah-department-of-human-resources",
+   "company_name": "Sharjah Department of Human Resources",
+   "url": "https://dhr.gov.ae",
+   "note": "HTTP 404"
+  },
+  {
    "company_id": "sharjah-museums-authority",
    "company_name": "Sharjah Museums Authority",
    "url": "https://www.sma.shj.ae",
@@ -543,12 +549,6 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://t"
   },
   {
-   "company_id": "trojan-holding",
-   "company_name": "Trojan Holding",
-   "url": "https://www.trojan.ae/careers",
-   "note": "HTTP 404"
-  },
-  {
    "company_id": "dnata",
    "company_name": "dnata",
    "url": "https://careers-dnata.icims.com/jobs/search?pr=1",
@@ -565,6 +565,11 @@
    "company_id": "ajmal-perfumes",
    "company_name": "Ajmal Perfumes",
    "note": "page empty or blocked"
+  },
+  {
+   "company_id": "alshaya-group",
+   "company_name": "Alshaya Group",
+   "note": "HTTP 403"
   },
   {
    "company_id": "alvarez-and-marsal",
@@ -764,11 +769,16 @@
   {
    "company_id": "jotun-uae",
    "company_name": "Jotun UAE",
-   "note": "HTTP 429"
+   "note": "page empty or blocked"
   },
   {
    "company_id": "jumeirah-golf-estates",
    "company_name": "Jumeirah Golf Estates",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "kezad",
+   "company_name": "KEZAD",
    "note": "HTTP 403"
   },
   {
@@ -937,11 +947,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "svitzer",
-   "company_name": "Svitzer",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "tuv-sud-middle-east",
    "company_name": "TUV SUD Middle East",
    "note": "HTTP 403"
@@ -980,23 +985,19 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 67
+   "n": 69
   },
   {
    "note": "HTTP 404",
-   "n": 25
+   "n": 24
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 21
+   "n": 18
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
    "n": 15
-  },
-  {
-   "note": "HTTP 429",
-   "n": 9
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
@@ -1004,7 +1005,11 @@
   },
   {
    "note": "page empty or blocked",
-   "n": 8
+   "n": 9
+  },
+  {
+   "note": "HTTP 429",
+   "n": 7
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
@@ -1015,27 +1020,27 @@
    "n": 4
   },
   {
-   "note": "page.evaluate: Execution context was des",
-   "n": 3
+   "note": "HTTP 503",
+   "n": 2
   },
   {
    "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
    "n": 2
   },
   {
-   "note": "HTTP 503",
+   "note": "HTTP 500",
    "n": 2
   },
   {
+   "note": "page.evaluate: Execution context was des",
+   "n": 2
+  },
+  {
+   "note": "page.goto: net::ERR_CONNECTION_RESET at ",
+   "n": 1
+  },
+  {
    "note": "HTTP 521",
-   "n": 1
-  },
-  {
-   "note": "HTTP 401",
-   "n": 1
-  },
-  {
-   "note": "HTTP 500",
    "n": 1
   }
  ]
