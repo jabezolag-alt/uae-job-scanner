@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-04T19:01:59.080Z",
+ "generated": "2026-12-04T23:06:27.621Z",
  "scan_by_day": [
   {
    "d": "2026-12-04T00:00:00.000Z",
    "total": 1085,
-   "ok": 918,
-   "failed": 167
+   "ok": 909,
+   "failed": 176
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-04T19:01:57.488Z"
+   "max": "2026-12-04T23:06:25.913Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 185
+   "n": 189
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-04T00:00:00.000Z",
-   "n": 18
+   "n": 22
   },
   {
    "d": "2026-12-03T00:00:00.000Z",
@@ -306,12 +306,6 @@
    "company_id": "conares",
    "company_name": "Conares",
    "url": "https://www.conares.com/careers",
-   "note": "HTTP 404"
-  },
-  {
-   "company_id": "danube-properties",
-   "company_name": "Danube Properties",
-   "url": "https://www.danubeproperties.com/careers",
    "note": "HTTP 404"
   },
   {
@@ -612,6 +606,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "british-university-in-dubai-buid",
+   "company_name": "British University in Dubai (BUiD)",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "cma-cgm",
    "company_name": "CMA CGM",
    "note": "HTTP 403"
@@ -697,24 +696,19 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "ericsson-uae",
+   "company_name": "Ericsson UAE",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "g4s-uae",
    "company_name": "G4S UAE",
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gate-gourmet-uae",
-   "company_name": "Gate Gourmet UAE",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "gilead-sciences",
    "company_name": "Gilead Sciences",
-   "note": "page empty or blocked"
-  },
-  {
-   "company_id": "gold-s-gym-uae",
-   "company_name": "Gold's Gym UAE",
-   "note": "HTTP 403"
+   "note": "HTTP 429"
   },
   {
    "company_id": "gulf-extrusions",
@@ -762,6 +756,11 @@
    "note": "HTTP 429"
   },
   {
+   "company_id": "jotun-uae",
+   "company_name": "Jotun UAE",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "jumeirah-golf-estates",
    "company_name": "Jumeirah Golf Estates",
    "note": "HTTP 403"
@@ -770,11 +769,6 @@
    "company_id": "kezad",
    "company_name": "KEZAD",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "kone-middle-east",
-   "company_name": "KONE Middle East",
-   "note": "HTTP 429"
   },
   {
    "company_id": "khansaheb-civil-engineering",
@@ -810,11 +804,6 @@
    "company_id": "mohammed-bin-rashid-al-maktoum-global-initiatives",
    "company_name": "Mohammed bin Rashid Al Maktoum Global Initiatives",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "nov",
-   "company_name": "NOV",
-   "note": "HTTP 429"
   },
   {
    "company_id": "nakheel",
@@ -862,6 +851,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "rtx-raytheon",
+   "company_name": "RTX (Raytheon)",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "rasasi-perfumes",
    "company_name": "Rasasi Perfumes",
    "note": "page empty or blocked"
@@ -870,6 +864,11 @@
    "company_id": "rockwell-automation",
    "company_name": "Rockwell Automation",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "smec",
+   "company_name": "SMEC",
+   "note": "HTTP 429"
   },
   {
    "company_id": "starzplay",
@@ -952,6 +951,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "thomson-reuters-middle-east",
+   "company_name": "Thomson Reuters Middle East",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "thuraya",
    "company_name": "Thuraya",
    "note": "HTTP 403"
@@ -985,15 +989,15 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 68
+   "n": 70
   },
   {
    "note": "HTTP 404",
-   "n": 23
+   "n": 22
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 17
+   "n": 18
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
@@ -1001,15 +1005,15 @@
   },
   {
    "note": "HTTP 429",
-   "n": 9
+   "n": 10
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
-   "n": 8
+   "n": 9
   },
   {
    "note": "page empty or blocked",
-   "n": 8
+   "n": 7
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
@@ -1024,23 +1028,23 @@
    "n": 3
   },
   {
-   "note": "HTTP 503",
-   "n": 3
+   "note": "HTTP 503 oracle-api-failed:HTTP 503",
+   "n": 2
   },
   {
-   "note": "HTTP 471",
-   "n": 1
+   "note": "HTTP 500",
+   "n": 2
+  },
+  {
+   "note": "page.evaluate: Execution context was des",
+   "n": 2
+  },
+  {
+   "note": "HTTP 503",
+   "n": 2
   },
   {
    "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
-   "n": 1
-  },
-  {
-   "note": "HTTP 401",
-   "n": 1
-  },
-  {
-   "note": "HTTP 521",
    "n": 1
   }
  ]
