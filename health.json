@@ -1,24 +1,28 @@
 {
- "generated": "2026-12-04T23:06:27.621Z",
+ "generated": "2026-12-05T14:10:30.156Z",
  "scan_by_day": [
   {
-   "d": "2026-12-04T00:00:00.000Z",
+   "d": "2026-12-05T00:00:00.000Z",
    "total": 1085,
-   "ok": 909,
-   "failed": 176
+   "ok": 915,
+   "failed": 170
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-04T23:06:25.913Z"
+   "max": "2026-12-05T14:10:28.417Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 189
+   "n": 191
   }
  ],
  "candidates_by_day": [
+  {
+   "d": "2026-12-05T00:00:00.000Z",
+   "n": 2
+  },
   {
    "d": "2026-12-04T00:00:00.000Z",
    "n": 22
@@ -70,10 +74,6 @@
   {
    "d": "2026-11-22T00:00:00.000Z",
    "n": 23
-  },
-  {
-   "d": "2026-11-21T00:00:00.000Z",
-   "n": 77
   }
  ],
  "reviewed_old_unreviewed": [
@@ -297,10 +297,10 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://w"
   },
   {
-   "company_id": "bin-hendi-group",
-   "company_name": "Bin Hendi Group",
-   "url": "https://www.binhendi.com",
-   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht"
+   "company_id": "atlas-copco",
+   "company_name": "Atlas Copco",
+   "url": "http://www.atlascopcogroup.com/en/careers",
+   "note": "HTTP 404"
   },
   {
    "company_id": "conares",
@@ -561,8 +561,18 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "alshaya-group",
+   "company_name": "Alshaya Group",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "alvarez-and-marsal",
    "company_name": "Alvarez & Marsal",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "american-school-of-dubai",
+   "company_name": "American School of Dubai",
    "note": "HTTP 403"
   },
   {
@@ -589,11 +599,6 @@
    "company_id": "big-bus-tours",
    "company_name": "Big Bus Tours",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "biogen",
-   "company_name": "Biogen",
-   "note": "HTTP 429"
   },
   {
    "company_id": "boehringer-ingelheim",
@@ -706,9 +711,14 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gilead-sciences",
-   "company_name": "Gilead Sciences",
+   "company_id": "gate-gourmet-uae",
+   "company_name": "Gate Gourmet UAE",
    "note": "HTTP 429"
+  },
+  {
+   "company_id": "gold-s-gym-uae",
+   "company_name": "Gold's Gym UAE",
+   "note": "HTTP 403"
   },
   {
    "company_id": "gulf-extrusions",
@@ -743,6 +753,11 @@
   {
    "company_id": "infosys-uae",
    "company_name": "Infosys UAE",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "invesco",
+   "company_name": "Invesco",
    "note": "HTTP 403"
   },
   {
@@ -851,11 +866,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "rtx-raytheon",
-   "company_name": "RTX (Raytheon)",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "rasasi-perfumes",
    "company_name": "Rasasi Perfumes",
    "note": "page empty or blocked"
@@ -864,11 +874,6 @@
    "company_id": "rockwell-automation",
    "company_name": "Rockwell Automation",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "smec",
-   "company_name": "SMEC",
-   "note": "HTTP 429"
   },
   {
    "company_id": "starzplay",
@@ -961,11 +966,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "viatris",
-   "company_name": "Viatris",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "virgin-mobile-uae",
    "company_name": "Virgin Mobile UAE",
    "note": "HTTP 403"
@@ -989,23 +989,19 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 70
+   "n": 73
   },
   {
    "note": "HTTP 404",
-   "n": 22
+   "n": 23
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 18
+   "n": 17
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
    "n": 15
-  },
-  {
-   "note": "HTTP 429",
-   "n": 10
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
@@ -1016,8 +1012,12 @@
    "n": 7
   },
   {
+   "note": "HTTP 429",
+   "n": 7
+  },
+  {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
-   "n": 5
+   "n": 4
   },
   {
    "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
@@ -1028,23 +1028,23 @@
    "n": 3
   },
   {
-   "note": "HTTP 503 oracle-api-failed:HTTP 503",
-   "n": 2
-  },
-  {
-   "note": "HTTP 500",
-   "n": 2
-  },
-  {
-   "note": "page.evaluate: Execution context was des",
-   "n": 2
-  },
-  {
    "note": "HTTP 503",
    "n": 2
   },
   {
    "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
+   "n": 1
+  },
+  {
+   "note": "HTTP 521",
+   "n": 1
+  },
+  {
+   "note": "HTTP 471",
+   "n": 1
+  },
+  {
+   "note": "page.evaluate: Execution context was des",
    "n": 1
   }
  ]
