@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T14:10:30.156Z",
+ "generated": "2026-12-05T19:06:01.538Z",
  "scan_by_day": [
   {
    "d": "2026-12-05T00:00:00.000Z",
@@ -10,7 +10,7 @@
  ],
  "last_scan": [
   {
-   "max": "2026-12-05T14:10:28.417Z"
+   "max": "2026-12-05T19:05:59.633Z"
   }
  ],
  "unreviewed": [
@@ -297,10 +297,10 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://w"
   },
   {
-   "company_id": "atlas-copco",
-   "company_name": "Atlas Copco",
-   "url": "http://www.atlascopcogroup.com/en/careers",
-   "note": "HTTP 404"
+   "company_id": "bin-hendi-group",
+   "company_name": "Bin Hendi Group",
+   "url": "https://www.binhendi.com",
+   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht"
   },
   {
    "company_id": "conares",
@@ -571,11 +571,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "american-school-of-dubai",
-   "company_name": "American School of Dubai",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "bank-of-america-dubai",
    "company_name": "Bank of America (Dubai)",
    "note": "HTTP 403"
@@ -711,8 +706,8 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gate-gourmet-uae",
-   "company_name": "Gate Gourmet UAE",
+   "company_id": "gilead-sciences",
+   "company_name": "Gilead Sciences",
    "note": "HTTP 429"
   },
   {
@@ -786,6 +781,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "kone-middle-east",
+   "company_name": "KONE Middle East",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "khansaheb-civil-engineering",
    "company_name": "Khansaheb Civil Engineering",
    "note": "page empty or blocked"
@@ -798,11 +798,6 @@
   {
    "company_id": "louvre-abu-dhabi",
    "company_name": "Louvre Abu Dhabi",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "louvre-hotels-group",
-   "company_name": "Louvre Hotels Group",
    "note": "HTTP 403"
   },
   {
@@ -819,6 +814,11 @@
    "company_id": "mohammed-bin-rashid-al-maktoum-global-initiatives",
    "company_name": "Mohammed bin Rashid Al Maktoum Global Initiatives",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "nov",
+   "company_name": "NOV",
+   "note": "HTTP 429"
   },
   {
    "company_id": "nakheel",
@@ -874,6 +874,11 @@
    "company_id": "rockwell-automation",
    "company_name": "Rockwell Automation",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "smec",
+   "company_name": "SMEC",
+   "note": "HTTP 429"
   },
   {
    "company_id": "starzplay",
@@ -956,11 +961,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "thomson-reuters-middle-east",
-   "company_name": "Thomson Reuters Middle East",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "thuraya",
    "company_name": "Thuraya",
    "note": "HTTP 403"
@@ -989,11 +989,11 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 73
+   "n": 71
   },
   {
    "note": "HTTP 404",
-   "n": 23
+   "n": 22
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
@@ -1008,16 +1008,16 @@
    "n": 9
   },
   {
+   "note": "HTTP 429",
+   "n": 9
+  },
+  {
    "note": "page empty or blocked",
    "n": 7
   },
   {
-   "note": "HTTP 429",
-   "n": 7
-  },
-  {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
-   "n": 4
+   "n": 5
   },
   {
    "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
@@ -1044,7 +1044,7 @@
    "n": 1
   },
   {
-   "note": "page.evaluate: Execution context was des",
+   "note": "page.goto: net::ERR_CONNECTION_REFUSED a",
    "n": 1
   }
  ]
