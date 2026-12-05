@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-05T19:06:01.538Z",
+ "generated": "2026-12-05T22:44:34.360Z",
  "scan_by_day": [
   {
    "d": "2026-12-05T00:00:00.000Z",
    "total": 1085,
-   "ok": 915,
-   "failed": 170
+   "ok": 912,
+   "failed": 173
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-05T19:05:59.633Z"
+   "max": "2026-12-05T22:44:31.251Z"
   }
  ],
  "unreviewed": [
@@ -295,6 +295,18 @@
    "company_name": "Arabian Construction Company (ACC)",
    "url": "https://www.acc-uae.com/careers",
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://w"
+  },
+  {
+   "company_id": "atlas-copco",
+   "company_name": "Atlas Copco",
+   "url": "http://www.atlascopcogroup.com/en/careers",
+   "note": "HTTP 404"
+  },
+  {
+   "company_id": "bfl-group-brands-for-less",
+   "company_name": "BFL Group (Brands For Less)",
+   "url": "https://bflgroup.ae/careers/",
+   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht"
   },
   {
    "company_id": "bin-hendi-group",
@@ -631,6 +643,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "commercial-bank-dubai",
+   "company_name": "Commercial Bank of Dubai (CBD)",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "compass-group-middle-east",
    "company_name": "Compass Group Middle East",
    "note": "page empty or blocked"
@@ -696,11 +713,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "ericsson-uae",
-   "company_name": "Ericsson UAE",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "g4s-uae",
    "company_name": "G4S UAE",
    "note": "page empty or blocked"
@@ -751,11 +763,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "invesco",
-   "company_name": "Invesco",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "invest-bank",
    "company_name": "Invest Bank",
    "note": "HTTP 403"
@@ -798,6 +805,11 @@
   {
    "company_id": "louvre-abu-dhabi",
    "company_name": "Louvre Abu Dhabi",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "louvre-hotels-group",
+   "company_name": "Louvre Hotels Group",
    "note": "HTTP 403"
   },
   {
@@ -921,6 +933,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "shangri-la-group",
+   "company_name": "Shangri-La Group",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "sharaf-dg",
    "company_name": "Sharaf DG",
    "note": "HTTP 403"
@@ -946,11 +963,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "svitzer",
-   "company_name": "Svitzer",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "tuv-sud-middle-east",
    "company_name": "TUV SUD Middle East",
    "note": "HTTP 403"
@@ -964,6 +976,11 @@
    "company_id": "thuraya",
    "company_name": "Thuraya",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "viatris",
+   "company_name": "Viatris",
+   "note": "HTTP 429"
   },
   {
    "company_id": "virgin-mobile-uae",
@@ -989,11 +1006,11 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 71
+   "n": 72
   },
   {
    "note": "HTTP 404",
-   "n": 22
+   "n": 23
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
@@ -1017,7 +1034,7 @@
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
-   "n": 5
+   "n": 6
   },
   {
    "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
