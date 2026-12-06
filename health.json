@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:55:37.509Z",
+ "generated": "2026-12-06T22:38:31.708Z",
  "scan_by_day": [
   {
    "d": "2026-12-06T00:00:00.000Z",
@@ -10,7 +10,7 @@
  ],
  "last_scan": [
   {
-   "max": "2026-12-06T18:55:35.880Z"
+   "max": "2026-12-06T22:38:28.157Z"
   }
  ],
  "unreviewed": [
@@ -297,12 +297,6 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://w"
   },
   {
-   "company_id": "bfl-group-brands-for-less",
-   "company_name": "BFL Group (Brands For Less)",
-   "url": "https://bflgroup.ae/careers/",
-   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht"
-  },
-  {
    "company_id": "bin-hendi-group",
    "company_name": "Bin Hendi Group",
    "url": "https://www.binhendi.com",
@@ -513,6 +507,12 @@
    "note": "HTTP 404"
   },
   {
+   "company_id": "sharjah-department-of-human-resources",
+   "company_name": "Sharjah Department of Human Resources",
+   "url": "https://dhr.gov.ae",
+   "note": "HTTP 404"
+  },
+  {
    "company_id": "sharjah-museums-authority",
    "company_name": "Sharjah Museums Authority",
    "url": "https://www.sma.shj.ae",
@@ -595,11 +595,6 @@
    "company_id": "big-bus-tours",
    "company_name": "Big Bus Tours",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "biogen",
-   "company_name": "Biogen",
-   "note": "page empty or blocked"
   },
   {
    "company_id": "boehringer-ingelheim",
@@ -707,6 +702,11 @@
    "note": "page empty or blocked"
   },
   {
+   "company_id": "gilead-sciences",
+   "company_name": "Gilead Sciences",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "gulf-extrusions",
    "company_name": "Gulf Extrusions",
    "note": "HTTP 403"
@@ -760,6 +760,11 @@
    "company_id": "kezad",
    "company_name": "KEZAD",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "kone-middle-east",
+   "company_name": "KONE Middle East",
+   "note": "HTTP 429"
   },
   {
    "company_id": "khansaheb-civil-engineering",
@@ -850,11 +855,6 @@
    "company_id": "rockwell-automation",
    "company_name": "Rockwell Automation",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "smec",
-   "company_name": "SMEC",
-   "note": "HTTP 429"
   },
   {
    "company_id": "starzplay",
@@ -964,7 +964,7 @@
   },
   {
    "note": "HTTP 404",
-   "n": 23
+   "n": 24
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
@@ -980,14 +980,14 @@
   },
   {
    "note": "page empty or blocked",
-   "n": 8
-  },
-  {
-   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
-   "n": 6
+   "n": 7
   },
   {
    "note": "HTTP 429",
+   "n": 6
+  },
+  {
+   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
    "n": 5
   },
   {
@@ -1007,11 +1007,11 @@
    "n": 2
   },
   {
-   "note": "page.goto: net::ERR_CONNECTION_REFUSED a",
+   "note": "HTTP 500",
    "n": 1
   },
   {
-   "note": "HTTP 471",
+   "note": "page.goto: net::ERR_CONNECTION_REFUSED a",
    "n": 1
   },
   {
