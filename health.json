@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-09T01:48:16.680Z",
+ "generated": "2026-12-09T18:54:52.425Z",
  "scan_by_day": [
   {
    "d": "2026-12-09T00:00:00.000Z",
    "total": 1085,
-   "ok": 918,
-   "failed": 167
+   "ok": 924,
+   "failed": 161
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-09T01:48:15.226Z"
+   "max": "2026-12-09T18:54:50.707Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 226
+   "n": 248
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-09T00:00:00.000Z",
-   "n": 3
+   "n": 25
   },
   {
    "d": "2026-12-08T00:00:00.000Z",
@@ -566,11 +566,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "american-school-of-dubai",
-   "company_name": "American School of Dubai",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "bank-of-america-dubai",
    "company_name": "Bank of America (Dubai)",
    "note": "HTTP 403"
@@ -594,11 +589,6 @@
    "company_id": "big-bus-tours",
    "company_name": "Big Bus Tours",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "biogen",
-   "company_name": "Biogen",
-   "note": "page empty or blocked"
   },
   {
    "company_id": "boehringer-ingelheim",
@@ -639,11 +629,6 @@
    "company_id": "compass-group-middle-east",
    "company_name": "Compass Group Middle East",
    "note": "page empty or blocked"
-  },
-  {
-   "company_id": "crowe-uae",
-   "company_name": "Crowe UAE",
-   "note": "HTTP 403"
   },
   {
    "company_id": "cummins",
@@ -701,19 +686,14 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "eros-group",
-   "company_name": "Eros Group",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "g4s-uae",
    "company_name": "G4S UAE",
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gate-gourmet-uae",
-   "company_name": "Gate Gourmet UAE",
-   "note": "page empty or blocked"
+   "company_id": "gold-s-gym-uae",
+   "company_name": "Gold's Gym UAE",
+   "note": "HTTP 403"
   },
   {
    "company_id": "gulf-extrusions",
@@ -748,6 +728,11 @@
   {
    "company_id": "infosys-uae",
    "company_name": "Infosys UAE",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "invesco",
+   "company_name": "Invesco",
    "note": "HTTP 403"
   },
   {
@@ -786,11 +771,6 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "kimberly-clark-middle-east",
-   "company_name": "Kimberly-Clark Middle East",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "louvre-abu-dhabi",
    "company_name": "Louvre Abu Dhabi",
    "note": "HTTP 403"
@@ -814,11 +794,6 @@
    "company_id": "mohammed-bin-rashid-al-maktoum-global-initiatives",
    "company_name": "Mohammed bin Rashid Al Maktoum Global Initiatives",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "nov",
-   "company_name": "NOV",
-   "note": "HTTP 429"
   },
   {
    "company_id": "nakheel",
@@ -886,11 +861,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "safran-uae",
-   "company_name": "Safran UAE",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "saint-gobain-middle-east",
    "company_name": "Saint-Gobain Middle East",
    "note": "HTTP 403"
@@ -946,11 +916,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "svitzer",
-   "company_name": "Svitzer",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "tuv-sud-middle-east",
    "company_name": "TUV SUD Middle East",
    "note": "HTTP 403"
@@ -984,17 +949,12 @@
    "company_id": "weatherford",
    "company_name": "Weatherford",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "wood-wood-group",
-   "company_name": "Wood (Wood Group)",
-   "note": "HTTP 403"
   }
  ],
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 71
+   "n": 67
   },
   {
    "note": "HTTP 404",
@@ -1002,7 +962,7 @@
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 17
+   "n": 16
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
@@ -1010,11 +970,11 @@
   },
   {
    "note": "page empty or blocked",
-   "n": 14
+   "n": 11
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
-   "n": 8
+   "n": 9
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
@@ -1025,8 +985,12 @@
    "n": 4
   },
   {
+   "note": "HTTP 503",
+   "n": 2
+  },
+  {
    "note": "HTTP 429",
-   "n": 3
+   "n": 2
   },
   {
    "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
@@ -1037,15 +1001,11 @@
    "n": 1
   },
   {
+   "note": "HTTP 521",
+   "n": 1
+  },
+  {
    "note": "HTTP 471",
-   "n": 1
-  },
-  {
-   "note": "HTTP 503",
-   "n": 1
-  },
-  {
-   "note": "HTTP 522",
    "n": 1
   },
   {
