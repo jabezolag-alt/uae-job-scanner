@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-10T06:13:22.734Z",
+ "generated": "2026-12-10T20:33:03.755Z",
  "scan_by_day": [
   {
    "d": "2026-12-10T00:00:00.000Z",
    "total": 1085,
-   "ok": 921,
-   "failed": 164
+   "ok": 914,
+   "failed": 171
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-10T06:13:21.044Z"
+   "max": "2026-12-10T20:33:02.010Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 256
+   "n": 279
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-10T00:00:00.000Z",
-   "n": 8
+   "n": 31
   },
   {
    "d": "2026-12-09T00:00:00.000Z",
@@ -297,6 +297,12 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://w"
   },
   {
+   "company_id": "atlas-copco",
+   "company_name": "Atlas Copco",
+   "url": "http://www.atlascopcogroup.com/en/careers",
+   "note": "HTTP 404"
+  },
+  {
    "company_id": "bin-hendi-group",
    "company_name": "Bin Hendi Group",
    "url": "https://www.binhendi.com",
@@ -306,12 +312,6 @@
    "company_id": "conares",
    "company_name": "Conares",
    "url": "https://www.conares.com/careers",
-   "note": "HTTP 404"
-  },
-  {
-   "company_id": "danube-properties",
-   "company_name": "Danube Properties",
-   "url": "https://www.danubeproperties.com/careers",
    "note": "HTTP 404"
   },
   {
@@ -465,12 +465,6 @@
    "note": "HTTP 404"
   },
   {
-   "company_id": "npcc-national-petroleum-construction-company",
-   "company_name": "NPCC (National Petroleum Construction Company)",
-   "url": "https://www.npcc.ae/careers",
-   "note": "HTTP 404"
-  },
-  {
    "company_id": "nabors",
    "company_name": "Nabors",
    "url": "https://careers.nabors.com",
@@ -556,19 +550,19 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "airbus",
-   "company_name": "Airbus",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "ajmal-perfumes",
    "company_name": "Ajmal Perfumes",
-   "note": "HTTP 403"
+   "note": "page empty or blocked"
   },
   {
    "company_id": "alvarez-and-marsal",
    "company_name": "Alvarez & Marsal",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "baker-mckenzie-middle-east",
+   "company_name": "Baker McKenzie Middle East",
+   "note": "HTTP 429"
   },
   {
    "company_id": "bank-of-america-dubai",
@@ -594,6 +588,11 @@
    "company_id": "big-bus-tours",
    "company_name": "Big Bus Tours",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "biogen",
+   "company_name": "Biogen",
+   "note": "page empty or blocked"
   },
   {
    "company_id": "boehringer-ingelheim",
@@ -701,6 +700,16 @@
    "note": "page empty or blocked"
   },
   {
+   "company_id": "gsk",
+   "company_name": "GSK",
+   "note": "page empty or blocked"
+  },
+  {
+   "company_id": "gate-gourmet-uae",
+   "company_name": "Gate Gourmet UAE",
+   "note": "page empty or blocked"
+  },
+  {
    "company_id": "gold-s-gym-uae",
    "company_name": "Gold's Gym UAE",
    "note": "HTTP 403"
@@ -746,9 +755,14 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "ipsen",
+   "company_name": "Ipsen",
+   "note": "page empty or blocked"
+  },
+  {
    "company_id": "jotun-uae",
    "company_name": "Jotun UAE",
-   "note": "HTTP 429"
+   "note": "page empty or blocked"
   },
   {
    "company_id": "jumeirah-golf-estates",
@@ -759,11 +773,6 @@
    "company_id": "kezad",
    "company_name": "KEZAD",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "kone-middle-east",
-   "company_name": "KONE Middle East",
-   "note": "HTTP 429"
   },
   {
    "company_id": "khansaheb-civil-engineering",
@@ -851,6 +860,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "smec",
+   "company_name": "SMEC",
+   "note": "page empty or blocked"
+  },
+  {
    "company_id": "starzplay",
    "company_name": "STARZPLAY",
    "note": "HTTP 403"
@@ -916,19 +930,14 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "tuv-sud-middle-east",
-   "company_name": "TUV SUD Middle East",
-   "note": "HTTP 403"
+   "company_id": "svitzer",
+   "company_name": "Svitzer",
+   "note": "page empty or blocked"
   },
   {
    "company_id": "tata-consultancy-services-tcs-uae",
    "company_name": "Tata Consultancy Services (TCS) UAE",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "the-entertainer",
-   "company_name": "The Entertainer",
-   "note": "HTTP 429"
   },
   {
    "company_id": "thuraya",
@@ -959,31 +968,27 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 69
-  },
-  {
-   "note": "HTTP 404",
-   "n": 23
+   "n": 66
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 18
+   "n": 23
+  },
+  {
+   "note": "HTTP 404",
+   "n": 22
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
    "n": 15
   },
   {
-   "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
-   "n": 8
-  },
-  {
    "note": "page empty or blocked",
-   "n": 7
+   "n": 15
   },
   {
-   "note": "HTTP 429",
-   "n": 5
+   "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
+   "n": 9
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
@@ -994,15 +999,15 @@
    "n": 4
   },
   {
+   "note": "HTTP 429",
+   "n": 3
+  },
+  {
    "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
    "n": 2
   },
   {
-   "note": "HTTP 503",
-   "n": 2
-  },
-  {
-   "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
+   "note": "page.evaluate: Execution context was des",
    "n": 1
   },
   {
@@ -1010,11 +1015,15 @@
    "n": 1
   },
   {
-   "note": "HTTP 471",
+   "note": "HTTP 503",
    "n": 1
   },
   {
-   "note": "page.evaluate: Execution context was des",
+   "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
+   "n": 1
+  },
+  {
+   "note": "HTTP 401",
    "n": 1
   }
  ]
