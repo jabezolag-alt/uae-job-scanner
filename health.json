@@ -1,33 +1,27 @@
 {
- "generated": "2026-12-11T03:24:06.883Z",
+ "generated": "2026-12-11T08:13:54.145Z",
  "scan_by_day": [
   {
    "d": "2026-12-11T00:00:00.000Z",
-   "total": 813,
-   "ok": 702,
-   "failed": 111
-  },
-  {
-   "d": "2026-12-10T00:00:00.000Z",
-   "total": 272,
-   "ok": 219,
-   "failed": 53
+   "total": 1085,
+   "ok": 916,
+   "failed": 169
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-11T03:24:03.803Z"
+   "max": "2026-12-11T08:13:52.728Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 285
+   "n": 290
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-11T00:00:00.000Z",
-   "n": 6
+   "n": 11
   },
   {
    "d": "2026-12-10T00:00:00.000Z",
@@ -477,12 +471,6 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://c"
   },
   {
-   "company_id": "national-paints",
-   "company_name": "National Paints",
-   "url": "https://www.national-paints.com/careers",
-   "note": "page.goto: net::ERR_CONNECTION_CLOSED at https://w"
-  },
-  {
    "company_id": "prime-healthcare-group",
    "company_name": "Prime Healthcare Group",
    "url": "https://primehealthcare.ae/careers",
@@ -559,11 +547,6 @@
    "company_id": "ajmal-perfumes",
    "company_name": "Ajmal Perfumes",
    "note": "page empty or blocked"
-  },
-  {
-   "company_id": "alshaya-group",
-   "company_name": "Alshaya Group",
-   "note": "HTTP 403"
   },
   {
    "company_id": "alvarez-and-marsal",
@@ -651,6 +634,16 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "dewa",
+   "company_name": "DEWA (Dubai Electricity & Water)",
+   "note": "page empty or blocked"
+  },
+  {
+   "company_id": "dp-world",
+   "company_name": "DP World",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "decathlon-uae",
    "company_name": "Decathlon UAE",
    "note": "page empty or blocked"
@@ -706,11 +699,6 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gate-gourmet-uae",
-   "company_name": "Gate Gourmet UAE",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "gulf-extrusions",
    "company_name": "Gulf Extrusions",
    "note": "HTTP 403"
@@ -751,9 +739,14 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "ipsen",
+   "company_name": "Ipsen",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "jotun-uae",
    "company_name": "Jotun UAE",
-   "note": "page empty or blocked"
+   "note": "HTTP 429"
   },
   {
    "company_id": "jumeirah-golf-estates",
@@ -764,6 +757,11 @@
    "company_id": "kezad",
    "company_name": "KEZAD",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "kone-middle-east",
+   "company_name": "KONE Middle East",
+   "note": "HTTP 429"
   },
   {
    "company_id": "khansaheb-civil-engineering",
@@ -921,13 +919,28 @@
    "note": "HTTP 429"
   },
   {
+   "company_id": "tuv-sud-middle-east",
+   "company_name": "TUV SUD Middle East",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "tata-consultancy-services-tcs-uae",
    "company_name": "Tata Consultancy Services (TCS) UAE",
    "note": "HTTP 403"
   },
   {
+   "company_id": "thomson-reuters-middle-east",
+   "company_name": "Thomson Reuters Middle East",
+   "note": "page empty or blocked"
+  },
+  {
    "company_id": "thuraya",
    "company_name": "Thuraya",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "tradeling",
+   "company_name": "Tradeling",
    "note": "HTTP 403"
   },
   {
@@ -948,11 +961,6 @@
   {
    "company_id": "weatherford",
    "company_name": "Weatherford",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "wood-wood-group",
-   "company_name": "Wood (Wood Group)",
    "note": "HTTP 403"
   }
  ],
@@ -982,12 +990,12 @@
    "n": 9
   },
   {
-   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
-   "n": 5
+   "note": "HTTP 429",
+   "n": 8
   },
   {
-   "note": "HTTP 429",
-   "n": 4
+   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
+   "n": 5
   },
   {
    "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
@@ -998,11 +1006,11 @@
    "n": 2
   },
   {
-   "note": "HTTP 500",
+   "note": "HTTP 503",
    "n": 1
   },
   {
-   "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
+   "note": "page.goto: net::ERR_CONNECTION_RESET at ",
    "n": 1
   },
   {
@@ -1010,11 +1018,11 @@
    "n": 1
   },
   {
-   "note": "HTTP 471",
+   "note": "HTTP 401",
    "n": 1
   },
   {
-   "note": "page.goto: net::ERR_CONNECTION_REFUSED a",
+   "note": "HTTP 471",
    "n": 1
   }
  ]
