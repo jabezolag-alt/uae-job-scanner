@@ -1,24 +1,34 @@
 {
- "generated": "2026-12-10T20:33:03.755Z",
+ "generated": "2026-12-11T03:24:06.883Z",
  "scan_by_day": [
   {
+   "d": "2026-12-11T00:00:00.000Z",
+   "total": 813,
+   "ok": 702,
+   "failed": 111
+  },
+  {
    "d": "2026-12-10T00:00:00.000Z",
-   "total": 1085,
-   "ok": 914,
-   "failed": 171
+   "total": 272,
+   "ok": 219,
+   "failed": 53
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-10T20:33:02.010Z"
+   "max": "2026-12-11T03:24:03.803Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 279
+   "n": 285
   }
  ],
  "candidates_by_day": [
+  {
+   "d": "2026-12-11T00:00:00.000Z",
+   "n": 6
+  },
   {
    "d": "2026-12-10T00:00:00.000Z",
    "n": 31
@@ -70,10 +80,6 @@
   {
    "d": "2026-11-28T00:00:00.000Z",
    "n": 29
-  },
-  {
-   "d": "2026-11-27T00:00:00.000Z",
-   "n": 67
   }
  ],
  "reviewed_old_unreviewed": [
@@ -297,12 +303,6 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://w"
   },
   {
-   "company_id": "atlas-copco",
-   "company_name": "Atlas Copco",
-   "url": "http://www.atlascopcogroup.com/en/careers",
-   "note": "HTTP 404"
-  },
-  {
    "company_id": "bin-hendi-group",
    "company_name": "Bin Hendi Group",
    "url": "https://www.binhendi.com",
@@ -312,6 +312,12 @@
    "company_id": "conares",
    "company_name": "Conares",
    "url": "https://www.conares.com/careers",
+   "note": "HTTP 404"
+  },
+  {
+   "company_id": "danube-properties",
+   "company_name": "Danube Properties",
+   "url": "https://www.danubeproperties.com/careers",
    "note": "HTTP 404"
   },
   {
@@ -555,6 +561,11 @@
    "note": "page empty or blocked"
   },
   {
+   "company_id": "alshaya-group",
+   "company_name": "Alshaya Group",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "alvarez-and-marsal",
    "company_name": "Alvarez & Marsal",
    "note": "HTTP 403"
@@ -588,11 +599,6 @@
    "company_id": "big-bus-tours",
    "company_name": "Big Bus Tours",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "biogen",
-   "company_name": "Biogen",
-   "note": "page empty or blocked"
   },
   {
    "company_id": "boehringer-ingelheim",
@@ -700,19 +706,9 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gsk",
-   "company_name": "GSK",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "gate-gourmet-uae",
    "company_name": "Gate Gourmet UAE",
    "note": "page empty or blocked"
-  },
-  {
-   "company_id": "gold-s-gym-uae",
-   "company_name": "Gold's Gym UAE",
-   "note": "HTTP 403"
   },
   {
    "company_id": "gulf-extrusions",
@@ -753,11 +749,6 @@
    "company_id": "invest-bank",
    "company_name": "Invest Bank",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "ipsen",
-   "company_name": "Ipsen",
-   "note": "page empty or blocked"
   },
   {
    "company_id": "jotun-uae",
@@ -860,11 +851,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "smec",
-   "company_name": "SMEC",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "starzplay",
    "company_name": "STARZPLAY",
    "note": "HTTP 403"
@@ -932,7 +918,7 @@
   {
    "company_id": "svitzer",
    "company_name": "Svitzer",
-   "note": "page empty or blocked"
+   "note": "HTTP 429"
   },
   {
    "company_id": "tata-consultancy-services-tcs-uae",
@@ -963,20 +949,25 @@
    "company_id": "weatherford",
    "company_name": "Weatherford",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "wood-wood-group",
+   "company_name": "Wood (Wood Group)",
+   "note": "HTTP 403"
   }
  ],
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 66
-  },
-  {
-   "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 23
+   "n": 67
   },
   {
    "note": "HTTP 404",
    "n": 22
+  },
+  {
+   "note": "page.goto: Timeout 30000ms exceeded.\nCal",
+   "n": 19
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
@@ -984,7 +975,7 @@
   },
   {
    "note": "page empty or blocked",
-   "n": 15
+   "n": 10
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
@@ -995,27 +986,19 @@
    "n": 5
   },
   {
-   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
+   "note": "HTTP 429",
    "n": 4
   },
   {
-   "note": "HTTP 429",
-   "n": 3
+   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
+   "n": 4
   },
   {
    "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
    "n": 2
   },
   {
-   "note": "page.evaluate: Execution context was des",
-   "n": 1
-  },
-  {
-   "note": "HTTP 521",
-   "n": 1
-  },
-  {
-   "note": "HTTP 503",
+   "note": "HTTP 500",
    "n": 1
   },
   {
@@ -1023,7 +1006,15 @@
    "n": 1
   },
   {
-   "note": "HTTP 401",
+   "note": "HTTP 521",
+   "n": 1
+  },
+  {
+   "note": "HTTP 471",
+   "n": 1
+  },
+  {
+   "note": "page.goto: net::ERR_CONNECTION_REFUSED a",
    "n": 1
   }
  ]
