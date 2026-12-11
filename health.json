@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-11T08:13:54.145Z",
+ "generated": "2026-12-11T21:39:55.142Z",
  "scan_by_day": [
   {
    "d": "2026-12-11T00:00:00.000Z",
    "total": 1085,
-   "ok": 916,
-   "failed": 169
+   "ok": 924,
+   "failed": 161
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-11T08:13:52.728Z"
+   "max": "2026-12-11T21:39:53.915Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 290
+   "n": 306
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-11T00:00:00.000Z",
-   "n": 11
+   "n": 27
   },
   {
    "d": "2026-12-10T00:00:00.000Z",
@@ -584,18 +584,23 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "biogen",
+   "company_name": "Biogen",
+   "note": "page empty or blocked"
+  },
+  {
    "company_id": "boehringer-ingelheim",
    "company_name": "Boehringer Ingelheim",
    "note": "page empty or blocked"
   },
   {
-   "company_id": "bouygues-energies-services-middle-east",
-   "company_name": "Bouygues Energies & Services Middle East",
-   "note": "HTTP 403"
+   "company_id": "boeing",
+   "company_name": "Boeing",
+   "note": "page empty or blocked"
   },
   {
-   "company_id": "british-university-in-dubai-buid",
-   "company_name": "British University in Dubai (BUiD)",
+   "company_id": "bouygues-energies-services-middle-east",
+   "company_name": "Bouygues Energies & Services Middle East",
    "note": "HTTP 403"
   },
   {
@@ -624,34 +629,9 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "crowe-uae",
-   "company_name": "Crowe UAE",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "cummins",
-   "company_name": "Cummins",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "dewa",
-   "company_name": "DEWA (Dubai Electricity & Water)",
-   "note": "page empty or blocked"
-  },
-  {
-   "company_id": "dp-world",
-   "company_name": "DP World",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "decathlon-uae",
    "company_name": "Decathlon UAE",
    "note": "page empty or blocked"
-  },
-  {
-   "company_id": "dr-reddy-s-laboratories",
-   "company_name": "Dr. Reddy's Laboratories",
-   "note": "HTTP 403"
   },
   {
    "company_id": "dubai-department-of-economy-and-tourism-det",
@@ -679,11 +659,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "eagle-hills",
-   "company_name": "Eagle Hills",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "easa-saleh-al-gurg-group",
    "company_name": "Easa Saleh Al Gurg Group",
    "note": "HTTP 403"
@@ -694,18 +669,23 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "ericsson-uae",
+   "company_name": "Ericsson UAE",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "g4s-uae",
    "company_name": "G4S UAE",
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gulf-extrusions",
-   "company_name": "Gulf Extrusions",
-   "note": "HTTP 403"
+   "company_id": "gate-gourmet-uae",
+   "company_name": "Gate Gourmet UAE",
+   "note": "page empty or blocked"
   },
   {
-   "company_id": "hamdan-bin-mohammed-smart-university-hbmsu",
-   "company_name": "Hamdan Bin Mohammed Smart University (HBMSU)",
+   "company_id": "gulf-extrusions",
+   "company_name": "Gulf Extrusions",
    "note": "HTTP 403"
   },
   {
@@ -741,12 +721,12 @@
   {
    "company_id": "ipsen",
    "company_name": "Ipsen",
-   "note": "HTTP 429"
+   "note": "page empty or blocked"
   },
   {
    "company_id": "jotun-uae",
    "company_name": "Jotun UAE",
-   "note": "HTTP 429"
+   "note": "page empty or blocked"
   },
   {
    "company_id": "jumeirah-golf-estates",
@@ -754,29 +734,14 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "kezad",
-   "company_name": "KEZAD",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "kone-middle-east",
    "company_name": "KONE Middle East",
-   "note": "HTTP 429"
+   "note": "page empty or blocked"
   },
   {
    "company_id": "khansaheb-civil-engineering",
    "company_name": "Khansaheb Civil Engineering",
    "note": "page empty or blocked"
-  },
-  {
-   "company_id": "kimberly-clark-middle-east",
-   "company_name": "Kimberly-Clark Middle East",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "louvre-abu-dhabi",
-   "company_name": "Louvre Abu Dhabi",
-   "note": "HTTP 403"
   },
   {
    "company_id": "louvre-hotels-group",
@@ -829,11 +794,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "pfizer",
-   "company_name": "Pfizer",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "presight-ai",
    "company_name": "Presight AI",
    "note": "HTTP 403"
@@ -847,6 +807,11 @@
    "company_id": "rockwell-automation",
    "company_name": "Rockwell Automation",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "smec",
+   "company_name": "SMEC",
+   "note": "page empty or blocked"
   },
   {
    "company_id": "starzplay",
@@ -894,11 +859,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "sib",
-   "company_name": "Sharjah Islamic Bank (SIB)",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "six-senses-hotels-resorts-spas",
    "company_name": "Six Senses Hotels Resorts Spas",
    "note": "HTTP 403"
@@ -916,7 +876,7 @@
   {
    "company_id": "svitzer",
    "company_name": "Svitzer",
-   "note": "HTTP 429"
+   "note": "page empty or blocked"
   },
   {
    "company_id": "tuv-sud-middle-east",
@@ -929,28 +889,13 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "thomson-reuters-middle-east",
-   "company_name": "Thomson Reuters Middle East",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "thuraya",
    "company_name": "Thuraya",
    "note": "HTTP 403"
   },
   {
-   "company_id": "tradeling",
-   "company_name": "Tradeling",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "virgin-mobile-uae",
    "company_name": "Virgin Mobile UAE",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "wsp-middle-east",
-   "company_name": "WSP Middle East",
    "note": "HTTP 403"
   },
   {
@@ -967,7 +912,7 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 67
+   "n": 55
   },
   {
    "note": "HTTP 404",
@@ -978,20 +923,16 @@
    "n": 19
   },
   {
+   "note": "page empty or blocked",
+   "n": 16
+  },
+  {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
    "n": 15
   },
   {
-   "note": "page empty or blocked",
-   "n": 10
-  },
-  {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
    "n": 9
-  },
-  {
-   "note": "HTTP 429",
-   "n": 8
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
@@ -1002,16 +943,20 @@
    "n": 4
   },
   {
-   "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
+   "note": "HTTP 429",
+   "n": 3
+  },
+  {
+   "note": "HTTP 400",
    "n": 2
   },
   {
    "note": "HTTP 503",
-   "n": 1
+   "n": 2
   },
   {
-   "note": "page.goto: net::ERR_CONNECTION_RESET at ",
-   "n": 1
+   "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
+   "n": 2
   },
   {
    "note": "HTTP 521",
@@ -1022,7 +967,7 @@
    "n": 1
   },
   {
-   "note": "HTTP 471",
+   "note": "page.goto: net::ERR_TOO_MANY_REDIRECTS a",
    "n": 1
   }
  ]
