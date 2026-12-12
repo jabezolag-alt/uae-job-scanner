@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-12T08:11:51.903Z",
+ "generated": "2026-12-12T20:31:13.749Z",
  "scan_by_day": [
   {
    "d": "2026-12-12T00:00:00.000Z",
    "total": 1085,
-   "ok": 911,
-   "failed": 174
+   "ok": 900,
+   "failed": 185
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-12T08:11:50.468Z"
+   "max": "2026-12-12T20:31:12.272Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 309
+   "n": 311
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-12T00:00:00.000Z",
-   "n": 3
+   "n": 5
   },
   {
    "d": "2026-12-11T00:00:00.000Z",
@@ -345,6 +345,12 @@
    "note": "HTTP 404"
   },
   {
+   "company_id": "dubai-holding-entertainment-global-village",
+   "company_name": "Dubai Holding Entertainment (Global Village)",
+   "url": "https://www.globalvillage.ae/en/careers",
+   "note": "HTTP 404"
+  },
+  {
    "company_id": "dubai-police",
    "company_name": "Dubai Police",
    "url": "https://ejob.dubaipolice.gov.ae/en",
@@ -409,12 +415,6 @@
    "company_name": "Emirates Steel Arkan",
    "url": "https://www.emiratessteelarkan.com/careers",
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht"
-  },
-  {
-   "company_id": "generali",
-   "company_name": "Generali",
-   "url": "https://www.generali.com/people-and-careers",
-   "note": "HTTP 404"
   },
   {
    "company_id": "ghitha-holding",
@@ -550,11 +550,6 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "adx",
-   "company_name": "Abu Dhabi Securities Exchange (ADX)",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "abu-dhabi-ship-building",
    "company_name": "Abu Dhabi Ship Building (ADSB)",
    "note": "HTTP 403"
@@ -565,13 +560,33 @@
    "note": "page empty or blocked"
   },
   {
+   "company_id": "al-jaber-group",
+   "company_name": "Al Jaber Group",
+   "note": "page empty or blocked"
+  },
+  {
    "company_id": "aldar-properties",
    "company_name": "Aldar Properties",
    "note": "HTTP 403"
   },
   {
+   "company_id": "alshaya-group",
+   "company_name": "Alshaya Group",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "alvarez-and-marsal",
    "company_name": "Alvarez & Marsal",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "american-school-of-dubai",
+   "company_name": "American School of Dubai",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "bnp-paribas-uae",
+   "company_name": "BNP Paribas UAE",
    "note": "HTTP 403"
   },
   {
@@ -603,6 +618,16 @@
    "company_id": "big-bus-tours",
    "company_name": "Big Bus Tours",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "bilfinger",
+   "company_name": "Bilfinger",
+   "note": "page empty or blocked"
+  },
+  {
+   "company_id": "biogen",
+   "company_name": "Biogen",
+   "note": "HTTP 429"
   },
   {
    "company_id": "boehringer-ingelheim",
@@ -642,11 +667,6 @@
   {
    "company_id": "citymax-hotels",
    "company_name": "Citymax Hotels",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "commercial-bank-dubai",
-   "company_name": "Commercial Bank of Dubai (CBD)",
    "note": "HTTP 403"
   },
   {
@@ -710,13 +730,13 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "ericsson-uae",
-   "company_name": "Ericsson UAE",
+   "company_id": "eni",
+   "company_name": "Eni",
    "note": "HTTP 403"
   },
   {
-   "company_id": "esol-education",
-   "company_name": "Esol Education",
+   "company_id": "ericsson-uae",
+   "company_name": "Ericsson UAE",
    "note": "HTTP 403"
   },
   {
@@ -733,6 +753,11 @@
    "company_id": "gsk",
    "company_name": "GSK",
    "note": "page empty or blocked"
+  },
+  {
+   "company_id": "gate-gourmet-uae",
+   "company_name": "Gate Gourmet UAE",
+   "note": "HTTP 429"
   },
   {
    "company_id": "gulf-extrusions",
@@ -785,11 +810,6 @@
    "note": "HTTP 429"
   },
   {
-   "company_id": "jotun-uae",
-   "company_name": "Jotun UAE",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "jumeirah-golf-estates",
    "company_name": "Jumeirah Golf Estates",
    "note": "HTTP 403"
@@ -810,8 +830,23 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "lg-electronics-gulf",
+   "company_name": "LG Electronics Gulf",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "linde",
+   "company_name": "Linde",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "louvre-abu-dhabi",
    "company_name": "Louvre Abu Dhabi",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "louvre-hotels-group",
+   "company_name": "Louvre Hotels Group",
    "note": "HTTP 403"
   },
   {
@@ -870,6 +905,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "rak-hospital",
+   "company_name": "RAK Hospital",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "rasasi-perfumes",
    "company_name": "Rasasi Perfumes",
    "note": "page empty or blocked"
@@ -905,6 +945,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "samsung-electronics",
+   "company_name": "Samsung Electronics",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "schneider-electric",
    "company_name": "Schneider Electric",
    "note": "HTTP 403"
@@ -922,6 +967,11 @@
   {
    "company_id": "sib",
    "company_name": "Sharjah Islamic Bank (SIB)",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "shell",
+   "company_name": "Shell",
    "note": "HTTP 403"
   },
   {
@@ -960,6 +1010,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "vox-cinemas",
+   "company_name": "VOX Cinemas",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "wsp-middle-east",
    "company_name": "WSP Middle East",
    "note": "HTTP 403"
@@ -978,7 +1033,7 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 68
+   "n": 76
   },
   {
    "note": "HTTP 404",
@@ -994,15 +1049,15 @@
   },
   {
    "note": "page empty or blocked",
-   "n": 12
+   "n": 14
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
-   "n": 8
+   "n": 7
   },
   {
    "note": "HTTP 429",
-   "n": 6
+   "n": 7
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
@@ -1017,11 +1072,11 @@
    "n": 2
   },
   {
-   "note": "page.goto: net::ERR_ADDRESS_UNREACHABLE ",
+   "note": "page.goto: net::ERR_CONNECTION_REFUSED a",
    "n": 2
   },
   {
-   "note": "page.goto: net::ERR_CONNECTION_REFUSED a",
+   "note": "page.goto: net::ERR_ADDRESS_UNREACHABLE ",
    "n": 2
   },
   {
