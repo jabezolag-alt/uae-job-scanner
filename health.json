@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-14T06:06:34.318Z",
+ "generated": "2026-12-14T21:38:42.134Z",
  "scan_by_day": [
   {
    "d": "2026-12-14T00:00:00.000Z",
    "total": 1085,
-   "ok": 856,
-   "failed": 229
+   "ok": 911,
+   "failed": 174
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-14T06:06:32.815Z"
+   "max": "2026-12-14T21:38:40.466Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 312
+   "n": 321
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-14T00:00:00.000Z",
-   "n": 1
+   "n": 10
   },
   {
    "d": "2026-12-12T00:00:00.000Z",
@@ -279,12 +279,6 @@
    "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAME_ALERT at"
   },
   {
-   "company_id": "ali-sons",
-   "company_name": "Ali & Sons",
-   "url": "https://aliandsons.odoo.com/ar/careers",
-   "note": "HTTP 404"
-  },
-  {
    "company_id": "american-express",
    "company_name": "American Express",
    "url": "https://aexp.eightfold.ai/careers",
@@ -301,12 +295,6 @@
    "company_name": "Bin Hendi Group",
    "url": "https://www.binhendi.com",
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht"
-  },
-  {
-   "company_id": "clarion-events",
-   "company_name": "Clarion Events",
-   "url": "https://clarionevents.com/careers/career-paths",
-   "note": "page.goto: net::ERR_CERT_DATE_INVALID at https://c"
   },
   {
    "company_id": "conares",
@@ -415,6 +403,12 @@
    "company_name": "Emirates Steel Arkan",
    "url": "https://www.emiratessteelarkan.com/careers",
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht"
+  },
+  {
+   "company_id": "gac-gulf-agency-company",
+   "company_name": "GAC (Gulf Agency Company)",
+   "url": "https://www.gac.com/careers",
+   "note": "HTTP 404"
   },
   {
    "company_id": "ghitha-holding",
@@ -545,11 +539,6 @@
  ],
  "blocked": [
   {
-   "company_id": "amea-power",
-   "company_name": "AMEA Power",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "abu-dhabi-ship-building",
    "company_name": "Abu Dhabi Ship Building (ADSB)",
    "note": "HTTP 403"
@@ -560,33 +549,18 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "al-ain-farms",
-   "company_name": "Al Ain Farms",
-   "note": "page empty or blocked"
+   "company_id": "al-ansari-exchange",
+   "company_name": "Al Ansari Exchange",
+   "note": "HTTP 403"
   },
   {
-   "company_id": "al-masraf",
-   "company_name": "Al Masraf",
-   "note": "page empty or blocked"
-  },
-  {
-   "company_id": "aldar-properties",
-   "company_name": "Aldar Properties",
+   "company_id": "alshaya-group",
+   "company_name": "Alshaya Group",
    "note": "HTTP 403"
   },
   {
    "company_id": "alvarez-and-marsal",
    "company_name": "Alvarez & Marsal",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "ashurst",
-   "company_name": "Ashurst",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "bdo-uae",
-   "company_name": "BDO UAE",
    "note": "HTTP 403"
   },
   {
@@ -597,6 +571,11 @@
   {
    "company_id": "bank-of-america-dubai",
    "company_name": "Bank of America (Dubai)",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "bank-of-sharjah",
+   "company_name": "Bank of Sharjah",
    "note": "HTTP 403"
   },
   {
@@ -613,6 +592,11 @@
    "company_id": "big-bus-tours",
    "company_name": "Big Bus Tours",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "biogen",
+   "company_name": "Biogen",
+   "note": "page empty or blocked"
   },
   {
    "company_id": "boehringer-ingelheim",
@@ -645,13 +629,8 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "charles-russell-speechlys",
-   "company_name": "Charles Russell Speechlys",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "chevron",
-   "company_name": "Chevron",
+   "company_id": "choithrams",
+   "company_name": "Choithrams",
    "note": "HTTP 403"
   },
   {
@@ -665,29 +644,19 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "cummins",
-   "company_name": "Cummins",
+   "company_id": "crowe-uae",
+   "company_name": "Crowe UAE",
    "note": "HTTP 403"
   },
   {
-   "company_id": "danfoss",
-   "company_name": "Danfoss",
+   "company_id": "cummins",
+   "company_name": "Cummins",
    "note": "HTTP 403"
   },
   {
    "company_id": "decathlon-uae",
    "company_name": "Decathlon UAE",
    "note": "page empty or blocked"
-  },
-  {
-   "company_id": "dentons",
-   "company_name": "Dentons",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "dolphin-energy",
-   "company_name": "Dolphin Energy",
-   "note": "HTTP 403"
   },
   {
    "company_id": "dr-reddy-s-laboratories",
@@ -700,6 +669,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "dubai-financial-market-dfm",
+   "company_name": "Dubai Financial Market (DFM)",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "dubai-hills-estate",
    "company_name": "Dubai Hills Estate",
    "note": "HTTP 403"
@@ -708,11 +682,6 @@
    "company_id": "difc",
    "company_name": "Dubai International Financial Centre (DIFC)",
    "note": "HTTP 429"
-  },
-  {
-   "company_id": "dubai-racing-club",
-   "company_name": "Dubai Racing Club",
-   "note": "page empty or blocked"
   },
   {
    "company_id": "ducab",
@@ -730,9 +699,9 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "elsewedy-electric",
-   "company_name": "Elsewedy Electric",
-   "note": "page empty or blocked"
+   "company_id": "easa-saleh-al-gurg-group",
+   "company_name": "Easa Saleh Al Gurg Group",
+   "note": "HTTP 403"
   },
   {
    "company_id": "emax",
@@ -740,33 +709,8 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "emirates-insurance-company",
-   "company_name": "Emirates Insurance Company",
-   "note": "page empty or blocked"
-  },
-  {
-   "company_id": "emircom",
-   "company_name": "Emircom",
-   "note": "page empty or blocked"
-  },
-  {
-   "company_id": "emrill",
-   "company_name": "Emrill",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "ericsson-uae",
    "company_name": "Ericsson UAE",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "eversheds-sutherland",
-   "company_name": "Eversheds Sutherland",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "fti-consulting",
-   "company_name": "FTI Consulting",
    "note": "HTTP 403"
   },
   {
@@ -775,14 +719,9 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gac-gulf-agency-company",
-   "company_name": "GAC (Gulf Agency Company)",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "gulf-drug",
-   "company_name": "Gulf Drug",
-   "note": "page empty or blocked"
+   "company_id": "gate-gourmet-uae",
+   "company_name": "Gate Gourmet UAE",
+   "note": "HTTP 429"
   },
   {
    "company_id": "gulf-extrusions",
@@ -810,11 +749,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "imt-dubai-institute-of-management-technology",
-   "company_name": "IMT Dubai (Institute of Management Technology)",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "irena",
    "company_name": "IRENA (International Renewable Energy Agency)",
    "note": "HTTP 403"
@@ -825,29 +759,14 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "intertek",
-   "company_name": "Intertek",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "invest-bank",
    "company_name": "Invest Bank",
    "note": "HTTP 403"
   },
   {
-   "company_id": "ipsen",
-   "company_name": "Ipsen",
-   "note": "HTTP 429"
-  },
-  {
-   "company_id": "jebel-ali-free-zone",
-   "company_name": "Jebel Ali Free Zone (JAFZA)",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "jotun-uae",
    "company_name": "Jotun UAE",
-   "note": "HTTP 429"
+   "note": "page empty or blocked"
   },
   {
    "company_id": "jumeirah-golf-estates",
@@ -860,11 +779,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "kanoo-group",
-   "company_name": "Kanoo Group",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "khansaheb-civil-engineering",
    "company_name": "Khansaheb Civil Engineering",
    "note": "page empty or blocked"
@@ -873,11 +787,6 @@
    "company_id": "kimberly-clark-middle-east",
    "company_name": "Kimberly-Clark Middle East",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "lg-electronics",
-   "company_name": "LG Electronics",
-   "note": "page empty or blocked"
   },
   {
    "company_id": "llh-hospital",
@@ -902,11 +811,6 @@
   {
    "company_id": "medeor-hospital",
    "company_name": "Medeor Hospital",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "michelin",
-   "company_name": "Michelin",
    "note": "HTTP 403"
   },
   {
@@ -965,13 +869,18 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "redington-gulf",
-   "company_name": "Redington Gulf",
+   "company_id": "rockwell-automation",
+   "company_name": "Rockwell Automation",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "smec",
+   "company_name": "SMEC",
    "note": "page empty or blocked"
   },
   {
-   "company_id": "rockwell-automation",
-   "company_name": "Rockwell Automation",
+   "company_id": "starzplay",
+   "company_name": "STARZPLAY",
    "note": "HTTP 403"
   },
   {
@@ -1000,11 +909,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "saudi-german-health",
-   "company_name": "Saudi German Health",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "schneider-electric",
    "company_name": "Schneider Electric",
    "note": "HTTP 403"
@@ -1020,29 +924,14 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "sharjah-expo-centre",
-   "company_name": "Sharjah Expo Centre",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "sib",
    "company_name": "Sharjah Islamic Bank (SIB)",
    "note": "HTTP 403"
   },
   {
-   "company_id": "sharjah-research-technology-and-innovation-park",
-   "company_name": "Sharjah Research Technology and Innovation Park",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "six-senses-hotels-resorts-spas",
    "company_name": "Six Senses Hotels Resorts Spas",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "sorbonne-university-abu-dhabi",
-   "company_name": "Sorbonne University Abu Dhabi",
-   "note": "page empty or blocked"
   },
   {
    "company_id": "space42",
@@ -1053,11 +942,6 @@
    "company_id": "stantec",
    "company_name": "Stantec",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "swiss-international-scientific-school-dubai",
-   "company_name": "Swiss International Scientific School Dubai",
-   "note": "HTTP 429"
   },
   {
    "company_id": "tuv-sud-middle-east",
@@ -1075,19 +959,14 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "tristar-group",
-   "company_name": "Tristar Group",
-   "note": "page empty or blocked"
+   "company_id": "virgin-mobile-uae",
+   "company_name": "Virgin Mobile UAE",
+   "note": "HTTP 403"
   },
   {
    "company_id": "wsp-middle-east",
    "company_name": "WSP Middle East",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "wafi-group",
-   "company_name": "Wafi Group",
-   "note": "page empty or blocked"
   },
   {
    "company_id": "watania",
@@ -1098,39 +977,44 @@
    "company_id": "weatherford",
    "company_name": "Weatherford",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "wood-wood-group",
+   "company_name": "Wood (Wood Group)",
+   "note": "HTTP 403"
   }
  ],
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 77
-  },
-  {
-   "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 51
-  },
-  {
-   "note": "page empty or blocked",
-   "n": 28
+   "n": 73
   },
   {
    "note": "HTTP 404",
    "n": 21
   },
   {
+   "note": "page.goto: Timeout 30000ms exceeded.\nCal",
+   "n": 20
+  },
+  {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
    "n": 15
+  },
+  {
+   "note": "page empty or blocked",
+   "n": 11
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
    "n": 9
   },
   {
-   "note": "HTTP 429",
-   "n": 6
+   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
+   "n": 5
   },
   {
-   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
+   "note": "HTTP 429",
    "n": 5
   },
   {
@@ -1139,26 +1023,26 @@
   },
   {
    "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
-   "n": 3
-  },
-  {
-   "note": "page.goto: net::ERR_ADDRESS_UNREACHABLE ",
    "n": 2
   },
   {
-   "note": "page.goto: net::ERR_CONNECTION_REFUSED a",
-   "n": 2
+   "note": "page.goto: net::ERR_CONNECTION_RESET at ",
+   "n": 1
+  },
+  {
+   "note": "HTTP 401",
+   "n": 1
+  },
+  {
+   "note": "HTTP 500",
+   "n": 1
   },
   {
    "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
    "n": 1
   },
   {
-   "note": "HTTP 503",
-   "n": 1
-  },
-  {
-   "note": "HTTP 522",
+   "note": "HTTP 521",
    "n": 1
   }
  ]
