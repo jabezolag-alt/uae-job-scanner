@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-15T07:31:32.883Z",
+ "generated": "2026-12-15T12:28:10.175Z",
  "scan_by_day": [
   {
    "d": "2026-12-15T00:00:00.000Z",
    "total": 1085,
-   "ok": 906,
-   "failed": 179
+   "ok": 917,
+   "failed": 168
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-15T07:31:31.362Z"
+   "max": "2026-12-15T12:28:08.743Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 329
+   "n": 335
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-15T00:00:00.000Z",
-   "n": 8
+   "n": 14
   },
   {
    "d": "2026-12-14T00:00:00.000Z",
@@ -291,12 +291,6 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://w"
   },
   {
-   "company_id": "atlas-copco",
-   "company_name": "Atlas Copco",
-   "url": "http://www.atlascopcogroup.com/en/careers",
-   "note": "HTTP 404"
-  },
-  {
    "company_id": "bin-hendi-group",
    "company_name": "Bin Hendi Group",
    "url": "https://www.binhendi.com",
@@ -325,12 +319,6 @@
    "company_name": "Department of Culture and Tourism Abu Dhabi",
    "url": "https://careers.dctabudhabi.ae/",
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://c"
-  },
-  {
-   "company_id": "deyaar-development",
-   "company_name": "Deyaar Development",
-   "url": "https://www.deyaar.ae/en/careers",
-   "note": "HTTP 404"
   },
   {
    "company_id": "digital14",
@@ -471,12 +459,6 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://c"
   },
   {
-   "company_id": "national-paints",
-   "company_name": "National Paints",
-   "url": "https://www.national-paints.com/careers",
-   "note": "page.goto: net::ERR_CONNECTION_CLOSED at https://w"
-  },
-  {
    "company_id": "prime-healthcare-group",
    "company_name": "Prime Healthcare Group",
    "url": "https://primehealthcare.ae/careers",
@@ -555,16 +537,6 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "al-ansari-exchange",
-   "company_name": "Al Ansari Exchange",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "alshaya-group",
-   "company_name": "Alshaya Group",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "alvarez-and-marsal",
    "company_name": "Alvarez & Marsal",
    "note": "HTTP 403"
@@ -598,11 +570,6 @@
    "company_id": "big-bus-tours",
    "company_name": "Big Bus Tours",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "biogen",
-   "company_name": "Biogen",
-   "note": "HTTP 429"
   },
   {
    "company_id": "boehringer-ingelheim",
@@ -655,16 +622,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "cummins",
-   "company_name": "Cummins",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "dewa",
-   "company_name": "DEWA (Dubai Electricity & Water)",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "decathlon-uae",
    "company_name": "Decathlon UAE",
    "note": "page empty or blocked"
@@ -683,11 +640,6 @@
    "company_id": "dubai-financial-market-dfm",
    "company_name": "Dubai Financial Market (DFM)",
    "note": "HTTP 429"
-  },
-  {
-   "company_id": "dubai-hills-estate",
-   "company_name": "Dubai Hills Estate",
-   "note": "HTTP 403"
   },
   {
    "company_id": "difc",
@@ -733,6 +685,11 @@
    "company_id": "gate-gourmet-uae",
    "company_name": "Gate Gourmet UAE",
    "note": "HTTP 429"
+  },
+  {
+   "company_id": "gold-s-gym-uae",
+   "company_name": "Gold's Gym UAE",
+   "note": "HTTP 403"
   },
   {
    "company_id": "hamdan-bin-mohammed-smart-university-hbmsu",
@@ -810,6 +767,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "louvre-hotels-group",
+   "company_name": "Louvre Hotels Group",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "msc-mediterranean-shipping-company-uae",
    "company_name": "MSC Mediterranean Shipping Company UAE",
    "note": "HTTP 403"
@@ -823,11 +785,6 @@
    "company_id": "mohammed-bin-rashid-al-maktoum-global-initiatives",
    "company_name": "Mohammed bin Rashid Al Maktoum Global Initiatives",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "nov",
-   "company_name": "NOV",
-   "note": "HTTP 429"
   },
   {
    "company_id": "nakheel",
@@ -952,7 +909,7 @@
   {
    "company_id": "svitzer",
    "company_name": "Svitzer",
-   "note": "HTTP 429"
+   "note": "page empty or blocked"
   },
   {
    "company_id": "tuv-sud-middle-east",
@@ -967,11 +924,6 @@
   {
    "company_id": "thuraya",
    "company_name": "Thuraya",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "tradeling",
-   "company_name": "Tradeling",
    "note": "HTTP 403"
   },
   {
@@ -998,31 +950,31 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 71
+   "n": 68
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 24
+   "n": 22
   },
   {
    "note": "HTTP 404",
-   "n": 22
+   "n": 20
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
    "n": 15
   },
   {
-   "note": "HTTP 429",
-   "n": 10
+   "note": "page empty or blocked",
+   "n": 9
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
    "n": 9
   },
   {
-   "note": "page empty or blocked",
-   "n": 9
+   "note": "HTTP 429",
+   "n": 7
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
@@ -1037,15 +989,11 @@
    "n": 2
   },
   {
-   "note": "HTTP 401",
-   "n": 1
+   "note": "page.goto: net::ERR_CONNECTION_RESET at ",
+   "n": 2
   },
   {
-   "note": "page.goto: net::ERR_TOO_MANY_REDIRECTS a",
-   "n": 1
-  },
-  {
-   "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
+   "note": "HTTP 500",
    "n": 1
   },
   {
@@ -1054,6 +1002,10 @@
   },
   {
    "note": "HTTP 471",
+   "n": 1
+  },
+  {
+   "note": "HTTP 503",
    "n": 1
   }
  ]
