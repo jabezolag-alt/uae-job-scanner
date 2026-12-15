@@ -1,24 +1,28 @@
 {
- "generated": "2026-12-14T21:38:42.134Z",
+ "generated": "2026-12-15T07:31:32.883Z",
  "scan_by_day": [
   {
-   "d": "2026-12-14T00:00:00.000Z",
+   "d": "2026-12-15T00:00:00.000Z",
    "total": 1085,
-   "ok": 911,
-   "failed": 174
+   "ok": 906,
+   "failed": 179
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-14T21:38:40.466Z"
+   "max": "2026-12-15T07:31:31.362Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 321
+   "n": 329
   }
  ],
  "candidates_by_day": [
+  {
+   "d": "2026-12-15T00:00:00.000Z",
+   "n": 8
+  },
   {
    "d": "2026-12-14T00:00:00.000Z",
    "n": 10
@@ -70,10 +74,6 @@
   {
    "d": "2026-12-01T00:00:00.000Z",
    "n": 70
-  },
-  {
-   "d": "2026-11-30T00:00:00.000Z",
-   "n": 76
   }
  ],
  "reviewed_old_unreviewed": [
@@ -289,6 +289,12 @@
    "company_name": "Arabian Construction Company (ACC)",
    "url": "https://www.acc-uae.com/careers",
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://w"
+  },
+  {
+   "company_id": "atlas-copco",
+   "company_name": "Atlas Copco",
+   "url": "http://www.atlascopcogroup.com/en/careers",
+   "note": "HTTP 404"
   },
   {
    "company_id": "bin-hendi-group",
@@ -596,7 +602,7 @@
   {
    "company_id": "biogen",
    "company_name": "Biogen",
-   "note": "page empty or blocked"
+   "note": "HTTP 429"
   },
   {
    "company_id": "boehringer-ingelheim",
@@ -652,6 +658,11 @@
    "company_id": "cummins",
    "company_name": "Cummins",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "dewa",
+   "company_name": "DEWA (Dubai Electricity & Water)",
+   "note": "page empty or blocked"
   },
   {
    "company_id": "decathlon-uae",
@@ -724,11 +735,6 @@
    "note": "HTTP 429"
   },
   {
-   "company_id": "gulf-extrusions",
-   "company_name": "Gulf Extrusions",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "hamdan-bin-mohammed-smart-university-hbmsu",
    "company_name": "Hamdan Bin Mohammed Smart University (HBMSU)",
    "note": "HTTP 403"
@@ -764,9 +770,14 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "ipsen",
+   "company_name": "Ipsen",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "jotun-uae",
    "company_name": "Jotun UAE",
-   "note": "page empty or blocked"
+   "note": "HTTP 429"
   },
   {
    "company_id": "jumeirah-golf-estates",
@@ -799,11 +810,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "louvre-hotels-group",
-   "company_name": "Louvre Hotels Group",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "msc-mediterranean-shipping-company-uae",
    "company_name": "MSC Mediterranean Shipping Company UAE",
    "note": "HTTP 403"
@@ -817,6 +823,11 @@
    "company_id": "mohammed-bin-rashid-al-maktoum-global-initiatives",
    "company_name": "Mohammed bin Rashid Al Maktoum Global Initiatives",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "nov",
+   "company_name": "NOV",
+   "note": "HTTP 429"
   },
   {
    "company_id": "nakheel",
@@ -872,11 +883,6 @@
    "company_id": "rockwell-automation",
    "company_name": "Rockwell Automation",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "smec",
-   "company_name": "SMEC",
-   "note": "page empty or blocked"
   },
   {
    "company_id": "starzplay",
@@ -944,6 +950,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "svitzer",
+   "company_name": "Svitzer",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "tuv-sud-middle-east",
    "company_name": "TUV SUD Middle East",
    "note": "HTTP 403"
@@ -956,6 +967,11 @@
   {
    "company_id": "thuraya",
    "company_name": "Thuraya",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "tradeling",
+   "company_name": "Tradeling",
    "note": "HTTP 403"
   },
   {
@@ -977,44 +993,39 @@
    "company_id": "weatherford",
    "company_name": "Weatherford",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "wood-wood-group",
-   "company_name": "Wood (Wood Group)",
-   "note": "HTTP 403"
   }
  ],
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 73
-  },
-  {
-   "note": "HTTP 404",
-   "n": 21
+   "n": 71
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 20
+   "n": 24
+  },
+  {
+   "note": "HTTP 404",
+   "n": 22
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
    "n": 15
   },
   {
-   "note": "page empty or blocked",
-   "n": 11
+   "note": "HTTP 429",
+   "n": 10
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
    "n": 9
   },
   {
-   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
-   "n": 5
+   "note": "page empty or blocked",
+   "n": 9
   },
   {
-   "note": "HTTP 429",
+   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
    "n": 5
   },
   {
@@ -1026,15 +1037,11 @@
    "n": 2
   },
   {
-   "note": "page.goto: net::ERR_CONNECTION_RESET at ",
-   "n": 1
-  },
-  {
    "note": "HTTP 401",
    "n": 1
   },
   {
-   "note": "HTTP 500",
+   "note": "page.goto: net::ERR_TOO_MANY_REDIRECTS a",
    "n": 1
   },
   {
@@ -1043,6 +1050,10 @@
   },
   {
    "note": "HTTP 521",
+   "n": 1
+  },
+  {
+   "note": "HTTP 471",
    "n": 1
   }
  ]
