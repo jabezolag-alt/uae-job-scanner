@@ -1,24 +1,28 @@
 {
- "generated": "2026-12-15T12:28:10.175Z",
+ "generated": "2026-12-16T01:17:18.582Z",
  "scan_by_day": [
   {
-   "d": "2026-12-15T00:00:00.000Z",
+   "d": "2026-12-16T00:00:00.000Z",
    "total": 1085,
-   "ok": 917,
-   "failed": 168
+   "ok": 914,
+   "failed": 171
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-15T12:28:08.743Z"
+   "max": "2026-12-16T01:17:17.089Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 335
+   "n": 345
   }
  ],
  "candidates_by_day": [
+  {
+   "d": "2026-12-16T00:00:00.000Z",
+   "n": 10
+  },
   {
    "d": "2026-12-15T00:00:00.000Z",
    "n": 14
@@ -70,10 +74,6 @@
   {
    "d": "2026-12-02T00:00:00.000Z",
    "n": 45
-  },
-  {
-   "d": "2026-12-01T00:00:00.000Z",
-   "n": 70
   }
  ],
  "reviewed_old_unreviewed": [
@@ -321,6 +321,12 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://c"
   },
   {
+   "company_id": "deyaar-development",
+   "company_name": "Deyaar Development",
+   "url": "https://www.deyaar.ae/en/careers",
+   "note": "HTTP 404"
+  },
+  {
    "company_id": "digital14",
    "company_name": "Digital14",
    "url": "https://www.digital14.com",
@@ -399,12 +405,6 @@
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht"
   },
   {
-   "company_id": "gac-gulf-agency-company",
-   "company_name": "GAC (Gulf Agency Company)",
-   "url": "https://www.gac.com/careers",
-   "note": "HTTP 404"
-  },
-  {
    "company_id": "ghitha-holding",
    "company_name": "Ghitha Holding",
    "url": "https://www.ghitha.com",
@@ -457,6 +457,12 @@
    "company_name": "Nabors",
    "url": "https://careers.nabors.com",
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://c"
+  },
+  {
+   "company_id": "national-paints",
+   "company_name": "National Paints",
+   "url": "https://www.national-paints.com/careers",
+   "note": "page.goto: net::ERR_CONNECTION_CLOSED at https://w"
   },
   {
    "company_id": "prime-healthcare-group",
@@ -527,6 +533,11 @@
  ],
  "blocked": [
   {
+   "company_id": "amea-power",
+   "company_name": "AMEA Power",
+   "note": "page empty or blocked"
+  },
+  {
    "company_id": "abu-dhabi-ship-building",
    "company_name": "Abu Dhabi Ship Building (ADSB)",
    "note": "HTTP 403"
@@ -535,6 +546,16 @@
    "company_id": "ajmal-perfumes",
    "company_name": "Ajmal Perfumes",
    "note": "page empty or blocked"
+  },
+  {
+   "company_id": "al-jaber-group",
+   "company_name": "Al Jaber Group",
+   "note": "page empty or blocked"
+  },
+  {
+   "company_id": "aldar-properties",
+   "company_name": "Aldar Properties",
+   "note": "HTTP 403"
   },
   {
    "company_id": "alvarez-and-marsal",
@@ -549,11 +570,6 @@
   {
    "company_id": "bank-of-america-dubai",
    "company_name": "Bank of America (Dubai)",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "bank-of-sharjah",
-   "company_name": "Bank of Sharjah",
    "note": "HTTP 403"
   },
   {
@@ -577,11 +593,6 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "bouygues-energies-services-middle-east",
-   "company_name": "Bouygues Energies & Services Middle East",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "british-university-in-dubai-buid",
    "company_name": "British University in Dubai (BUiD)",
    "note": "HTTP 403"
@@ -602,8 +613,8 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "choithrams",
-   "company_name": "Choithrams",
+   "company_id": "charles-russell-speechlys",
+   "company_name": "Charles Russell Speechlys",
    "note": "HTTP 403"
   },
   {
@@ -617,8 +628,8 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "crowe-uae",
-   "company_name": "Crowe UAE",
+   "company_id": "cummins",
+   "company_name": "Cummins",
    "note": "HTTP 403"
   },
   {
@@ -642,6 +653,11 @@
    "note": "HTTP 429"
   },
   {
+   "company_id": "dubai-hills-estate",
+   "company_name": "Dubai Hills Estate",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "difc",
    "company_name": "Dubai International Financial Centre (DIFC)",
    "note": "HTTP 429"
@@ -662,19 +678,14 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "easa-saleh-al-gurg-group",
-   "company_name": "Easa Saleh Al Gurg Group",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "emax",
    "company_name": "Emax",
    "note": "HTTP 403"
   },
   {
-   "company_id": "ericsson-uae",
-   "company_name": "Ericsson UAE",
-   "note": "HTTP 403"
+   "company_id": "emirates-insurance-company",
+   "company_name": "Emirates Insurance Company",
+   "note": "page empty or blocked"
   },
   {
    "company_id": "g4s-uae",
@@ -682,13 +693,8 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gate-gourmet-uae",
-   "company_name": "Gate Gourmet UAE",
-   "note": "HTTP 429"
-  },
-  {
-   "company_id": "gold-s-gym-uae",
-   "company_name": "Gold's Gym UAE",
+   "company_id": "gac-gulf-agency-company",
+   "company_name": "GAC (Gulf Agency Company)",
    "note": "HTTP 403"
   },
   {
@@ -722,28 +728,18 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "intertek",
+   "company_name": "Intertek",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "invest-bank",
    "company_name": "Invest Bank",
    "note": "HTTP 403"
   },
   {
-   "company_id": "ipsen",
-   "company_name": "Ipsen",
-   "note": "HTTP 429"
-  },
-  {
-   "company_id": "jotun-uae",
-   "company_name": "Jotun UAE",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "jumeirah-golf-estates",
    "company_name": "Jumeirah Golf Estates",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "kezad",
-   "company_name": "KEZAD",
    "note": "HTTP 403"
   },
   {
@@ -842,9 +838,9 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "starzplay",
-   "company_name": "STARZPLAY",
-   "note": "HTTP 403"
+   "company_id": "smec",
+   "company_name": "SMEC",
+   "note": "page empty or blocked"
   },
   {
    "company_id": "safran-uae",
@@ -907,11 +903,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "svitzer",
-   "company_name": "Svitzer",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "tuv-sud-middle-east",
    "company_name": "TUV SUD Middle East",
    "note": "HTTP 403"
@@ -922,13 +913,13 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "thuraya",
-   "company_name": "Thuraya",
-   "note": "HTTP 403"
+   "company_id": "the-entertainer",
+   "company_name": "The Entertainer",
+   "note": "HTTP 429"
   },
   {
-   "company_id": "virgin-mobile-uae",
-   "company_name": "Virgin Mobile UAE",
+   "company_id": "thuraya",
+   "company_name": "Thuraya",
    "note": "HTTP 403"
   },
   {
@@ -950,11 +941,11 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 68
+   "n": 64
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 22
+   "n": 23
   },
   {
    "note": "HTTP 404",
@@ -966,15 +957,15 @@
   },
   {
    "note": "page empty or blocked",
-   "n": 9
+   "n": 12
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
-   "n": 9
+   "n": 7
   },
   {
    "note": "HTTP 429",
-   "n": 7
+   "n": 5
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
@@ -989,23 +980,23 @@
    "n": 2
   },
   {
-   "note": "page.goto: net::ERR_CONNECTION_RESET at ",
+   "note": "page.goto: net::ERR_ADDRESS_UNREACHABLE ",
    "n": 2
   },
   {
-   "note": "HTTP 500",
-   "n": 1
-  },
-  {
-   "note": "HTTP 521",
-   "n": 1
-  },
-  {
-   "note": "HTTP 471",
-   "n": 1
-  },
-  {
    "note": "HTTP 503",
+   "n": 2
+  },
+  {
+   "note": "page.evaluate: Execution context was des",
+   "n": 1
+  },
+  {
+   "note": "page.goto: net::ERR_TOO_MANY_REDIRECTS a",
+   "n": 1
+  },
+  {
+   "note": "page.goto: net::ERR_CONNECTION_RESET at ",
    "n": 1
   }
  ]
