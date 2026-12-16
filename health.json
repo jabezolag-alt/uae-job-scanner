@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-16T16:28:45.689Z",
+ "generated": "2026-12-16T20:36:10.623Z",
  "scan_by_day": [
   {
    "d": "2026-12-16T00:00:00.000Z",
    "total": 1085,
-   "ok": 916,
-   "failed": 169
+   "ok": 925,
+   "failed": 160
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-16T16:28:43.926Z"
+   "max": "2026-12-16T20:36:09.189Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 218
+   "n": 224
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-16T00:00:00.000Z",
-   "n": 33
+   "n": 39
   },
   {
    "d": "2026-12-15T00:00:00.000Z",
@@ -353,6 +353,12 @@
    "note": "HTTP 404"
   },
   {
+   "company_id": "irena",
+   "company_name": "IRENA (International Renewable Energy Agency)",
+   "url": "https://www.irena.org/Jobs",
+   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht"
+  },
+  {
    "company_id": "julius-baer",
    "company_name": "Julius Baer",
    "url": "https://careers.juliusbaer.com",
@@ -387,12 +393,6 @@
    "company_name": "Nabors",
    "url": "https://careers.nabors.com",
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://c"
-  },
-  {
-   "company_id": "national-paints",
-   "company_name": "National Paints",
-   "url": "https://www.national-paints.com/careers",
-   "note": "page.goto: net::ERR_CONNECTION_CLOSED at https://w"
   },
   {
    "company_id": "prime-healthcare-group",
@@ -503,11 +503,6 @@
    "note": "HTTP 429"
   },
   {
-   "company_id": "big-bus-tours",
-   "company_name": "Big Bus Tours",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "boehringer-ingelheim",
    "company_name": "Boehringer Ingelheim",
    "note": "page empty or blocked"
@@ -558,14 +553,14 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "cummins",
-   "company_name": "Cummins",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "decathlon-uae",
    "company_name": "Decathlon UAE",
    "note": "page empty or blocked"
+  },
+  {
+   "company_id": "dr-reddy-s-laboratories",
+   "company_name": "Dr. Reddy's Laboratories",
+   "note": "HTTP 403"
   },
   {
    "company_id": "dubai-department-of-economy-and-tourism-det",
@@ -576,6 +571,11 @@
    "company_id": "dubai-financial-market-dfm",
    "company_name": "Dubai Financial Market (DFM)",
    "note": "HTTP 429"
+  },
+  {
+   "company_id": "dubai-hills-estate",
+   "company_name": "Dubai Hills Estate",
+   "note": "HTTP 403"
   },
   {
    "company_id": "difc",
@@ -613,11 +613,6 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gate-gourmet-uae",
-   "company_name": "Gate Gourmet UAE",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "hamdan-bin-mohammed-smart-university-hbmsu",
    "company_name": "Hamdan Bin Mohammed Smart University (HBMSU)",
    "note": "HTTP 403"
@@ -638,11 +633,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "irena",
-   "company_name": "IRENA (International Renewable Energy Agency)",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "infosys-uae",
    "company_name": "Infosys UAE",
    "note": "HTTP 403"
@@ -655,11 +645,6 @@
   {
    "company_id": "jumeirah-golf-estates",
    "company_name": "Jumeirah Golf Estates",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "kezad",
-   "company_name": "KEZAD",
    "note": "HTTP 403"
   },
   {
@@ -823,11 +808,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "svitzer",
-   "company_name": "Svitzer",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "tuv-sud-middle-east",
    "company_name": "TUV SUD Middle East",
    "note": "HTTP 403"
@@ -861,21 +841,16 @@
    "company_id": "weatherford",
    "company_name": "Weatherford",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "wood-wood-group",
-   "company_name": "Wood (Wood Group)",
-   "note": "HTTP 403"
   }
  ],
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 66
+   "n": 63
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 24
+   "n": 21
   },
   {
    "note": "HTTP 404",
@@ -894,15 +869,15 @@
    "n": 9
   },
   {
-   "note": "HTTP 429",
+   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
    "n": 6
   },
   {
-   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
-   "n": 5
+   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
+   "n": 4
   },
   {
-   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
+   "note": "HTTP 429",
    "n": 4
   },
   {
@@ -910,11 +885,7 @@
    "n": 2
   },
   {
-   "note": "page.evaluate: Execution context was des",
-   "n": 2
-  },
-  {
-   "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
+   "note": "HTTP 500",
    "n": 1
   },
   {
@@ -927,6 +898,10 @@
   },
   {
    "note": "HTTP 503",
+   "n": 1
+  },
+  {
+   "note": "page.goto: net::ERR_CONNECTION_RESET at ",
    "n": 1
   }
  ]
