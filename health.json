@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-16T05:25:15.734Z",
+ "generated": "2026-12-16T08:11:26.743Z",
  "scan_by_day": [
   {
    "d": "2026-12-16T00:00:00.000Z",
    "total": 1085,
-   "ok": 911,
-   "failed": 174
+   "ok": 921,
+   "failed": 164
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-16T05:25:14.294Z"
+   "max": "2026-12-16T08:11:25.152Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 353
+   "n": 357
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-16T00:00:00.000Z",
-   "n": 18
+   "n": 22
   },
   {
    "d": "2026-12-15T00:00:00.000Z",
@@ -303,12 +303,6 @@
    "note": "HTTP 404"
   },
   {
-   "company_id": "danube-properties",
-   "company_name": "Danube Properties",
-   "url": "https://www.danubeproperties.com/careers",
-   "note": "HTTP 404"
-  },
-  {
    "company_id": "depa-group",
    "company_name": "Depa Group",
    "url": "https://www.depa.com/careers",
@@ -579,11 +573,6 @@
    "note": "HTTP 429"
   },
   {
-   "company_id": "big-bus-tours",
-   "company_name": "Big Bus Tours",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "biogen",
    "company_name": "Biogen",
    "note": "HTTP 429"
@@ -596,11 +585,6 @@
   {
    "company_id": "bouygues-energies-services-middle-east",
    "company_name": "Bouygues Energies & Services Middle East",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "british-university-in-dubai-buid",
-   "company_name": "British University in Dubai (BUiD)",
    "note": "HTTP 403"
   },
   {
@@ -634,24 +618,9 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "crowe-uae",
-   "company_name": "Crowe UAE",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "cummins",
-   "company_name": "Cummins",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "decathlon-uae",
    "company_name": "Decathlon UAE",
    "note": "page empty or blocked"
-  },
-  {
-   "company_id": "dr-reddy-s-laboratories",
-   "company_name": "Dr. Reddy's Laboratories",
-   "note": "HTTP 403"
   },
   {
    "company_id": "dubai-department-of-economy-and-tourism-det",
@@ -662,11 +631,6 @@
    "company_id": "dubai-financial-market-dfm",
    "company_name": "Dubai Financial Market (DFM)",
    "note": "HTTP 429"
-  },
-  {
-   "company_id": "dubai-hills-estate",
-   "company_name": "Dubai Hills Estate",
-   "note": "HTTP 403"
   },
   {
    "company_id": "difc",
@@ -684,11 +648,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "eagle-hills",
-   "company_name": "Eagle Hills",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "easa-saleh-al-gurg-group",
    "company_name": "Easa Saleh Al Gurg Group",
    "note": "HTTP 403"
@@ -699,24 +658,9 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "ericsson-uae",
-   "company_name": "Ericsson UAE",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "g4s-uae",
    "company_name": "G4S UAE",
    "note": "page empty or blocked"
-  },
-  {
-   "company_id": "gate-gourmet-uae",
-   "company_name": "Gate Gourmet UAE",
-   "note": "HTTP 429"
-  },
-  {
-   "company_id": "hamdan-bin-mohammed-smart-university-hbmsu",
-   "company_name": "Hamdan Bin Mohammed Smart University (HBMSU)",
-   "note": "HTTP 403"
   },
   {
    "company_id": "hapag-lloyd",
@@ -779,18 +723,8 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "kimberly-clark-middle-east",
-   "company_name": "Kimberly-Clark Middle East",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "llh-hospital",
    "company_name": "LLH Hospital",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "louvre-abu-dhabi",
-   "company_name": "Louvre Abu Dhabi",
    "note": "HTTP 403"
   },
   {
@@ -806,11 +740,6 @@
   {
    "company_id": "medeor-hospital",
    "company_name": "Medeor Hospital",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "mohammed-bin-rashid-al-maktoum-global-initiatives",
-   "company_name": "Mohammed bin Rashid Al Maktoum Global Initiatives",
    "note": "HTTP 403"
   },
   {
@@ -839,6 +768,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "noon",
+   "company_name": "Noon",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "oberoi-hotels-resorts",
    "company_name": "Oberoi Hotels & Resorts",
    "note": "HTTP 403"
@@ -846,11 +780,6 @@
   {
    "company_id": "otis-elevator-uae",
    "company_name": "Otis Elevator (UAE)",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "pfizer",
-   "company_name": "Pfizer",
    "note": "HTTP 403"
   },
   {
@@ -876,11 +805,6 @@
   {
    "company_id": "starzplay",
    "company_name": "STARZPLAY",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "safran-uae",
-   "company_name": "Safran UAE",
    "note": "HTTP 403"
   },
   {
@@ -964,11 +888,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "wsp-middle-east",
-   "company_name": "WSP Middle East",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "watania",
    "company_name": "Watania (National Takaful Company)",
    "note": "HTTP 403"
@@ -977,25 +896,20 @@
    "company_id": "weatherford",
    "company_name": "Weatherford",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "wood-wood-group",
-   "company_name": "Wood (Wood Group)",
-   "note": "HTTP 403"
   }
  ],
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 70
-  },
-  {
-   "note": "HTTP 404",
-   "n": 21
+   "n": 55
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 19
+   "n": 26
+  },
+  {
+   "note": "HTTP 404",
+   "n": 20
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
@@ -1003,14 +917,14 @@
   },
   {
    "note": "HTTP 429",
-   "n": 11
-  },
-  {
-   "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
-   "n": 9
+   "n": 10
   },
   {
    "note": "page empty or blocked",
+   "n": 8
+  },
+  {
+   "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
    "n": 8
   },
   {
@@ -1022,19 +936,19 @@
    "n": 4
   },
   {
+   "note": "HTTP 500",
+   "n": 3
+  },
+  {
    "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
    "n": 2
   },
   {
-   "note": "HTTP 502",
+   "note": "HTTP 401",
    "n": 1
   },
   {
    "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
-   "n": 1
-  },
-  {
-   "note": "HTTP 500",
    "n": 1
   },
   {
