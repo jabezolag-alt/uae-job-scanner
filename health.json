@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-16T20:36:10.623Z",
+ "generated": "2026-12-16T23:19:55.744Z",
  "scan_by_day": [
   {
    "d": "2026-12-16T00:00:00.000Z",
    "total": 1085,
-   "ok": 925,
-   "failed": 160
+   "ok": 914,
+   "failed": 171
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-16T20:36:09.189Z"
+   "max": "2026-12-16T23:19:54.151Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 224
+   "n": 226
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-16T00:00:00.000Z",
-   "n": 39
+   "n": 41
   },
   {
    "d": "2026-12-15T00:00:00.000Z",
@@ -353,12 +353,6 @@
    "note": "HTTP 404"
   },
   {
-   "company_id": "irena",
-   "company_name": "IRENA (International Renewable Energy Agency)",
-   "url": "https://www.irena.org/Jobs",
-   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht"
-  },
-  {
    "company_id": "julius-baer",
    "company_name": "Julius Baer",
    "url": "https://careers.juliusbaer.com",
@@ -503,6 +497,16 @@
    "note": "HTTP 429"
   },
   {
+   "company_id": "big-bus-tours",
+   "company_name": "Big Bus Tours",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "biogen",
+   "company_name": "Biogen",
+   "note": "page empty or blocked"
+  },
+  {
    "company_id": "boehringer-ingelheim",
    "company_name": "Boehringer Ingelheim",
    "note": "page empty or blocked"
@@ -553,6 +557,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "cummins",
+   "company_name": "Cummins",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "decathlon-uae",
    "company_name": "Decathlon UAE",
    "note": "page empty or blocked"
@@ -571,11 +580,6 @@
    "company_id": "dubai-financial-market-dfm",
    "company_name": "Dubai Financial Market (DFM)",
    "note": "HTTP 429"
-  },
-  {
-   "company_id": "dubai-hills-estate",
-   "company_name": "Dubai Hills Estate",
-   "note": "HTTP 403"
   },
   {
    "company_id": "difc",
@@ -608,8 +612,18 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "ericsson-uae",
+   "company_name": "Ericsson UAE",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "g4s-uae",
    "company_name": "G4S UAE",
+   "note": "page empty or blocked"
+  },
+  {
+   "company_id": "gate-gourmet-uae",
+   "company_name": "Gate Gourmet UAE",
    "note": "page empty or blocked"
   },
   {
@@ -633,6 +647,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "irena",
+   "company_name": "IRENA (International Renewable Energy Agency)",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "infosys-uae",
    "company_name": "Infosys UAE",
    "note": "HTTP 403"
@@ -643,14 +662,29 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "ipsen",
+   "company_name": "Ipsen",
+   "note": "HTTP 429"
+  },
+  {
+   "company_id": "jotun-uae",
+   "company_name": "Jotun UAE",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "jumeirah-golf-estates",
    "company_name": "Jumeirah Golf Estates",
    "note": "HTTP 403"
   },
   {
+   "company_id": "kezad",
+   "company_name": "KEZAD",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "kone-middle-east",
    "company_name": "KONE Middle East",
-   "note": "page empty or blocked"
+   "note": "HTTP 429"
   },
   {
    "company_id": "khansaheb-civil-engineering",
@@ -753,6 +787,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "safran-uae",
+   "company_name": "Safran UAE",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "saint-gobain-middle-east",
    "company_name": "Saint-Gobain Middle East",
    "note": "HTTP 403"
@@ -841,16 +880,21 @@
    "company_id": "weatherford",
    "company_name": "Weatherford",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "wood-wood-group",
+   "company_name": "Wood (Wood Group)",
+   "note": "HTTP 403"
   }
  ],
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 63
+   "n": 69
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 21
+   "n": 23
   },
   {
    "note": "HTTP 404",
@@ -862,22 +906,22 @@
   },
   {
    "note": "page empty or blocked",
-   "n": 9
+   "n": 10
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
    "n": 9
   },
   {
+   "note": "HTTP 429",
+   "n": 7
+  },
+  {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
-   "n": 6
+   "n": 5
   },
   {
    "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
-   "n": 4
-  },
-  {
-   "note": "HTTP 429",
    "n": 4
   },
   {
@@ -885,11 +929,11 @@
    "n": 2
   },
   {
-   "note": "HTTP 500",
+   "note": "HTTP 521",
    "n": 1
   },
   {
-   "note": "HTTP 521",
+   "note": "HTTP 401",
    "n": 1
   },
   {
@@ -897,11 +941,11 @@
    "n": 1
   },
   {
-   "note": "HTTP 503",
+   "note": "HTTP 500",
    "n": 1
   },
   {
-   "note": "page.goto: net::ERR_CONNECTION_RESET at ",
+   "note": "page.evaluate: Execution context was des",
    "n": 1
   }
  ]
