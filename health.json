@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-17T16:58:11.315Z",
+ "generated": "2026-12-17T20:04:56.533Z",
  "scan_by_day": [
   {
    "d": "2026-12-17T00:00:00.000Z",
    "total": 1085,
-   "ok": 911,
-   "failed": 174
+   "ok": 900,
+   "failed": 185
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-17T16:58:09.078Z"
+   "max": "2026-12-17T20:04:55.064Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 9
+   "n": 13
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-17T00:00:00.000Z",
-   "n": 11
+   "n": 15
   },
   {
    "d": "2026-12-16T00:00:00.000Z",
@@ -277,6 +277,12 @@
    "note": "HTTP 404"
   },
   {
+   "company_id": "danube-properties",
+   "company_name": "Danube Properties",
+   "url": "https://www.danubeproperties.com/careers",
+   "note": "HTTP 404"
+  },
+  {
    "company_id": "depa-group",
    "company_name": "Depa Group",
    "url": "https://www.depa.com/careers",
@@ -415,6 +421,12 @@
    "note": "HTTP 404"
   },
   {
+   "company_id": "ministry-of-economy",
+   "company_name": "Ministry of Economy",
+   "url": "https://www.moet.gov.ae/en/careers/",
+   "note": "page.goto: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH"
+  },
+  {
    "company_id": "mohammed-bin-rashid-housing-establishment",
    "company_name": "Mohammed Bin Rashid Housing Establishment",
    "url": "https://www.mbrhe.ae",
@@ -499,22 +511,10 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://t"
   },
   {
-   "company_id": "trend-micro",
-   "company_name": "Trend Micro",
-   "url": "https://www.trendmicro.com/en_us/about/careers.html",
-   "note": "HTTP 404"
-  },
-  {
    "company_id": "wall-street-exchange",
    "company_name": "Wall Street Exchange",
    "url": "https://www.wallstreet.ae/careers",
    "note": "page.goto: net::ERR_CERT_DATE_INVALID at https://w"
-  },
-  {
-   "company_id": "dnata",
-   "company_name": "dnata",
-   "url": "https://careers-dnata.icims.com/jobs/search?pr=1",
-   "note": "HTTP 404"
   }
  ],
  "blocked": [
@@ -527,6 +527,11 @@
    "company_id": "ajmal-perfumes",
    "company_name": "Ajmal Perfumes",
    "note": "page empty or blocked"
+  },
+  {
+   "company_id": "alshaya-group",
+   "company_name": "Alshaya Group",
+   "note": "HTTP 403"
   },
   {
    "company_id": "alvarez-and-marsal",
@@ -564,11 +569,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "biogen",
-   "company_name": "Biogen",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "boehringer-ingelheim",
    "company_name": "Boehringer Ingelheim",
    "note": "page empty or blocked"
@@ -594,11 +594,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "cms-middle-east",
-   "company_name": "CMS Middle East",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "cargill",
    "company_name": "Cargill",
    "note": "HTTP 403"
@@ -621,6 +616,11 @@
   {
    "company_id": "crowe-uae",
    "company_name": "Crowe UAE",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "cummins",
+   "company_name": "Cummins",
    "note": "HTTP 403"
   },
   {
@@ -659,6 +659,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "eagle-hills",
+   "company_name": "Eagle Hills",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "easa-saleh-al-gurg-group",
    "company_name": "Easa Saleh Al Gurg Group",
    "note": "HTTP 403"
@@ -666,6 +671,16 @@
   {
    "company_id": "emax",
    "company_name": "Emax",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "ericsson-uae",
+   "company_name": "Ericsson UAE",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "esol-education",
+   "company_name": "Esol Education",
    "note": "HTTP 403"
   },
   {
@@ -677,6 +692,11 @@
    "company_id": "gate-gourmet-uae",
    "company_name": "Gate Gourmet UAE",
    "note": "HTTP 429"
+  },
+  {
+   "company_id": "hamdan-bin-mohammed-smart-university-hbmsu",
+   "company_name": "Hamdan Bin Mohammed Smart University (HBMSU)",
+   "note": "HTTP 403"
   },
   {
    "company_id": "hapag-lloyd",
@@ -726,12 +746,17 @@
   {
    "company_id": "kone-middle-east",
    "company_name": "KONE Middle East",
-   "note": "HTTP 429"
+   "note": "page empty or blocked"
   },
   {
    "company_id": "khansaheb-civil-engineering",
    "company_name": "Khansaheb Civil Engineering",
    "note": "page empty or blocked"
+  },
+  {
+   "company_id": "kimberly-clark-middle-east",
+   "company_name": "Kimberly-Clark Middle East",
+   "note": "HTTP 403"
   },
   {
    "company_id": "llh-hospital",
@@ -789,6 +814,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "novartis",
+   "company_name": "Novartis",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "oberoi-hotels-resorts",
    "company_name": "Oberoi Hotels & Resorts",
    "note": "HTTP 403"
@@ -804,6 +834,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "rtx-raytheon",
+   "company_name": "RTX (Raytheon)",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "rasasi-perfumes",
    "company_name": "Rasasi Perfumes",
    "note": "page empty or blocked"
@@ -814,8 +849,18 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "smec",
+   "company_name": "SMEC",
+   "note": "page empty or blocked"
+  },
+  {
    "company_id": "starzplay",
    "company_name": "STARZPLAY",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "safran-uae",
+   "company_name": "Safran UAE",
    "note": "HTTP 403"
   },
   {
@@ -874,11 +919,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "svitzer",
-   "company_name": "Svitzer",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "tuv-sud-middle-east",
    "company_name": "TUV SUD Middle East",
    "note": "HTTP 403"
@@ -896,6 +936,11 @@
   {
    "company_id": "virgin-mobile-uae",
    "company_name": "Virgin Mobile UAE",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "wsp-middle-east",
+   "company_name": "WSP Middle East",
    "note": "HTTP 403"
   },
   {
@@ -917,35 +962,39 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 61
+   "n": 71
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 25
+   "n": 29
   },
   {
    "note": "HTTP 404",
-   "n": 21
+   "n": 20
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
    "n": 16
   },
   {
-   "note": "HTTP 429",
+   "note": "page empty or blocked",
    "n": 10
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
-   "n": 9
+   "n": 8
   },
   {
-   "note": "page empty or blocked",
-   "n": 8
+   "note": "HTTP 429",
+   "n": 7
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
    "n": 5
+  },
+  {
+   "note": "HTTP 504",
+   "n": 4
   },
   {
    "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
@@ -956,12 +1005,8 @@
    "n": 2
   },
   {
-   "note": "HTTP 503",
-   "n": 2
-  },
-  {
-   "note": "HTTP 520",
-   "n": 2
+   "note": "HTTP 401",
+   "n": 1
   },
   {
    "note": "HTTP 500",
@@ -972,7 +1017,7 @@
    "n": 1
   },
   {
-   "note": "page.goto: net::ERR_TOO_MANY_REDIRECTS a",
+   "note": "HTTP 521",
    "n": 1
   }
  ]
