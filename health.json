@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-17T12:00:10.278Z",
+ "generated": "2026-12-17T16:58:11.315Z",
  "scan_by_day": [
   {
    "d": "2026-12-17T00:00:00.000Z",
    "total": 1085,
-   "ok": 917,
-   "failed": 168
+   "ok": 911,
+   "failed": 174
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-17T12:00:08.930Z"
+   "max": "2026-12-17T16:58:09.078Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 78
+   "n": 9
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-17T00:00:00.000Z",
-   "n": 2
+   "n": 11
   },
   {
    "d": "2026-12-16T00:00:00.000Z",
@@ -78,17 +78,17 @@
  ],
  "reviewed_old_unreviewed": [
   {
-   "oldest_unreviewed": "2026-11-18T15:03:55.418Z"
+   "oldest_unreviewed": "2026-12-17T15:52:01.225Z"
   }
  ],
  "seen_jobs_by_status": [
   {
    "status": "skipped",
-   "n": 4293
+   "n": 4371
   },
   {
    "status": "active",
-   "n": 25
+   "n": 24
   },
   {
    "status": "new",
@@ -96,7 +96,7 @@
   },
   {
    "status": "deleted",
-   "n": 27
+   "n": 28
   }
  ],
  "recent_active": [
@@ -109,11 +109,6 @@
    "company_name": "Apparel Group",
    "job_title": "Executive - L&D",
    "posted_date": "2026-11-30T00:00:00.000Z"
-  },
-  {
-   "company_name": "Arabella Hospitality (Rosewood Abu Dhabi)",
-   "job_title": "RWABU - Talent Development Officer",
-   "posted_date": "2026-11-26T00:00:00.000Z"
   },
   {
    "company_name": "AstraZeneca",
@@ -163,12 +158,12 @@
   {
    "company_name": "NMDC Group",
    "job_title": "SR CAPABILITY DEVELOPMENT & CULTURE OFFICER",
-   "posted_date": "2026-11-17T00:00:00.000Z"
+   "posted_date": null
   },
   {
    "company_name": "NMDC Group",
    "job_title": "SR CAPABILITY DEVELOPMENT & CULTURE OFFICER",
-   "posted_date": null
+   "posted_date": "2026-11-17T00:00:00.000Z"
   },
   {
    "company_name": "PureHealth Group / TalentOne",
@@ -182,13 +177,13 @@
   },
   {
    "company_name": "Roads & Transport Authority (RTA)",
-   "job_title": "Specialist- Talent Development Center",
-   "posted_date": "2026-10-23T00:00:00.000Z"
+   "job_title": "Chief Specialist - Talent Development Center",
+   "posted_date": "2026-10-20T00:00:00.000Z"
   },
   {
    "company_name": "Roads & Transport Authority (RTA)",
-   "job_title": "Chief Specialist - Talent Development Center",
-   "posted_date": "2026-10-20T00:00:00.000Z"
+   "job_title": "Specialist- Talent Development Center",
+   "posted_date": "2026-10-23T00:00:00.000Z"
   },
   {
    "company_name": "Rotana Hotels",
@@ -279,12 +274,6 @@
    "company_id": "conares",
    "company_name": "Conares",
    "url": "https://www.conares.com/careers",
-   "note": "HTTP 404"
-  },
-  {
-   "company_id": "danube-properties",
-   "company_name": "Danube Properties",
-   "url": "https://www.danubeproperties.com/careers",
    "note": "HTTP 404"
   },
   {
@@ -450,6 +439,12 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://c"
   },
   {
+   "company_id": "national-paints",
+   "company_name": "National Paints",
+   "url": "https://www.national-paints.com/careers",
+   "note": "page.goto: net::ERR_CONNECTION_CLOSED at https://w"
+  },
+  {
    "company_id": "prime-healthcare-group",
    "company_name": "Prime Healthcare Group",
    "url": "https://primehealthcare.ae/careers",
@@ -504,6 +499,12 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://t"
   },
   {
+   "company_id": "trend-micro",
+   "company_name": "Trend Micro",
+   "url": "https://www.trendmicro.com/en_us/about/careers.html",
+   "note": "HTTP 404"
+  },
+  {
    "company_id": "wall-street-exchange",
    "company_name": "Wall Street Exchange",
    "url": "https://www.wallstreet.ae/careers",
@@ -526,11 +527,6 @@
    "company_id": "ajmal-perfumes",
    "company_name": "Ajmal Perfumes",
    "note": "page empty or blocked"
-  },
-  {
-   "company_id": "al-hilal-bank",
-   "company_name": "Al Hilal Bank",
-   "note": "HTTP 403"
   },
   {
    "company_id": "alvarez-and-marsal",
@@ -568,6 +564,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "biogen",
+   "company_name": "Biogen",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "boehringer-ingelheim",
    "company_name": "Boehringer Ingelheim",
    "note": "page empty or blocked"
@@ -593,6 +594,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "cms-middle-east",
+   "company_name": "CMS Middle East",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "cargill",
    "company_name": "Cargill",
    "note": "HTTP 403"
@@ -611,6 +617,11 @@
    "company_id": "compass-group-middle-east",
    "company_name": "Compass Group Middle East",
    "note": "page empty or blocked"
+  },
+  {
+   "company_id": "crowe-uae",
+   "company_name": "Crowe UAE",
+   "note": "HTTP 403"
   },
   {
    "company_id": "decathlon-uae",
@@ -648,11 +659,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "eagle-hills",
-   "company_name": "Eagle Hills",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "easa-saleh-al-gurg-group",
    "company_name": "Easa Saleh Al Gurg Group",
    "note": "HTTP 403"
@@ -668,14 +674,9 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gold-s-gym-uae",
-   "company_name": "Gold's Gym UAE",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "hamdan-bin-mohammed-smart-university-hbmsu",
-   "company_name": "Hamdan Bin Mohammed Smart University (HBMSU)",
-   "note": "HTTP 403"
+   "company_id": "gate-gourmet-uae",
+   "company_name": "Gate Gourmet UAE",
+   "note": "HTTP 429"
   },
   {
    "company_id": "hapag-lloyd",
@@ -703,11 +704,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "invesco",
-   "company_name": "Invesco",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "invest-bank",
    "company_name": "Invest Bank",
    "note": "HTTP 403"
@@ -718,24 +714,24 @@
    "note": "HTTP 429"
   },
   {
+   "company_id": "jotun-uae",
+   "company_name": "Jotun UAE",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "jumeirah-golf-estates",
    "company_name": "Jumeirah Golf Estates",
    "note": "HTTP 403"
   },
   {
-   "company_id": "kezad",
-   "company_name": "KEZAD",
-   "note": "HTTP 403"
+   "company_id": "kone-middle-east",
+   "company_name": "KONE Middle East",
+   "note": "HTTP 429"
   },
   {
    "company_id": "khansaheb-civil-engineering",
    "company_name": "Khansaheb Civil Engineering",
    "note": "page empty or blocked"
-  },
-  {
-   "company_id": "kimberly-clark-middle-east",
-   "company_name": "Kimberly-Clark Middle East",
-   "note": "HTTP 403"
   },
   {
    "company_id": "llh-hospital",
@@ -878,6 +874,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "svitzer",
+   "company_name": "Svitzer",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "tuv-sud-middle-east",
    "company_name": "TUV SUD Middle East",
    "note": "HTTP 403"
@@ -898,11 +899,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "wsp-middle-east",
-   "company_name": "WSP Middle East",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "watania",
    "company_name": "Watania (National Takaful Company)",
    "note": "HTTP 403"
@@ -911,16 +907,21 @@
    "company_id": "weatherford",
    "company_name": "Weatherford",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "wood-wood-group",
+   "company_name": "Wood (Wood Group)",
+   "note": "HTTP 403"
   }
  ],
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 66
+   "n": 61
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 22
+   "n": 25
   },
   {
    "note": "HTTP 404",
@@ -931,16 +932,16 @@
    "n": 16
   },
   {
+   "note": "HTTP 429",
+   "n": 10
+  },
+  {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
    "n": 9
   },
   {
    "note": "page empty or blocked",
    "n": 8
-  },
-  {
-   "note": "HTTP 429",
-   "n": 5
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
@@ -951,27 +952,27 @@
    "n": 4
   },
   {
-   "note": "page.evaluate: Execution context was des",
-   "n": 2
-  },
-  {
    "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
    "n": 2
   },
   {
    "note": "HTTP 503",
+   "n": 2
+  },
+  {
+   "note": "HTTP 520",
+   "n": 2
+  },
+  {
+   "note": "HTTP 500",
    "n": 1
   },
   {
-   "note": "HTTP 502",
+   "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
    "n": 1
   },
   {
-   "note": "page.goto: net::ERR_CONNECTION_RESET at ",
-   "n": 1
-  },
-  {
-   "note": "HTTP 504",
+   "note": "page.goto: net::ERR_TOO_MANY_REDIRECTS a",
    "n": 1
   }
  ]
