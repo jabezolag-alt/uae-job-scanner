@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-18T16:55:05.058Z",
+ "generated": "2026-12-18T19:54:23.825Z",
  "scan_by_day": [
   {
    "d": "2026-12-18T00:00:00.000Z",
    "total": 1085,
-   "ok": 904,
-   "failed": 181
+   "ok": 896,
+   "failed": 189
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-18T16:55:03.477Z"
+   "max": "2026-12-18T19:54:22.419Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 8
+   "n": 13
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-18T00:00:00.000Z",
-   "n": 15
+   "n": 20
   },
   {
    "d": "2026-12-17T00:00:00.000Z",
@@ -284,6 +284,12 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://w"
   },
   {
+   "company_id": "atlas-copco",
+   "company_name": "Atlas Copco",
+   "url": "http://www.atlascopcogroup.com/en/careers",
+   "note": "HTTP 404"
+  },
+  {
    "company_id": "bin-hendi-group",
    "company_name": "Bin Hendi Group",
    "url": "https://www.binhendi.com",
@@ -300,6 +306,12 @@
    "company_name": "Dana Gas",
    "url": "https://www.danagas.com/careers/",
    "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAME_ALERT at"
+  },
+  {
+   "company_id": "danube-properties",
+   "company_name": "Danube Properties",
+   "url": "https://www.danubeproperties.com/careers",
+   "note": "HTTP 404"
   },
   {
    "company_id": "depa-group",
@@ -464,12 +476,6 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://c"
   },
   {
-   "company_id": "national-paints",
-   "company_name": "National Paints",
-   "url": "https://www.national-paints.com/careers",
-   "note": "page.goto: net::ERR_CONNECTION_CLOSED at https://w"
-  },
-  {
    "company_id": "prime-healthcare-group",
    "company_name": "Prime Healthcare Group",
    "url": "https://primehealthcare.ae/careers",
@@ -578,6 +584,11 @@
    "note": "HTTP 429"
   },
   {
+   "company_id": "big-bus-tours",
+   "company_name": "Big Bus Tours",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "biogen",
    "company_name": "Biogen",
    "note": "HTTP 429"
@@ -628,6 +639,16 @@
    "note": "page empty or blocked"
   },
   {
+   "company_id": "crowe-uae",
+   "company_name": "Crowe UAE",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "cummins",
+   "company_name": "Cummins",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "decathlon-uae",
    "company_name": "Decathlon UAE",
    "note": "page empty or blocked"
@@ -648,6 +669,11 @@
    "note": "HTTP 429"
   },
   {
+   "company_id": "dubai-hills-estate",
+   "company_name": "Dubai Hills Estate",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "difc",
    "company_name": "Dubai International Financial Centre (DIFC)",
    "note": "HTTP 429"
@@ -655,6 +681,11 @@
   {
    "company_id": "ducab",
    "company_name": "Ducab",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "dun-bradstreet",
+   "company_name": "Dun & Bradstreet",
    "note": "HTTP 403"
   },
   {
@@ -683,9 +714,9 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gold-s-gym-uae",
-   "company_name": "Gold's Gym UAE",
-   "note": "HTTP 403"
+   "company_id": "gate-gourmet-uae",
+   "company_name": "Gate Gourmet UAE",
+   "note": "HTTP 429"
   },
   {
    "company_id": "hamdan-bin-mohammed-smart-university-hbmsu",
@@ -715,11 +746,6 @@
   {
    "company_id": "infosys-uae",
    "company_name": "Infosys UAE",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "invesco",
-   "company_name": "Invesco",
    "note": "HTTP 403"
   },
   {
@@ -763,6 +789,11 @@
    "note": "page empty or blocked"
   },
   {
+   "company_id": "kimberly-clark-middle-east",
+   "company_name": "Kimberly-Clark Middle East",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "llh-hospital",
    "company_name": "LLH Hospital",
    "note": "HTTP 403"
@@ -791,6 +822,11 @@
    "company_id": "mohammed-bin-rashid-al-maktoum-global-initiatives",
    "company_name": "Mohammed bin Rashid Al Maktoum Global Initiatives",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "nov",
+   "company_name": "NOV",
+   "note": "HTTP 429"
   },
   {
    "company_id": "nakheel",
@@ -846,6 +882,11 @@
    "company_id": "rockwell-automation",
    "company_name": "Rockwell Automation",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "smec",
+   "company_name": "SMEC",
+   "note": "HTTP 429"
   },
   {
    "company_id": "starzplay",
@@ -928,8 +969,18 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "thomson-reuters-middle-east",
+   "company_name": "Thomson Reuters Middle East",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "thuraya",
    "company_name": "Thuraya",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "ubs",
+   "company_name": "UBS",
    "note": "HTTP 403"
   },
   {
@@ -956,31 +1007,35 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 66
+   "n": 71
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 28
+   "n": 27
   },
   {
    "note": "HTTP 404",
-   "n": 18
+   "n": 20
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
    "n": 17
   },
   {
-   "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
-   "n": 9
+   "note": "HTTP 429",
+   "n": 13
   },
   {
-   "note": "HTTP 429",
+   "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
    "n": 9
   },
   {
    "note": "page empty or blocked",
    "n": 8
+  },
+  {
+   "note": "HTTP 504",
+   "n": 5
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
@@ -991,27 +1046,23 @@
    "n": 5
   },
   {
-   "note": "HTTP 504",
-   "n": 4
-  },
-  {
-   "note": "page.evaluate: Execution context was des",
-   "n": 3
-  },
-  {
    "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
    "n": 2
   },
   {
-   "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
-   "n": 1
-  },
-  {
-   "note": "HTTP 521",
+   "note": "HTTP 503",
    "n": 1
   },
   {
    "note": "HTTP 471",
+   "n": 1
+  },
+  {
+   "note": "page.evaluate: Execution context was des",
+   "n": 1
+  },
+  {
+   "note": "HTTP 410",
    "n": 1
   }
  ]
