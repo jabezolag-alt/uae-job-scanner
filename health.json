@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-18T11:33:45.476Z",
+ "generated": "2026-12-18T16:55:05.058Z",
  "scan_by_day": [
   {
    "d": "2026-12-18T00:00:00.000Z",
    "total": 1085,
-   "ok": 900,
-   "failed": 185
+   "ok": 904,
+   "failed": 181
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-18T11:33:43.892Z"
+   "max": "2026-12-18T16:55:03.477Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 7
+   "n": 8
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-18T00:00:00.000Z",
-   "n": 7
+   "n": 15
   },
   {
    "d": "2026-12-17T00:00:00.000Z",
@@ -78,13 +78,13 @@
  ],
  "reviewed_old_unreviewed": [
   {
-   "oldest_unreviewed": "2026-12-18T10:26:36.753Z"
+   "oldest_unreviewed": "2026-12-18T15:44:03.256Z"
   }
  ],
  "seen_jobs_by_status": [
   {
    "status": "skipped",
-   "n": 4384
+   "n": 4391
   },
   {
    "status": "active",
@@ -294,6 +294,12 @@
    "company_name": "Conares",
    "url": "https://www.conares.com/careers",
    "note": "HTTP 404"
+  },
+  {
+   "company_id": "dana-gas",
+   "company_name": "Dana Gas",
+   "url": "https://www.danagas.com/careers/",
+   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAME_ALERT at"
   },
   {
    "company_id": "depa-group",
@@ -506,6 +512,12 @@
    "note": "HTTP 404"
   },
   {
+   "company_id": "tawazun-council",
+   "company_name": "Tawazun Council",
+   "url": "https://www.tawazun.gov.ae/en/careers/",
+   "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://w"
+  },
+  {
    "company_id": "technip-energies",
    "company_name": "Technip Energies",
    "url": "https://careers.technipenergies.com",
@@ -536,11 +548,6 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "al-hilal-bank",
-   "company_name": "Al Hilal Bank",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "alvarez-and-marsal",
    "company_name": "Alvarez & Marsal",
    "note": "HTTP 403"
@@ -569,11 +576,6 @@
    "company_id": "betterhomes",
    "company_name": "Betterhomes",
    "note": "HTTP 429"
-  },
-  {
-   "company_id": "big-bus-tours",
-   "company_name": "Big Bus Tours",
-   "note": "HTTP 403"
   },
   {
    "company_id": "biogen",
@@ -626,16 +628,6 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "crowe-uae",
-   "company_name": "Crowe UAE",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "cummins",
-   "company_name": "Cummins",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "decathlon-uae",
    "company_name": "Decathlon UAE",
    "note": "page empty or blocked"
@@ -654,11 +646,6 @@
    "company_id": "dubai-financial-market-dfm",
    "company_name": "Dubai Financial Market (DFM)",
    "note": "HTTP 429"
-  },
-  {
-   "company_id": "dubai-hills-estate",
-   "company_name": "Dubai Hills Estate",
-   "note": "HTTP 403"
   },
   {
    "company_id": "difc",
@@ -691,19 +678,14 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "ericsson-uae",
-   "company_name": "Ericsson UAE",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "g4s-uae",
    "company_name": "G4S UAE",
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gate-gourmet-uae",
-   "company_name": "Gate Gourmet UAE",
-   "note": "page empty or blocked"
+   "company_id": "gold-s-gym-uae",
+   "company_name": "Gold's Gym UAE",
+   "note": "HTTP 403"
   },
   {
    "company_id": "hamdan-bin-mohammed-smart-university-hbmsu",
@@ -733,6 +715,11 @@
   {
    "company_id": "infosys-uae",
    "company_name": "Infosys UAE",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "invesco",
+   "company_name": "Invesco",
    "note": "HTTP 403"
   },
   {
@@ -774,11 +761,6 @@
    "company_id": "khansaheb-civil-engineering",
    "company_name": "Khansaheb Civil Engineering",
    "note": "page empty or blocked"
-  },
-  {
-   "company_id": "kimberly-clark-middle-east",
-   "company_name": "Kimberly-Clark Middle East",
-   "note": "HTTP 403"
   },
   {
    "company_id": "llh-hospital",
@@ -864,11 +846,6 @@
    "company_id": "rockwell-automation",
    "company_name": "Rockwell Automation",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "smec",
-   "company_name": "SMEC",
-   "note": "HTTP 429"
   },
   {
    "company_id": "starzplay",
@@ -979,11 +956,11 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 71
+   "n": 66
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 29
+   "n": 28
   },
   {
    "note": "HTTP 404",
@@ -991,22 +968,26 @@
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
-   "n": 16
-  },
-  {
-   "note": "HTTP 429",
-   "n": 10
-  },
-  {
-   "note": "page empty or blocked",
-   "n": 9
+   "n": 17
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
    "n": 9
   },
   {
+   "note": "HTTP 429",
+   "n": 9
+  },
+  {
+   "note": "page empty or blocked",
+   "n": 8
+  },
+  {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
+   "n": 5
+  },
+  {
+   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
    "n": 5
   },
   {
@@ -1014,27 +995,23 @@
    "n": 4
   },
   {
-   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
-   "n": 4
+   "note": "page.evaluate: Execution context was des",
+   "n": 3
   },
   {
    "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
    "n": 2
   },
   {
-   "note": "HTTP 500",
-   "n": 1
-  },
-  {
    "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
    "n": 1
   },
   {
-   "note": "page.goto: net::ERR_TOO_MANY_REDIRECTS a",
+   "note": "HTTP 521",
    "n": 1
   },
   {
-   "note": "HTTP 521",
+   "note": "HTTP 471",
    "n": 1
   }
  ]
