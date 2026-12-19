@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-19T16:08:50.372Z",
+ "generated": "2026-12-19T19:25:21.086Z",
  "scan_by_day": [
   {
    "d": "2026-12-19T00:00:00.000Z",
    "total": 1085,
-   "ok": 912,
-   "failed": 173
+   "ok": 902,
+   "failed": 183
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-19T16:08:48.880Z"
+   "max": "2026-12-19T19:25:19.327Z"
   }
  ],
  "unreviewed": [
@@ -289,6 +289,12 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://w"
   },
   {
+   "company_id": "atlas-copco",
+   "company_name": "Atlas Copco",
+   "url": "http://www.atlascopcogroup.com/en/careers",
+   "note": "HTTP 404"
+  },
+  {
    "company_id": "bin-hendi-group",
    "company_name": "Bin Hendi Group",
    "url": "https://www.binhendi.com",
@@ -305,12 +311,6 @@
    "company_name": "Dana Gas",
    "url": "https://www.danagas.com/careers/",
    "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAME_ALERT at"
-  },
-  {
-   "company_id": "danube-properties",
-   "company_name": "Danube Properties",
-   "url": "https://www.danubeproperties.com/careers",
-   "note": "HTTP 404"
   },
   {
    "company_id": "depa-group",
@@ -421,12 +421,6 @@
    "note": "HTTP 404"
   },
   {
-   "company_id": "generali",
-   "company_name": "Generali",
-   "url": "https://www.generali.com/people-and-careers",
-   "note": "HTTP 404"
-  },
-  {
    "company_id": "ghitha-holding",
    "company_name": "Ghitha Holding",
    "url": "https://www.ghitha.com",
@@ -442,6 +436,12 @@
    "company_id": "howden",
    "company_name": "Howden",
    "url": "https://www.howdengroup.com/careers",
+   "note": "HTTP 404"
+  },
+  {
+   "company_id": "investcorp",
+   "company_name": "Investcorp",
+   "url": "https://www.investcorp.com/careers",
    "note": "HTTP 404"
   },
   {
@@ -461,6 +461,12 @@
    "company_name": "Life Pharmacy (Life Healthcare Group)",
    "url": "https://www.lifepharmacy.com/careers",
    "note": "HTTP 404"
+  },
+  {
+   "company_id": "metito",
+   "company_name": "Metito",
+   "url": "https://www.metito.com/careers/",
+   "note": "page.goto: net::ERR_CERT_DATE_INVALID at https://w"
   },
   {
    "company_id": "mohammed-bin-rashid-housing-establishment",
@@ -485,6 +491,12 @@
    "company_name": "Nabors",
    "url": "https://careers.nabors.com",
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://c"
+  },
+  {
+   "company_id": "national-paints",
+   "company_name": "National Paints",
+   "url": "https://www.national-paints.com/careers",
+   "note": "page.goto: net::ERR_CONNECTION_CLOSED at https://w"
   },
   {
    "company_id": "prime-healthcare-group",
@@ -529,12 +541,6 @@
    "note": "HTTP 404"
   },
   {
-   "company_id": "tawazun-council",
-   "company_name": "Tawazun Council",
-   "url": "https://www.tawazun.gov.ae/en/careers/",
-   "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://w"
-  },
-  {
    "company_id": "technip-energies",
    "company_name": "Technip Energies",
    "url": "https://careers.technipenergies.com",
@@ -554,6 +560,11 @@
   }
  ],
  "blocked": [
+  {
+   "company_id": "abu-dhabi-ship-building",
+   "company_name": "Abu Dhabi Ship Building (ADSB)",
+   "note": "HTTP 403"
+  },
   {
    "company_id": "ajmal-perfumes",
    "company_name": "Ajmal Perfumes",
@@ -600,8 +611,8 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "british-university-in-dubai-buid",
-   "company_name": "British University in Dubai (BUiD)",
+   "company_id": "bouygues-energies-services-middle-east",
+   "company_name": "Bouygues Energies & Services Middle East",
    "note": "HTTP 403"
   },
   {
@@ -635,14 +646,19 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "dewa",
-   "company_name": "DEWA (Dubai Electricity & Water)",
-   "note": "page empty or blocked"
+   "company_id": "cummins",
+   "company_name": "Cummins",
+   "note": "HTTP 403"
   },
   {
    "company_id": "decathlon-uae",
    "company_name": "Decathlon UAE",
    "note": "page empty or blocked"
+  },
+  {
+   "company_id": "dr-reddy-s-laboratories",
+   "company_name": "Dr. Reddy's Laboratories",
+   "note": "HTTP 403"
   },
   {
    "company_id": "dubai-department-of-economy-and-tourism-det",
@@ -655,6 +671,11 @@
    "note": "HTTP 429"
   },
   {
+   "company_id": "dubai-hills-estate",
+   "company_name": "Dubai Hills Estate",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "difc",
    "company_name": "Dubai International Financial Centre (DIFC)",
    "note": "HTTP 429"
@@ -665,8 +686,18 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "dun-bradstreet",
+   "company_name": "Dun & Bradstreet",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "eppco",
    "company_name": "EPPCO (Emirates Petroleum Products Company)",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "eagle-hills",
+   "company_name": "Eagle Hills",
    "note": "HTTP 403"
   },
   {
@@ -690,13 +721,8 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gate-gourmet-uae",
-   "company_name": "Gate Gourmet UAE",
-   "note": "HTTP 429"
-  },
-  {
-   "company_id": "gold-s-gym-uae",
-   "company_name": "Gold's Gym UAE",
+   "company_id": "hamdan-bin-mohammed-smart-university-hbmsu",
+   "company_name": "Hamdan Bin Mohammed Smart University (HBMSU)",
    "note": "HTTP 403"
   },
   {
@@ -730,18 +756,8 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "investcorp",
-   "company_name": "Investcorp",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "ipsen",
    "company_name": "Ipsen",
-   "note": "HTTP 429"
-  },
-  {
-   "company_id": "jotun-uae",
-   "company_name": "Jotun UAE",
    "note": "HTTP 429"
   },
   {
@@ -750,9 +766,9 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "kone-middle-east",
-   "company_name": "KONE Middle East",
-   "note": "HTTP 429"
+   "company_id": "kezad",
+   "company_name": "KEZAD",
+   "note": "HTTP 403"
   },
   {
    "company_id": "khaleej-times",
@@ -765,8 +781,18 @@
    "note": "page empty or blocked"
   },
   {
+   "company_id": "kimberly-clark-middle-east",
+   "company_name": "Kimberly-Clark Middle East",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "llh-hospital",
    "company_name": "LLH Hospital",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "louvre-abu-dhabi",
+   "company_name": "Louvre Abu Dhabi",
    "note": "HTTP 403"
   },
   {
@@ -782,6 +808,11 @@
   {
    "company_id": "medeor-hospital",
    "company_name": "Medeor Hospital",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "mohammed-bin-rashid-al-maktoum-global-initiatives",
+   "company_name": "Mohammed bin Rashid Al Maktoum Global Initiatives",
    "note": "HTTP 403"
   },
   {
@@ -810,6 +841,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "novartis",
+   "company_name": "Novartis",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "oberoi-hotels-resorts",
    "company_name": "Oberoi Hotels & Resorts",
    "note": "HTTP 403"
@@ -817,6 +853,11 @@
   {
    "company_id": "otis-elevator-uae",
    "company_name": "Otis Elevator (UAE)",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "pfizer",
+   "company_name": "Pfizer",
    "note": "HTTP 403"
   },
   {
@@ -830,13 +871,13 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "smec",
-   "company_name": "SMEC",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "starzplay",
    "company_name": "STARZPLAY",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "safran-uae",
+   "company_name": "Safran UAE",
    "note": "HTTP 403"
   },
   {
@@ -875,6 +916,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "sib",
+   "company_name": "Sharjah Islamic Bank (SIB)",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "six-senses-hotels-resorts-spas",
    "company_name": "Six Senses Hotels Resorts Spas",
    "note": "HTTP 403"
@@ -905,8 +951,18 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "tradeling",
+   "company_name": "Tradeling",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "virgin-mobile-uae",
    "company_name": "Virgin Mobile UAE",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "wsp-middle-east",
+   "company_name": "WSP Middle East",
    "note": "HTTP 403"
   },
   {
@@ -923,7 +979,7 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 53
+   "n": 69
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
@@ -935,19 +991,19 @@
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
-   "n": 17
-  },
-  {
-   "note": "page empty or blocked",
-   "n": 11
-  },
-  {
-   "note": "HTTP 429",
-   "n": 9
+   "n": 16
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
    "n": 9
+  },
+  {
+   "note": "page empty or blocked",
+   "n": 9
+  },
+  {
+   "note": "HTTP 429",
+   "n": 5
   },
   {
    "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
@@ -958,19 +1014,19 @@
    "n": 5
   },
   {
+   "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
+   "n": 4
+  },
+  {
    "note": "HTTP 504",
    "n": 4
   },
   {
-   "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
+   "note": "HTTP 503",
    "n": 3
   },
   {
-   "note": "HTTP 503",
-   "n": 2
-  },
-  {
-   "note": "HTTP 500",
+   "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
    "n": 1
   },
   {
