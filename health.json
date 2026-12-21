@@ -1,24 +1,28 @@
 {
- "generated": "2026-12-20T19:10:32.101Z",
+ "generated": "2026-12-21T12:46:17.716Z",
  "scan_by_day": [
   {
-   "d": "2026-12-20T00:00:00.000Z",
+   "d": "2026-12-21T00:00:00.000Z",
    "total": 1085,
-   "ok": 899,
-   "failed": 186
+   "ok": 906,
+   "failed": 179
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-20T19:10:29.189Z"
+   "max": "2026-12-21T12:46:15.744Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 0
+   "n": 7
   }
  ],
  "candidates_by_day": [
+  {
+   "d": "2026-12-21T00:00:00.000Z",
+   "n": 7
+  },
   {
    "d": "2026-12-20T00:00:00.000Z",
    "n": 1
@@ -70,25 +74,21 @@
   {
    "d": "2026-12-07T00:00:00.000Z",
    "n": 12
-  },
-  {
-   "d": "2026-12-06T00:00:00.000Z",
-   "n": 1
   }
  ],
  "reviewed_old_unreviewed": [
   {
-   "oldest_unreviewed": null
+   "oldest_unreviewed": "2026-12-21T11:38:54.147Z"
   }
  ],
  "seen_jobs_by_status": [
   {
    "status": "skipped",
-   "n": 4409
+   "n": 4414
   },
   {
    "status": "active",
-   "n": 32
+   "n": 22
   },
   {
    "status": "new",
@@ -96,24 +96,14 @@
   },
   {
    "status": "deleted",
-   "n": 31
+   "n": 42
   }
  ],
  "recent_active": [
   {
-   "company_name": "American Hospital Dubai",
-   "job_title": "HR Business Partner – Nursing",
-   "posted_date": "2026-11-29T00:00:00.000Z"
-  },
-  {
    "company_name": "Apparel Group",
    "job_title": "Executive - L&D",
    "posted_date": "2026-11-30T00:00:00.000Z"
-  },
-  {
-   "company_name": "AstraZeneca",
-   "job_title": "Senior HR Business Partner - International",
-   "posted_date": "2026-12-16T00:00:00.000Z"
   },
   {
    "company_name": "Atlantis, The Palm",
@@ -121,24 +111,9 @@
    "posted_date": null
   },
   {
-   "company_name": "Bvlgari",
-   "job_title": "Regional Sales Training Manager / Senior Manager",
-   "posted_date": "2026-12-06T00:00:00.000Z"
-  },
-  {
-   "company_name": "Cara Jewellers",
-   "job_title": "HR Business Partner",
-   "posted_date": "2026-12-18T00:00:00.000Z"
-  },
-  {
    "company_name": "Chalhoub Group",
    "job_title": "Trainer - Temporary Contract",
    "posted_date": "2026-11-16T00:00:00.000Z"
-  },
-  {
-   "company_name": "Cognita Schools",
-   "job_title": "Learning & Leadership Development Director",
-   "posted_date": "2026-12-08T00:00:00.000Z"
   },
   {
    "company_name": "Confidential",
@@ -149,11 +124,6 @@
    "company_name": "Dubai Investments",
    "job_title": "Human Capability & Development Specialist",
    "posted_date": "2026-12-11T00:00:00.000Z"
-  },
-  {
-   "company_name": "G42",
-   "job_title": "Manager - Training & AI Enablement",
-   "posted_date": "2026-12-16T00:00:00.000Z"
   },
   {
    "company_name": "Gastronomica ME",
@@ -211,28 +181,13 @@
    "posted_date": "2026-10-23T00:00:00.000Z"
   },
   {
-   "company_name": "Rotana Hotels",
-   "job_title": "Cluster Learning & Development Officer",
-   "posted_date": "2026-12-04T00:00:00.000Z"
-  },
-  {
    "company_name": "SEHA (Abu Dhabi Health Services)",
    "job_title": "Learning and Development Specialist-AHS-Human Resource(Sec)",
    "posted_date": "2026-11-04T00:00:00.000Z"
   },
   {
-   "company_name": "Stylo",
-   "job_title": "Talent Management Specialist",
-   "posted_date": "2026-11-30T00:00:00.000Z"
-  },
-  {
    "company_name": "TalentTide",
    "job_title": "Senior Manager - Talent Management",
-   "posted_date": "2026-12-16T00:00:00.000Z"
-  },
-  {
-   "company_name": "TalentTide",
-   "job_title": "Manager – Training",
    "posted_date": "2026-12-16T00:00:00.000Z"
   },
   {
@@ -241,14 +196,19 @@
    "posted_date": "2026-12-17T00:00:00.000Z"
   },
   {
-   "company_name": "Valtrans Transportation Systems & Services",
-   "job_title": "Training Manager",
-   "posted_date": "2026-12-16T00:00:00.000Z"
-  },
-  {
    "company_name": "Visa (UAE)",
    "job_title": "Sr Consultant, Talent Management & Development",
    "posted_date": "2026-10-27T00:00:00.000Z"
+  },
+  {
+   "company_name": "WhiteCrow Research",
+   "job_title": "Senior Executive - Talent Management",
+   "posted_date": "2026-12-16T00:00:00.000Z"
+  },
+  {
+   "company_name": "voco Dubai (IHG)",
+   "job_title": "Learning & Quality Manager - voco Dubai",
+   "posted_date": "2026-12-11T00:00:00.000Z"
   }
  ],
  "dead_links": [
@@ -301,10 +261,10 @@
    "note": "HTTP 404"
   },
   {
-   "company_id": "danube-properties",
-   "company_name": "Danube Properties",
-   "url": "https://www.danubeproperties.com/careers",
-   "note": "HTTP 404"
+   "company_id": "crescent-petroleum",
+   "company_name": "Crescent Petroleum",
+   "url": "https://careers.crescent.ae/CrescentPetroleum/",
+   "note": "page.goto: net::ERR_CERT_DATE_INVALID at https://c"
   },
   {
    "company_id": "depa-group",
@@ -559,12 +519,6 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://t"
   },
   {
-   "company_id": "wall-street-exchange",
-   "company_name": "Wall Street Exchange",
-   "url": "https://www.wallstreet.ae/careers",
-   "note": "page.goto: net::ERR_CERT_DATE_INVALID at https://w"
-  },
-  {
    "company_id": "dnata",
    "company_name": "dnata",
    "url": "https://careers-dnata.icims.com/jobs/search?pr=1",
@@ -581,11 +535,6 @@
    "company_id": "ajmal-perfumes",
    "company_name": "Ajmal Perfumes",
    "note": "page empty or blocked"
-  },
-  {
-   "company_id": "al-hilal-bank",
-   "company_name": "Al Hilal Bank",
-   "note": "HTTP 403"
   },
   {
    "company_id": "alvarez-and-marsal",
@@ -623,11 +572,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "biogen",
-   "company_name": "Biogen",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "boehringer-ingelheim",
    "company_name": "Boehringer Ingelheim",
    "note": "page empty or blocked"
@@ -635,16 +579,6 @@
   {
    "company_id": "bouygues-energies-services-middle-east",
    "company_name": "Bouygues Energies & Services Middle East",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "british-university-in-dubai-buid",
-   "company_name": "British University in Dubai (BUiD)",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "burjeel-holdings",
-   "company_name": "Burjeel Holdings",
    "note": "HTTP 403"
   },
   {
@@ -673,23 +607,13 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "crowe-uae",
-   "company_name": "Crowe UAE",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "cummins",
-   "company_name": "Cummins",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "decathlon-uae",
    "company_name": "Decathlon UAE",
    "note": "page empty or blocked"
   },
   {
-   "company_id": "dr-reddy-s-laboratories",
-   "company_name": "Dr. Reddy's Laboratories",
+   "company_id": "dubai-college",
+   "company_name": "Dubai College",
    "note": "HTTP 403"
   },
   {
@@ -753,9 +677,9 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gate-gourmet-uae",
-   "company_name": "Gate Gourmet UAE",
-   "note": "HTTP 429"
+   "company_id": "gold-s-gym-uae",
+   "company_name": "Gold's Gym UAE",
+   "note": "HTTP 403"
   },
   {
    "company_id": "hamdan-bin-mohammed-smart-university-hbmsu",
@@ -798,6 +722,11 @@
    "note": "HTTP 429"
   },
   {
+   "company_id": "jotun-uae",
+   "company_name": "Jotun UAE",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "jumeirah-golf-estates",
    "company_name": "Jumeirah Golf Estates",
    "note": "HTTP 403"
@@ -806,6 +735,11 @@
    "company_id": "kezad",
    "company_name": "KEZAD",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "kone-middle-east",
+   "company_name": "KONE Middle East",
+   "note": "HTTP 429"
   },
   {
    "company_id": "khaleej-times",
@@ -823,11 +757,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "llh-hospital",
-   "company_name": "LLH Hospital",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "louvre-abu-dhabi",
    "company_name": "Louvre Abu Dhabi",
    "note": "HTTP 403"
@@ -840,11 +769,6 @@
   {
    "company_id": "msc-mediterranean-shipping-company-uae",
    "company_name": "MSC Mediterranean Shipping Company UAE",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "medeor-hospital",
-   "company_name": "Medeor Hospital",
    "note": "HTTP 403"
   },
   {
@@ -893,6 +817,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "pfizer",
+   "company_name": "Pfizer",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "rasasi-perfumes",
    "company_name": "Rasasi Perfumes",
    "note": "page empty or blocked"
@@ -901,6 +830,11 @@
    "company_id": "rockwell-automation",
    "company_name": "Rockwell Automation",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "smec",
+   "company_name": "SMEC",
+   "note": "HTTP 429"
   },
   {
    "company_id": "starzplay",
@@ -968,11 +902,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "svitzer",
-   "company_name": "Svitzer",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "tuv-sud-middle-east",
    "company_name": "TUV SUD Middle East",
    "note": "HTTP 403"
@@ -1011,11 +940,11 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 70
+   "n": 65
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 28
+   "n": 29
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
@@ -1023,11 +952,11 @@
   },
   {
    "note": "HTTP 404",
-   "n": 19
+   "n": 18
   },
   {
    "note": "page empty or blocked",
-   "n": 11
+   "n": 9
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
@@ -1035,27 +964,27 @@
   },
   {
    "note": "HTTP 429",
-   "n": 6
+   "n": 8
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
    "n": 5
   },
   {
-   "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
-   "n": 4
-  },
-  {
    "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
    "n": 4
   },
   {
-   "note": "page.evaluate: Execution context was des",
-   "n": 2
+   "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
+   "n": 4
   },
   {
-   "note": "HTTP 503",
-   "n": 2
+   "note": "HTTP 401",
+   "n": 1
+  },
+  {
+   "note": "HTTP 500",
+   "n": 1
   },
   {
    "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
