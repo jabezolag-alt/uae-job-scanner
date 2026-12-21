@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-21T19:56:43.355Z",
+ "generated": "2026-12-21T23:12:32.739Z",
  "scan_by_day": [
   {
    "d": "2026-12-21T00:00:00.000Z",
    "total": 1085,
-   "ok": 896,
-   "failed": 189
+   "ok": 905,
+   "failed": 180
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-21T19:56:41.884Z"
+   "max": "2026-12-21T23:12:31.095Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 10
+   "n": 12
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-21T00:00:00.000Z",
-   "n": 17
+   "n": 19
   },
   {
    "d": "2026-12-20T00:00:00.000Z",
@@ -567,11 +567,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "american-school-of-dubai",
-   "company_name": "American School of Dubai",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "baker-mckenzie-middle-east",
    "company_name": "Baker McKenzie Middle East",
    "note": "HTTP 429"
@@ -600,6 +595,11 @@
    "company_id": "big-bus-tours",
    "company_name": "Big Bus Tours",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "biogen",
+   "company_name": "Biogen",
+   "note": "HTTP 429"
   },
   {
    "company_id": "boehringer-ingelheim",
@@ -644,11 +644,6 @@
   {
    "company_id": "crowe-uae",
    "company_name": "Crowe UAE",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "cummins",
-   "company_name": "Cummins",
    "note": "HTTP 403"
   },
   {
@@ -712,11 +707,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "etihad-esco",
-   "company_name": "Etihad ESCO",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "g4s-uae",
    "company_name": "G4S UAE",
    "note": "page empty or blocked"
@@ -725,11 +715,6 @@
    "company_id": "gallagher-arthur-j-gallagher",
    "company_name": "Gallagher (Arthur J. Gallagher)",
    "note": "page empty or blocked"
-  },
-  {
-   "company_id": "gate-gourmet-uae",
-   "company_name": "Gate Gourmet UAE",
-   "note": "HTTP 429"
   },
   {
    "company_id": "hamdan-bin-mohammed-smart-university-hbmsu",
@@ -787,11 +772,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "kone-middle-east",
-   "company_name": "KONE Middle East",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "khaleej-times",
    "company_name": "Khaleej Times",
    "note": "HTTP 403"
@@ -809,6 +789,11 @@
   {
    "company_id": "louvre-abu-dhabi",
    "company_name": "Louvre Abu Dhabi",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "louvre-hotels-group",
+   "company_name": "Louvre Hotels Group",
    "note": "HTTP 403"
   },
   {
@@ -869,11 +854,6 @@
   {
    "company_id": "pfizer",
    "company_name": "Pfizer",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "rtx-raytheon",
-   "company_name": "RTX (Raytheon)",
    "note": "HTTP 403"
   },
   {
@@ -957,11 +937,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "svitzer",
-   "company_name": "Svitzer",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "tuv-sud-middle-east",
    "company_name": "TUV SUD Middle East",
    "note": "HTTP 403"
@@ -975,16 +950,6 @@
    "company_id": "thuraya",
    "company_name": "Thuraya",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "tradeling",
-   "company_name": "Tradeling",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "viatris",
-   "company_name": "Viatris",
-   "note": "page empty or blocked"
   },
   {
    "company_id": "virgin-mobile-uae",
@@ -1005,17 +970,12 @@
    "company_id": "weatherford",
    "company_name": "Weatherford",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "wood-wood-group",
-   "company_name": "Wood (Wood Group)",
-   "note": "HTTP 403"
   }
  ],
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 71
+   "n": 67
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
@@ -1031,31 +991,27 @@
   },
   {
    "note": "page empty or blocked",
-   "n": 11
-  },
-  {
-   "note": "HTTP 429",
-   "n": 10
+   "n": 9
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
    "n": 9
   },
   {
-   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
-   "n": 5
+   "note": "HTTP 429",
+   "n": 8
   },
   {
-   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
-   "n": 4
+   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
+   "n": 5
   },
   {
    "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
    "n": 4
   },
   {
-   "note": "HTTP 401",
-   "n": 1
+   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
+   "n": 4
   },
   {
    "note": "HTTP 500",
@@ -1071,6 +1027,10 @@
   },
   {
    "note": "HTTP 471",
+   "n": 1
+  },
+  {
+   "note": "HTTP 410",
    "n": 1
   }
  ]
