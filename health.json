@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-22T12:16:11.732Z",
+ "generated": "2026-12-22T17:47:58.035Z",
  "scan_by_day": [
   {
    "d": "2026-12-22T00:00:00.000Z",
    "total": 1085,
-   "ok": 905,
-   "failed": 180
+   "ok": 913,
+   "failed": 172
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-22T12:16:09.950Z"
+   "max": "2026-12-22T17:47:56.496Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 9
+   "n": 8
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-22T00:00:00.000Z",
-   "n": 9
+   "n": 17
   },
   {
    "d": "2026-12-21T00:00:00.000Z",
@@ -78,17 +78,17 @@
  ],
  "reviewed_old_unreviewed": [
   {
-   "oldest_unreviewed": "2026-12-22T11:04:35.815Z"
+   "oldest_unreviewed": "2026-12-22T16:51:47.371Z"
   }
  ],
  "seen_jobs_by_status": [
   {
    "status": "skipped",
-   "n": 4433
+   "n": 4441
   },
   {
    "status": "active",
-   "n": 27
+   "n": 28
   },
   {
    "status": "new",
@@ -109,6 +109,11 @@
    "company_name": "Apparel Group",
    "job_title": "Executive - L&D",
    "posted_date": "2026-11-30T00:00:00.000Z"
+  },
+  {
+   "company_name": "Apparel Group",
+   "job_title": "Executive - Talent & Performance",
+   "posted_date": "2026-12-22T00:00:00.000Z"
   },
   {
    "company_name": "AstraZeneca",
@@ -168,12 +173,12 @@
   {
    "company_name": "NMDC Group",
    "job_title": "SR CAPABILITY DEVELOPMENT & CULTURE OFFICER",
-   "posted_date": "2026-11-17T00:00:00.000Z"
+   "posted_date": null
   },
   {
    "company_name": "NMDC Group",
    "job_title": "SR CAPABILITY DEVELOPMENT & CULTURE OFFICER",
-   "posted_date": null
+   "posted_date": "2026-11-17T00:00:00.000Z"
   },
   {
    "company_name": "PureHealth Group / TalentOne",
@@ -442,12 +447,6 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://c"
   },
   {
-   "company_id": "metito",
-   "company_name": "Metito",
-   "url": "https://www.metito.com/careers/",
-   "note": "page.goto: net::ERR_CERT_DATE_INVALID at https://w"
-  },
-  {
    "company_id": "mohammed-bin-rashid-housing-establishment",
    "company_name": "Mohammed Bin Rashid Housing Establishment",
    "url": "https://www.mbrhe.ae",
@@ -567,6 +566,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "azizi-developments",
+   "company_name": "Azizi Developments",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "baker-mckenzie-middle-east",
    "company_name": "Baker McKenzie Middle East",
    "note": "HTTP 429"
@@ -595,11 +599,6 @@
    "company_id": "big-bus-tours",
    "company_name": "Big Bus Tours",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "biogen",
-   "company_name": "Biogen",
-   "note": "page empty or blocked"
   },
   {
    "company_id": "boehringer-ingelheim",
@@ -642,16 +641,6 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "cummins",
-   "company_name": "Cummins",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "dewa",
-   "company_name": "DEWA (Dubai Electricity & Water)",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "decathlon-uae",
    "company_name": "Decathlon UAE",
    "note": "page empty or blocked"
@@ -665,6 +654,11 @@
    "company_id": "dubai-financial-market-dfm",
    "company_name": "Dubai Financial Market (DFM)",
    "note": "HTTP 429"
+  },
+  {
+   "company_id": "dubai-hills-estate",
+   "company_name": "Dubai Hills Estate",
+   "note": "HTTP 403"
   },
   {
    "company_id": "difc",
@@ -687,11 +681,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "eagle-hills",
-   "company_name": "Eagle Hills",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "easa-saleh-al-gurg-group",
    "company_name": "Easa Saleh Al Gurg Group",
    "note": "HTTP 403"
@@ -702,6 +691,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "flowserve",
+   "company_name": "Flowserve",
+   "note": "page empty or blocked"
+  },
+  {
    "company_id": "g4s-uae",
    "company_name": "G4S UAE",
    "note": "page empty or blocked"
@@ -710,11 +704,6 @@
    "company_id": "gallagher-arthur-j-gallagher",
    "company_name": "Gallagher (Arthur J. Gallagher)",
    "note": "page empty or blocked"
-  },
-  {
-   "company_id": "gold-s-gym-uae",
-   "company_name": "Gold's Gym UAE",
-   "note": "HTTP 403"
   },
   {
    "company_id": "hamdan-bin-mohammed-smart-university-hbmsu",
@@ -752,16 +741,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "ipsen",
-   "company_name": "Ipsen",
-   "note": "page empty or blocked"
-  },
-  {
-   "company_id": "jotun-uae",
-   "company_name": "Jotun UAE",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "jumeirah-golf-estates",
    "company_name": "Jumeirah Golf Estates",
    "note": "HTTP 403"
@@ -782,8 +761,8 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "kimberly-clark-middle-east",
-   "company_name": "Kimberly-Clark Middle East",
+   "company_id": "larsen-toubro-middle-east",
+   "company_name": "Larsen & Toubro (Middle East)",
    "note": "HTTP 403"
   },
   {
@@ -810,6 +789,11 @@
    "company_id": "mohammed-bin-rashid-al-maktoum-global-initiatives",
    "company_name": "Mohammed bin Rashid Al Maktoum Global Initiatives",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "nov",
+   "company_name": "NOV",
+   "note": "HTTP 429"
   },
   {
    "company_id": "nakheel",
@@ -932,11 +916,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "svitzer",
-   "company_name": "Svitzer",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "tuv-sud-middle-east",
    "company_name": "TUV SUD Middle East",
    "note": "HTTP 403"
@@ -975,7 +954,7 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 66
+   "n": 65
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
@@ -991,38 +970,30 @@
   },
   {
    "note": "page empty or blocked",
-   "n": 14
+   "n": 10
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
-   "n": 9
+   "n": 8
+  },
+  {
+   "note": "HTTP 429",
+   "n": 5
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
    "n": 5
   },
   {
-   "note": "HTTP 429",
-   "n": 4
-  },
-  {
-   "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
-   "n": 4
-  },
-  {
    "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
    "n": 4
   },
   {
-   "note": "HTTP 503",
-   "n": 2
+   "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
+   "n": 3
   },
   {
-   "note": "HTTP 500",
-   "n": 1
-  },
-  {
-   "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
+   "note": "HTTP 401",
    "n": 1
   },
   {
@@ -1030,7 +1001,15 @@
    "n": 1
   },
   {
+   "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
+   "n": 1
+  },
+  {
    "note": "HTTP 521",
+   "n": 1
+  },
+  {
+   "note": "HTTP 471",
    "n": 1
   }
  ]
