@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-22T17:47:58.035Z",
+ "generated": "2026-12-22T21:14:33.865Z",
  "scan_by_day": [
   {
    "d": "2026-12-22T00:00:00.000Z",
    "total": 1085,
-   "ok": 913,
-   "failed": 172
+   "ok": 904,
+   "failed": 181
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-22T17:47:56.496Z"
+   "max": "2026-12-22T21:14:30.700Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 8
+   "n": 11
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-22T00:00:00.000Z",
-   "n": 17
+   "n": 20
   },
   {
    "d": "2026-12-21T00:00:00.000Z",
@@ -641,6 +641,16 @@
    "note": "page empty or blocked"
   },
   {
+   "company_id": "crowe-uae",
+   "company_name": "Crowe UAE",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "cummins",
+   "company_name": "Cummins",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "decathlon-uae",
    "company_name": "Decathlon UAE",
    "note": "page empty or blocked"
@@ -681,6 +691,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "eagle-hills",
+   "company_name": "Eagle Hills",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "easa-saleh-al-gurg-group",
    "company_name": "Easa Saleh Al Gurg Group",
    "note": "HTTP 403"
@@ -691,11 +706,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "flowserve",
-   "company_name": "Flowserve",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "g4s-uae",
    "company_name": "G4S UAE",
    "note": "page empty or blocked"
@@ -704,6 +714,16 @@
    "company_id": "gallagher-arthur-j-gallagher",
    "company_name": "Gallagher (Arthur J. Gallagher)",
    "note": "page empty or blocked"
+  },
+  {
+   "company_id": "gilead-sciences",
+   "company_name": "Gilead Sciences",
+   "note": "HTTP 429"
+  },
+  {
+   "company_id": "gold-s-gym-uae",
+   "company_name": "Gold's Gym UAE",
+   "note": "HTTP 403"
   },
   {
    "company_id": "hamdan-bin-mohammed-smart-university-hbmsu",
@@ -741,6 +761,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "jotun-uae",
+   "company_name": "Jotun UAE",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "jumeirah-golf-estates",
    "company_name": "Jumeirah Golf Estates",
    "note": "HTTP 403"
@@ -759,6 +784,11 @@
    "company_id": "khansaheb-civil-engineering",
    "company_name": "Khansaheb Civil Engineering",
    "note": "page empty or blocked"
+  },
+  {
+   "company_id": "kimberly-clark-middle-east",
+   "company_name": "Kimberly-Clark Middle East",
+   "note": "HTTP 403"
   },
   {
    "company_id": "larsen-toubro-middle-east",
@@ -789,11 +819,6 @@
    "company_id": "mohammed-bin-rashid-al-maktoum-global-initiatives",
    "company_name": "Mohammed bin Rashid Al Maktoum Global Initiatives",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "nov",
-   "company_name": "NOV",
-   "note": "HTTP 429"
   },
   {
    "company_id": "nakheel",
@@ -828,6 +853,11 @@
   {
    "company_id": "oberoi-hotels-resorts",
    "company_name": "Oberoi Hotels & Resorts",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "oliver-wyman-middle-east",
+   "company_name": "Oliver Wyman Middle East",
    "note": "HTTP 403"
   },
   {
@@ -954,11 +984,11 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 65
+   "n": 71
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 26
+   "n": 28
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
@@ -970,15 +1000,15 @@
   },
   {
    "note": "page empty or blocked",
-   "n": 10
+   "n": 9
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
-   "n": 8
+   "n": 9
   },
   {
    "note": "HTTP 429",
-   "n": 5
+   "n": 6
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
@@ -997,7 +1027,7 @@
    "n": 1
   },
   {
-   "note": "HTTP 400",
+   "note": "HTTP 500",
    "n": 1
   },
   {
@@ -1005,11 +1035,11 @@
    "n": 1
   },
   {
-   "note": "HTTP 521",
+   "note": "HTTP 400",
    "n": 1
   },
   {
-   "note": "HTTP 471",
+   "note": "HTTP 521",
    "n": 1
   }
  ]
