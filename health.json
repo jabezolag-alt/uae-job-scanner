@@ -1,24 +1,28 @@
 {
- "generated": "2026-12-22T21:14:33.865Z",
+ "generated": "2026-12-23T12:22:54.328Z",
  "scan_by_day": [
   {
-   "d": "2026-12-22T00:00:00.000Z",
+   "d": "2026-12-23T00:00:00.000Z",
    "total": 1085,
-   "ok": 904,
-   "failed": 181
+   "ok": 898,
+   "failed": 187
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-22T21:14:30.700Z"
+   "max": "2026-12-23T12:22:52.817Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 11
+   "n": 7
   }
  ],
  "candidates_by_day": [
+  {
+   "d": "2026-12-23T00:00:00.000Z",
+   "n": 7
+  },
   {
    "d": "2026-12-22T00:00:00.000Z",
    "n": 20
@@ -70,21 +74,17 @@
   {
    "d": "2026-12-09T00:00:00.000Z",
    "n": 25
-  },
-  {
-   "d": "2026-12-08T00:00:00.000Z",
-   "n": 19
   }
  ],
  "reviewed_old_unreviewed": [
   {
-   "oldest_unreviewed": "2026-12-22T16:51:47.371Z"
+   "oldest_unreviewed": "2026-12-23T11:20:35.152Z"
   }
  ],
  "seen_jobs_by_status": [
   {
    "status": "skipped",
-   "n": 4441
+   "n": 4452
   },
   {
    "status": "active",
@@ -96,7 +96,7 @@
   },
   {
    "status": "deleted",
-   "n": 44
+   "n": 46
   }
  ],
  "recent_active": [
@@ -291,12 +291,6 @@
    "note": "HTTP 404"
   },
   {
-   "company_id": "crescent-petroleum",
-   "company_name": "Crescent Petroleum",
-   "url": "https://careers.crescent.ae/CrescentPetroleum/",
-   "note": "page.goto: net::ERR_CERT_DATE_INVALID at https://c"
-  },
-  {
    "company_id": "danube-properties",
    "company_name": "Danube Properties",
    "url": "https://www.danubeproperties.com/careers",
@@ -399,6 +393,12 @@
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht"
   },
   {
+   "company_id": "forvis-mazars",
+   "company_name": "Forvis Mazars",
+   "url": "https://www.forvismazars.com/ae/en/join-us/apply-for-latest-openings",
+   "note": "HTTP 404"
+  },
+  {
    "company_id": "gac-gulf-agency-company",
    "company_name": "GAC (Gulf Agency Company)",
    "url": "https://www.gac.com/careers",
@@ -469,12 +469,6 @@
    "company_name": "Nabors",
    "url": "https://careers.nabors.com",
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://c"
-  },
-  {
-   "company_id": "national-paints",
-   "company_name": "National Paints",
-   "url": "https://www.national-paints.com/careers",
-   "note": "page.goto: net::ERR_CONNECTION_CLOSED at https://w"
   },
   {
    "company_id": "nyuad",
@@ -601,6 +595,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "biogen",
+   "company_name": "Biogen",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "boehringer-ingelheim",
    "company_name": "Boehringer Ingelheim",
    "note": "page empty or blocked"
@@ -706,6 +705,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "ericsson-uae",
+   "company_name": "Ericsson UAE",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "g4s-uae",
    "company_name": "G4S UAE",
    "note": "page empty or blocked"
@@ -716,14 +720,9 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gilead-sciences",
-   "company_name": "Gilead Sciences",
+   "company_id": "gate-gourmet-uae",
+   "company_name": "Gate Gourmet UAE",
    "note": "HTTP 429"
-  },
-  {
-   "company_id": "gold-s-gym-uae",
-   "company_name": "Gold's Gym UAE",
-   "note": "HTTP 403"
   },
   {
    "company_id": "hamdan-bin-mohammed-smart-university-hbmsu",
@@ -756,13 +755,18 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "invesco",
+   "company_name": "Invesco",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "invest-bank",
    "company_name": "Invest Bank",
    "note": "HTTP 403"
   },
   {
-   "company_id": "jotun-uae",
-   "company_name": "Jotun UAE",
+   "company_id": "ipsen",
+   "company_name": "Ipsen",
    "note": "HTTP 429"
   },
   {
@@ -856,8 +860,8 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "oliver-wyman-middle-east",
-   "company_name": "Oliver Wyman Middle East",
+   "company_id": "olam",
+   "company_name": "Olam",
    "note": "HTTP 403"
   },
   {
@@ -879,6 +883,11 @@
    "company_id": "rockwell-automation",
    "company_name": "Rockwell Automation",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "smec",
+   "company_name": "SMEC",
+   "note": "HTTP 429"
   },
   {
    "company_id": "starzplay",
@@ -946,6 +955,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "svitzer",
+   "company_name": "Svitzer",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "tuv-sud-middle-east",
    "company_name": "TUV SUD Middle East",
    "note": "HTTP 403"
@@ -984,11 +998,11 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 71
+   "n": 72
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 28
+   "n": 29
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
@@ -996,19 +1010,19 @@
   },
   {
    "note": "HTTP 404",
-   "n": 18
+   "n": 19
   },
   {
    "note": "page empty or blocked",
    "n": 9
   },
   {
-   "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
+   "note": "HTTP 429",
    "n": 9
   },
   {
-   "note": "HTTP 429",
-   "n": 6
+   "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
+   "n": 8
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
@@ -1019,19 +1033,15 @@
    "n": 4
   },
   {
-   "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
-   "n": 3
+   "note": "page.evaluate: Execution context was des",
+   "n": 2
   },
   {
-   "note": "HTTP 401",
-   "n": 1
+   "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
+   "n": 2
   },
   {
    "note": "HTTP 500",
-   "n": 1
-  },
-  {
-   "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
    "n": 1
   },
   {
@@ -1040,6 +1050,10 @@
   },
   {
    "note": "HTTP 521",
+   "n": 1
+  },
+  {
+   "note": "HTTP 471",
    "n": 1
   }
  ]
