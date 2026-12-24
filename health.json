@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T12:25:13.127Z",
+ "generated": "2026-12-24T17:29:10.935Z",
  "scan_by_day": [
   {
    "d": "2026-12-24T00:00:00.000Z",
@@ -10,18 +10,18 @@
  ],
  "last_scan": [
   {
-   "max": "2026-12-24T12:25:11.539Z"
+   "max": "2026-12-24T17:29:09.182Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 12
+   "n": 1
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-24T00:00:00.000Z",
-   "n": 12
+   "n": 13
   },
   {
    "d": "2026-12-23T00:00:00.000Z",
@@ -78,17 +78,17 @@
  ],
  "reviewed_old_unreviewed": [
   {
-   "oldest_unreviewed": "2026-12-24T11:27:07.192Z"
+   "oldest_unreviewed": "2026-12-24T16:47:51.512Z"
   }
  ],
  "seen_jobs_by_status": [
   {
    "status": "skipped",
-   "n": 4465
+   "n": 4476
   },
   {
    "status": "active",
-   "n": 30
+   "n": 31
   },
   {
    "status": "new",
@@ -137,13 +137,13 @@
   },
   {
    "company_name": "Confidential",
-   "job_title": "Talent Development Executive",
-   "posted_date": "2026-12-18T00:00:00.000Z"
+   "job_title": "Learning and Development Manager",
+   "posted_date": "2026-12-21T00:00:00.000Z"
   },
   {
    "company_name": "Confidential",
-   "job_title": "Learning and Development Manager",
-   "posted_date": "2026-12-21T00:00:00.000Z"
+   "job_title": "Talent Development Executive",
+   "posted_date": "2026-12-18T00:00:00.000Z"
   },
   {
    "company_name": "Dubai Investments",
@@ -166,6 +166,11 @@
    "posted_date": "2026-12-16T00:00:00.000Z"
   },
   {
+   "company_name": "Hilton UAE",
+   "job_title": "Learning & Development Executive",
+   "posted_date": "2026-12-24T00:00:00.000Z"
+  },
+  {
    "company_name": "IHG Hotels & Resorts UAE",
    "job_title": "Training Manager - Holiday Inn & Suites Dubai Science Park",
    "posted_date": null
@@ -178,12 +183,12 @@
   {
    "company_name": "NMDC Group",
    "job_title": "SR CAPABILITY DEVELOPMENT & CULTURE OFFICER",
-   "posted_date": "2026-11-17T00:00:00.000Z"
+   "posted_date": null
   },
   {
    "company_name": "NMDC Group",
    "job_title": "SR CAPABILITY DEVELOPMENT & CULTURE OFFICER",
-   "posted_date": null
+   "posted_date": "2026-11-17T00:00:00.000Z"
   },
   {
    "company_name": "PureHealth Group / TalentOne",
@@ -197,13 +202,13 @@
   },
   {
    "company_name": "Rixos Hotels",
-   "job_title": "People and Development Manager",
-   "posted_date": "2026-12-22T00:00:00.000Z"
+   "job_title": "Manager Learning and Development",
+   "posted_date": "2026-11-15T00:00:00.000Z"
   },
   {
    "company_name": "Rixos Hotels",
-   "job_title": "Manager Learning and Development",
-   "posted_date": "2026-11-15T00:00:00.000Z"
+   "job_title": "People and Development Manager",
+   "posted_date": "2026-12-22T00:00:00.000Z"
   },
   {
    "company_name": "Roads & Transport Authority (RTA)",
@@ -244,11 +249,6 @@
    "company_name": "WhiteCrow Research",
    "job_title": "Senior Executive - Talent Management",
    "posted_date": "2026-12-16T00:00:00.000Z"
-  },
-  {
-   "company_name": "voco Dubai (IHG)",
-   "job_title": "Learning & Quality Manager - voco Dubai",
-   "posted_date": "2026-12-11T00:00:00.000Z"
   }
  ],
  "dead_links": [
@@ -268,6 +268,12 @@
    "company_id": "al-ghurair-foods",
    "company_name": "Al Ghurair Foods",
    "url": "https://www.alghurairfoods.com",
+   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht"
+  },
+  {
+   "company_id": "al-islami-foods",
+   "company_name": "Al Islami Foods",
+   "url": "https://www.alislami.ae",
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht"
   },
   {
@@ -599,11 +605,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "biogen",
-   "company_name": "Biogen",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "boehringer-ingelheim",
    "company_name": "Boehringer Ingelheim",
    "note": "page empty or blocked"
@@ -724,9 +725,9 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gate-gourmet-uae",
-   "company_name": "Gate Gourmet UAE",
-   "note": "HTTP 429"
+   "company_id": "habib-bank-ag-zurich",
+   "company_name": "Habib Bank AG Zurich (UAE)",
+   "note": "HTTP 403"
   },
   {
    "company_id": "hamdan-bin-mohammed-smart-university-hbmsu",
@@ -764,8 +765,8 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "ipsen",
-   "company_name": "Ipsen",
+   "company_id": "jotun-uae",
+   "company_name": "Jotun UAE",
    "note": "HTTP 429"
   },
   {
@@ -777,11 +778,6 @@
    "company_id": "kezad",
    "company_name": "KEZAD",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "kone-middle-east",
-   "company_name": "KONE Middle East",
-   "note": "HTTP 429"
   },
   {
    "company_id": "khaleej-times",
@@ -811,6 +807,11 @@
   {
    "company_id": "louvre-abu-dhabi",
    "company_name": "Louvre Abu Dhabi",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "louvre-hotels-group",
+   "company_name": "Louvre Hotels Group",
    "note": "HTTP 403"
   },
   {
@@ -959,11 +960,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "svitzer",
-   "company_name": "Svitzer",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "tuv-sud-middle-east",
    "company_name": "TUV SUD Middle East",
    "note": "HTTP 403"
@@ -977,11 +973,6 @@
    "company_id": "thuraya",
    "company_name": "Thuraya",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "viatris",
-   "company_name": "Viatris",
-   "note": "page empty or blocked"
   },
   {
    "company_id": "virgin-mobile-uae",
@@ -1002,16 +993,21 @@
    "company_id": "weatherford",
    "company_name": "Weatherford",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "wood-wood-group",
+   "company_name": "Wood (Wood Group)",
+   "note": "HTTP 403"
   }
  ],
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 72
+   "n": 75
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 30
+   "n": 29
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
@@ -1023,34 +1019,34 @@
   },
   {
    "note": "page empty or blocked",
-   "n": 10
+   "n": 9
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
    "n": 9
   },
   {
-   "note": "HTTP 429",
-   "n": 9
+   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
+   "n": 5
   },
   {
-   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
-   "n": 4
+   "note": "HTTP 429",
+   "n": 5
   },
   {
    "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
    "n": 4
   },
   {
-   "note": "page.goto: net::ERR_CONNECTION_REFUSED a",
+   "note": "HTTP 503",
+   "n": 2
+  },
+  {
+   "note": "page.evaluate: Execution context was des",
    "n": 1
   },
   {
    "note": "HTTP 410",
-   "n": 1
-  },
-  {
-   "note": "HTTP 503",
    "n": 1
   },
   {
