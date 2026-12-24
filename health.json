@@ -1,24 +1,28 @@
 {
- "generated": "2026-12-23T21:00:47.682Z",
+ "generated": "2026-12-24T12:25:13.127Z",
  "scan_by_day": [
   {
-   "d": "2026-12-23T00:00:00.000Z",
+   "d": "2026-12-24T00:00:00.000Z",
    "total": 1085,
-   "ok": 892,
-   "failed": 193
+   "ok": 896,
+   "failed": 189
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-23T21:00:46.206Z"
+   "max": "2026-12-24T12:25:11.539Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 6
+   "n": 12
   }
  ],
  "candidates_by_day": [
+  {
+   "d": "2026-12-24T00:00:00.000Z",
+   "n": 12
+  },
   {
    "d": "2026-12-23T00:00:00.000Z",
    "n": 13
@@ -70,21 +74,17 @@
   {
    "d": "2026-12-10T00:00:00.000Z",
    "n": 31
-  },
-  {
-   "d": "2026-12-09T00:00:00.000Z",
-   "n": 25
   }
  ],
  "reviewed_old_unreviewed": [
   {
-   "oldest_unreviewed": "2026-12-23T16:29:57.283Z"
+   "oldest_unreviewed": "2026-12-24T11:27:07.192Z"
   }
  ],
  "seen_jobs_by_status": [
   {
    "status": "skipped",
-   "n": 4459
+   "n": 4465
   },
   {
    "status": "active",
@@ -259,15 +259,15 @@
    "note": "HTTP 404"
   },
   {
+   "company_id": "adnic-abu-dhabi-national-insurance",
+   "company_name": "ADNIC (Abu Dhabi National Insurance)",
+   "url": "https://adnic.ae/current-job-openings",
+   "note": "HTTP 404"
+  },
+  {
    "company_id": "al-ghurair-foods",
    "company_name": "Al Ghurair Foods",
    "url": "https://www.alghurairfoods.com",
-   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht"
-  },
-  {
-   "company_id": "al-islami-foods",
-   "company_name": "Al Islami Foods",
-   "url": "https://www.alislami.ae",
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht"
   },
   {
@@ -301,12 +301,6 @@
    "note": "HTTP 404"
   },
   {
-   "company_id": "danube-properties",
-   "company_name": "Danube Properties",
-   "url": "https://www.danubeproperties.com/careers",
-   "note": "HTTP 404"
-  },
-  {
    "company_id": "depa-group",
    "company_name": "Depa Group",
    "url": "https://www.depa.com/careers",
@@ -329,12 +323,6 @@
    "company_name": "Digital14",
    "url": "https://www.digital14.com",
    "note": "page.goto: net::ERR_CERT_DATE_INVALID at https://w"
-  },
-  {
-   "company_id": "dr-sulaiman-al-habib-medical-group",
-   "company_name": "Dr. Sulaiman Al Habib Medical Group",
-   "url": "https://talents.hmg.com/",
-   "note": "page.goto: net::ERR_CERT_DATE_INVALID at https://t"
   },
   {
    "company_id": "drydocks-world",
@@ -571,18 +559,8 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "alshaya-group",
-   "company_name": "Alshaya Group",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "alvarez-and-marsal",
    "company_name": "Alvarez & Marsal",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "american-school-of-dubai",
-   "company_name": "American School of Dubai",
    "note": "HTTP 403"
   },
   {
@@ -641,6 +619,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "burjeel-holdings",
+   "company_name": "Burjeel Holdings",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "cma-cgm",
    "company_name": "CMA CGM",
    "note": "HTTP 403"
@@ -679,11 +662,6 @@
    "company_id": "decathlon-uae",
    "company_name": "Decathlon UAE",
    "note": "page empty or blocked"
-  },
-  {
-   "company_id": "dubai-college",
-   "company_name": "Dubai College",
-   "note": "HTTP 403"
   },
   {
    "company_id": "dubai-department-of-economy-and-tourism-det",
@@ -733,11 +711,6 @@
   {
    "company_id": "emax",
    "company_name": "Emax",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "ericsson-uae",
-   "company_name": "Ericsson UAE",
    "note": "HTTP 403"
   },
   {
@@ -796,11 +769,6 @@
    "note": "HTTP 429"
   },
   {
-   "company_id": "jotun-uae",
-   "company_name": "Jotun UAE",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "jumeirah-golf-estates",
    "company_name": "Jumeirah Golf Estates",
    "note": "HTTP 403"
@@ -831,13 +799,18 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "louvre-abu-dhabi",
-   "company_name": "Louvre Abu Dhabi",
+   "company_id": "llh-hospital",
+   "company_name": "LLH Hospital",
    "note": "HTTP 403"
   },
   {
-   "company_id": "louvre-hotels-group",
-   "company_name": "Louvre Hotels Group",
+   "company_id": "larsen-toubro-middle-east",
+   "company_name": "Larsen & Toubro (Middle East)",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "louvre-abu-dhabi",
+   "company_name": "Louvre Abu Dhabi",
    "note": "HTTP 403"
   },
   {
@@ -848,6 +821,11 @@
   {
    "company_id": "mandarin-oriental-hotel-group",
    "company_name": "Mandarin Oriental Hotel Group",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "medeor-hospital",
+   "company_name": "Medeor Hospital",
    "note": "HTTP 403"
   },
   {
@@ -914,11 +892,6 @@
    "company_id": "rockwell-automation",
    "company_name": "Rockwell Automation",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "smec",
-   "company_name": "SMEC",
-   "note": "page empty or blocked"
   },
   {
    "company_id": "starzplay",
@@ -1006,9 +979,9 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "tradeling",
-   "company_name": "Tradeling",
-   "note": "HTTP 403"
+   "company_id": "viatris",
+   "company_name": "Viatris",
+   "note": "page empty or blocked"
   },
   {
    "company_id": "virgin-mobile-uae",
@@ -1029,26 +1002,16 @@
    "company_id": "weatherford",
    "company_name": "Weatherford",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "wood-wood-group",
-   "company_name": "Wood (Wood Group)",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "du-eitc",
-   "company_name": "du (EITC)",
-   "note": "page empty or blocked"
   }
  ],
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 75
+   "n": 72
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 27
+   "n": 30
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
@@ -1060,10 +1023,6 @@
   },
   {
    "note": "page empty or blocked",
-   "n": 11
-  },
-  {
-   "note": "HTTP 429",
    "n": 10
   },
   {
@@ -1071,35 +1030,39 @@
    "n": 9
   },
   {
+   "note": "HTTP 429",
+   "n": 9
+  },
+  {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
-   "n": 5
+   "n": 4
   },
   {
    "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
    "n": 4
   },
   {
-   "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
-   "n": 2
+   "note": "page.goto: net::ERR_CONNECTION_REFUSED a",
+   "n": 1
   },
   {
-   "note": "HTTP 400",
-   "n": 2
+   "note": "HTTP 410",
+   "n": 1
+  },
+  {
+   "note": "HTTP 503",
+   "n": 1
+  },
+  {
+   "note": "HTTP 522",
+   "n": 1
+  },
+  {
+   "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
+   "n": 1
   },
   {
    "note": "HTTP 401",
-   "n": 1
-  },
-  {
-   "note": "HTTP 500",
-   "n": 1
-  },
-  {
-   "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
-   "n": 1
-  },
-  {
-   "note": "HTTP 521",
    "n": 1
   }
  ]
