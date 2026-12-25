@@ -1,33 +1,27 @@
 {
- "generated": "2026-12-25T12:18:42.880Z",
+ "generated": "2026-12-25T17:32:41.545Z",
  "scan_by_day": [
   {
    "d": "2026-12-25T00:00:00.000Z",
-   "total": 827,
-   "ok": 687,
-   "failed": 140
-  },
-  {
-   "d": "2026-12-24T00:00:00.000Z",
-   "total": 258,
-   "ok": 199,
-   "failed": 59
+   "total": 1085,
+   "ok": 895,
+   "failed": 190
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-25T12:18:39.947Z"
+   "max": "2026-12-25T17:32:40.078Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 6
+   "n": 2
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-25T00:00:00.000Z",
-   "n": 6
+   "n": 8
   },
   {
    "d": "2026-12-24T00:00:00.000Z",
@@ -84,17 +78,17 @@
  ],
  "reviewed_old_unreviewed": [
   {
-   "oldest_unreviewed": "2026-12-25T11:36:02.870Z"
+   "oldest_unreviewed": "2026-12-25T17:02:46.226Z"
   }
  ],
  "seen_jobs_by_status": [
   {
    "status": "skipped",
-   "n": 4486
+   "n": 4490
   },
   {
    "status": "active",
-   "n": 33
+   "n": 35
   },
   {
    "status": "new",
@@ -177,6 +171,11 @@
    "posted_date": "2026-12-24T00:00:00.000Z"
   },
   {
+   "company_name": "Hilton UAE",
+   "job_title": "Director of Learning & Development | The Mangroves Abu Dhabi, LXR Hotels & Resorts",
+   "posted_date": "2026-12-25T00:00:00.000Z"
+  },
+  {
    "company_name": "IHG Hotels & Resorts UAE",
    "job_title": "Training Manager - Holiday Inn & Suites Dubai Science Park",
    "posted_date": null
@@ -189,12 +188,12 @@
   {
    "company_name": "NMDC Group",
    "job_title": "SR CAPABILITY DEVELOPMENT & CULTURE OFFICER",
-   "posted_date": "2026-11-17T00:00:00.000Z"
+   "posted_date": null
   },
   {
    "company_name": "NMDC Group",
    "job_title": "SR CAPABILITY DEVELOPMENT & CULTURE OFFICER",
-   "posted_date": null
+   "posted_date": "2026-11-17T00:00:00.000Z"
   },
   {
    "company_name": "PureHealth Group / TalentOne",
@@ -232,6 +231,11 @@
    "posted_date": "2026-11-04T00:00:00.000Z"
   },
   {
+   "company_name": "Sacoor Brothers",
+   "job_title": "Learning & Development Specialist - Arabic Speaker",
+   "posted_date": "2026-12-25T00:00:00.000Z"
+  },
+  {
    "company_name": "TalentTide",
    "job_title": "Senior Manager - Talent Management",
    "posted_date": "2026-12-16T00:00:00.000Z"
@@ -245,16 +249,6 @@
    "company_name": "The Luxury Collection",
    "job_title": "Quality & Training Manager",
    "posted_date": "2026-12-02T00:00:00.000Z"
-  },
-  {
-   "company_name": "UAE General Civil Aviation Authority",
-   "job_title": "Specialist – Talent Management Operations",
-   "posted_date": "2026-12-11T00:00:00.000Z"
-  },
-  {
-   "company_name": "Venco Imtiaz Contracting Co",
-   "job_title": "Learning and Development Manager",
-   "posted_date": "2026-12-24T00:00:00.000Z"
   }
  ],
  "dead_links": [
@@ -295,12 +289,6 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://w"
   },
   {
-   "company_id": "atlas-copco",
-   "company_name": "Atlas Copco",
-   "url": "http://www.atlascopcogroup.com/en/careers",
-   "note": "HTTP 404"
-  },
-  {
    "company_id": "bin-hendi-group",
    "company_name": "Bin Hendi Group",
    "url": "https://www.binhendi.com",
@@ -310,6 +298,18 @@
    "company_id": "conares",
    "company_name": "Conares",
    "url": "https://www.conares.com/careers",
+   "note": "HTTP 404"
+  },
+  {
+   "company_id": "dnv",
+   "company_name": "DNV",
+   "url": "https://jobs.dnv.com/",
+   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAME_ALERT at"
+  },
+  {
+   "company_id": "danube-properties",
+   "company_name": "Danube Properties",
+   "url": "https://www.danubeproperties.com/careers",
    "note": "HTTP 404"
   },
   {
@@ -481,12 +481,6 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://c"
   },
   {
-   "company_id": "national-paints",
-   "company_name": "National Paints",
-   "url": "https://www.national-paints.com/careers",
-   "note": "page.goto: net::ERR_CONNECTION_CLOSED at https://w"
-  },
-  {
    "company_id": "nyuad",
    "company_name": "New York University Abu Dhabi (NYUAD)",
    "url": "https://abudhabi-nyu.icims.com/",
@@ -571,8 +565,18 @@
    "note": "page empty or blocked"
   },
   {
+   "company_id": "alshaya-group",
+   "company_name": "Alshaya Group",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "alvarez-and-marsal",
    "company_name": "Alvarez & Marsal",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "aon-uae",
+   "company_name": "Aon (UAE)",
    "note": "HTTP 403"
   },
   {
@@ -666,19 +670,14 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "cummins",
-   "company_name": "Cummins",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "dewa",
-   "company_name": "DEWA (Dubai Electricity & Water)",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "decathlon-uae",
    "company_name": "Decathlon UAE",
    "note": "page empty or blocked"
+  },
+  {
+   "company_id": "dubai-college",
+   "company_name": "Dubai College",
+   "note": "HTTP 403"
   },
   {
    "company_id": "dubai-department-of-economy-and-tourism-det",
@@ -751,11 +750,6 @@
    "note": "HTTP 429"
   },
   {
-   "company_id": "gold-s-gym-uae",
-   "company_name": "Gold's Gym UAE",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "habib-bank-ag-zurich",
    "company_name": "Habib Bank AG Zurich (UAE)",
    "note": "HTTP 403"
@@ -814,11 +808,6 @@
    "company_id": "kezad",
    "company_name": "KEZAD",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "kone-middle-east",
-   "company_name": "KONE Middle East",
-   "note": "HTTP 429"
   },
   {
    "company_id": "khaleej-times",
@@ -911,11 +900,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "olam",
-   "company_name": "Olam",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "otis-elevator-uae",
    "company_name": "Otis Elevator (UAE)",
    "note": "HTTP 403"
@@ -934,11 +918,6 @@
    "company_id": "rockwell-automation",
    "company_name": "Rockwell Automation",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "smec",
-   "company_name": "SMEC",
-   "note": "HTTP 429"
   },
   {
    "company_id": "starzplay",
@@ -1006,11 +985,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "tuv-sud-middle-east",
-   "company_name": "TUV SUD Middle East",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "tata-consultancy-services-tcs-uae",
    "company_name": "Tata Consultancy Services (TCS) UAE",
    "note": "HTTP 403"
@@ -1044,11 +1018,11 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 76
+   "n": 75
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 31
+   "n": 25
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
@@ -1059,16 +1033,16 @@
    "n": 19
   },
   {
-   "note": "HTTP 429",
-   "n": 10
+   "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
+   "n": 9
   },
   {
    "note": "page empty or blocked",
-   "n": 10
+   "n": 9
   },
   {
-   "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
-   "n": 9
+   "note": "HTTP 429",
+   "n": 8
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
@@ -1076,15 +1050,15 @@
   },
   {
    "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
-   "n": 4
-  },
-  {
-   "note": "page.evaluate: Execution context was des",
-   "n": 2
+   "n": 5
   },
   {
    "note": "HTTP 503",
-   "n": 2
+   "n": 3
+  },
+  {
+   "note": "HTTP 410",
+   "n": 1
   },
   {
    "note": "HTTP 522",
@@ -1095,11 +1069,11 @@
    "n": 1
   },
   {
-   "note": "HTTP 401",
+   "note": "page.goto: net::ERR_CONNECTION_RESET at ",
    "n": 1
   },
   {
-   "note": "HTTP 500",
+   "note": "HTTP 401",
    "n": 1
   }
  ]
