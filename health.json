@@ -1,24 +1,34 @@
 {
- "generated": "2026-12-24T21:02:10.718Z",
+ "generated": "2026-12-25T12:18:42.880Z",
  "scan_by_day": [
   {
+   "d": "2026-12-25T00:00:00.000Z",
+   "total": 827,
+   "ok": 687,
+   "failed": 140
+  },
+  {
    "d": "2026-12-24T00:00:00.000Z",
-   "total": 1085,
-   "ok": 888,
-   "failed": 197
+   "total": 258,
+   "ok": 199,
+   "failed": 59
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-24T21:02:09.117Z"
+   "max": "2026-12-25T12:18:39.947Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 2
+   "n": 6
   }
  ],
  "candidates_by_day": [
+  {
+   "d": "2026-12-25T00:00:00.000Z",
+   "n": 6
+  },
   {
    "d": "2026-12-24T00:00:00.000Z",
    "n": 14
@@ -70,25 +80,21 @@
   {
    "d": "2026-12-11T00:00:00.000Z",
    "n": 27
-  },
-  {
-   "d": "2026-12-10T00:00:00.000Z",
-   "n": 31
   }
  ],
  "reviewed_old_unreviewed": [
   {
-   "oldest_unreviewed": "2026-12-24T16:47:51.512Z"
+   "oldest_unreviewed": "2026-12-25T11:36:02.870Z"
   }
  ],
  "seen_jobs_by_status": [
   {
    "status": "skipped",
-   "n": 4476
+   "n": 4486
   },
   {
    "status": "active",
-   "n": 31
+   "n": 33
   },
   {
    "status": "new",
@@ -107,13 +113,13 @@
   },
   {
    "company_name": "Apparel Group",
-   "job_title": "Executive - Talent & Performance",
-   "posted_date": "2026-12-22T00:00:00.000Z"
+   "job_title": "Executive - L&D",
+   "posted_date": "2026-11-30T00:00:00.000Z"
   },
   {
    "company_name": "Apparel Group",
-   "job_title": "Executive - L&D",
-   "posted_date": "2026-11-30T00:00:00.000Z"
+   "job_title": "Executive - Talent & Performance",
+   "posted_date": "2026-12-22T00:00:00.000Z"
   },
   {
    "company_name": "AstraZeneca",
@@ -137,13 +143,13 @@
   },
   {
    "company_name": "Confidential",
-   "job_title": "Learning and Development Manager",
-   "posted_date": "2026-12-21T00:00:00.000Z"
+   "job_title": "Talent Development Executive",
+   "posted_date": "2026-12-18T00:00:00.000Z"
   },
   {
    "company_name": "Confidential",
-   "job_title": "Talent Development Executive",
-   "posted_date": "2026-12-18T00:00:00.000Z"
+   "job_title": "Learning and Development Manager",
+   "posted_date": "2026-12-21T00:00:00.000Z"
   },
   {
    "company_name": "Dubai Investments",
@@ -183,12 +189,12 @@
   {
    "company_name": "NMDC Group",
    "job_title": "SR CAPABILITY DEVELOPMENT & CULTURE OFFICER",
-   "posted_date": null
+   "posted_date": "2026-11-17T00:00:00.000Z"
   },
   {
    "company_name": "NMDC Group",
    "job_title": "SR CAPABILITY DEVELOPMENT & CULTURE OFFICER",
-   "posted_date": "2026-11-17T00:00:00.000Z"
+   "posted_date": null
   },
   {
    "company_name": "PureHealth Group / TalentOne",
@@ -212,13 +218,13 @@
   },
   {
    "company_name": "Roads & Transport Authority (RTA)",
-   "job_title": "Specialist- Talent Development Center",
-   "posted_date": "2026-10-23T00:00:00.000Z"
+   "job_title": "Chief Specialist - Talent Development Center",
+   "posted_date": "2026-10-20T00:00:00.000Z"
   },
   {
    "company_name": "Roads & Transport Authority (RTA)",
-   "job_title": "Chief Specialist - Talent Development Center",
-   "posted_date": "2026-10-20T00:00:00.000Z"
+   "job_title": "Specialist- Talent Development Center",
+   "posted_date": "2026-10-23T00:00:00.000Z"
   },
   {
    "company_name": "SEHA (Abu Dhabi Health Services)",
@@ -241,14 +247,14 @@
    "posted_date": "2026-12-02T00:00:00.000Z"
   },
   {
-   "company_name": "Visa (UAE)",
-   "job_title": "Sr Consultant, Talent Management & Development",
-   "posted_date": "2026-10-27T00:00:00.000Z"
+   "company_name": "UAE General Civil Aviation Authority",
+   "job_title": "Specialist – Talent Management Operations",
+   "posted_date": "2026-12-11T00:00:00.000Z"
   },
   {
-   "company_name": "WhiteCrow Research",
-   "job_title": "Senior Executive - Talent Management",
-   "posted_date": "2026-12-16T00:00:00.000Z"
+   "company_name": "Venco Imtiaz Contracting Co",
+   "job_title": "Learning and Development Manager",
+   "posted_date": "2026-12-24T00:00:00.000Z"
   }
  ],
  "dead_links": [
@@ -256,12 +262,6 @@
    "company_id": "adek-abu-dhabi-dept-of-education-and-knowledge",
    "company_name": "ADEK (Abu Dhabi Dept of Education and Knowledge)",
    "url": "https://adek.gov.ae/Careers",
-   "note": "HTTP 404"
-  },
-  {
-   "company_id": "adnic-abu-dhabi-national-insurance",
-   "company_name": "ADNIC (Abu Dhabi National Insurance)",
-   "url": "https://adnic.ae/current-job-openings",
    "note": "HTTP 404"
   },
   {
@@ -295,6 +295,12 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://w"
   },
   {
+   "company_id": "atlas-copco",
+   "company_name": "Atlas Copco",
+   "url": "http://www.atlascopcogroup.com/en/careers",
+   "note": "HTTP 404"
+  },
+  {
    "company_id": "bin-hendi-group",
    "company_name": "Bin Hendi Group",
    "url": "https://www.binhendi.com",
@@ -304,12 +310,6 @@
    "company_id": "conares",
    "company_name": "Conares",
    "url": "https://www.conares.com/careers",
-   "note": "HTTP 404"
-  },
-  {
-   "company_id": "danube-properties",
-   "company_name": "Danube Properties",
-   "url": "https://www.danubeproperties.com/careers",
    "note": "HTTP 404"
   },
   {
@@ -691,11 +691,6 @@
    "note": "HTTP 429"
   },
   {
-   "company_id": "dubai-health",
-   "company_name": "Dubai Health",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "dubai-hills-estate",
    "company_name": "Dubai Hills Estate",
    "note": "HTTP 403"
@@ -754,6 +749,11 @@
    "company_id": "gate-gourmet-uae",
    "company_name": "Gate Gourmet UAE",
    "note": "HTTP 429"
+  },
+  {
+   "company_id": "gold-s-gym-uae",
+   "company_name": "Gold's Gym UAE",
+   "note": "HTTP 403"
   },
   {
    "company_id": "habib-bank-ag-zurich",
@@ -874,11 +874,6 @@
    "company_id": "mohammed-bin-rashid-al-maktoum-global-initiatives",
    "company_name": "Mohammed bin Rashid Al Maktoum Global Initiatives",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "nov",
-   "company_name": "NOV",
-   "note": "HTTP 429"
   },
   {
    "company_id": "nakheel",
@@ -1011,11 +1006,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "svitzer",
-   "company_name": "Svitzer",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "tuv-sud-middle-east",
    "company_name": "TUV SUD Middle East",
    "note": "HTTP 403"
@@ -1049,21 +1039,16 @@
    "company_id": "weatherford",
    "company_name": "Weatherford",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "du-eitc",
-   "company_name": "du (EITC)",
-   "note": "page empty or blocked"
   }
  ],
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 75
+   "n": 76
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 27
+   "n": 31
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
@@ -1071,19 +1056,19 @@
   },
   {
    "note": "HTTP 404",
-   "n": 20
+   "n": 19
   },
   {
    "note": "HTTP 429",
-   "n": 12
+   "n": 10
   },
   {
    "note": "page empty or blocked",
-   "n": 12
+   "n": 10
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
-   "n": 8
+   "n": 9
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
@@ -1102,6 +1087,10 @@
    "n": 2
   },
   {
+   "note": "HTTP 522",
+   "n": 1
+  },
+  {
    "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
    "n": 1
   },
@@ -1110,11 +1099,7 @@
    "n": 1
   },
   {
-   "note": "HTTP 406",
-   "n": 1
-  },
-  {
-   "note": "HTTP 400",
+   "note": "HTTP 500",
    "n": 1
   }
  ]
