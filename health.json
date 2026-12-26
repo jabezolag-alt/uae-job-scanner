@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-26T11:58:54.861Z",
+ "generated": "2026-12-26T16:47:03.483Z",
  "scan_by_day": [
   {
    "d": "2026-12-26T00:00:00.000Z",
    "total": 1085,
-   "ok": 887,
-   "failed": 198
+   "ok": 889,
+   "failed": 196
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-26T11:58:53.427Z"
+   "max": "2026-12-26T16:47:02.077Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 2
+   "n": 1
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-26T00:00:00.000Z",
-   "n": 2
+   "n": 3
   },
   {
    "d": "2026-12-25T00:00:00.000Z",
@@ -78,13 +78,13 @@
  ],
  "reviewed_old_unreviewed": [
   {
-   "oldest_unreviewed": "2026-12-26T11:12:31.577Z"
+   "oldest_unreviewed": "2026-12-26T15:53:43.185Z"
   }
  ],
  "seen_jobs_by_status": [
   {
    "status": "skipped",
-   "n": 4493
+   "n": 4495
   },
   {
    "status": "active",
@@ -268,7 +268,7 @@
    "company_id": "al-islami-foods",
    "company_name": "Al Islami Foods",
    "url": "https://www.alislami.ae",
-   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at ht"
+   "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://w"
   },
   {
    "company_id": "al-zahra-hospital",
@@ -571,18 +571,8 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "alshaya-group",
-   "company_name": "Alshaya Group",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "alvarez-and-marsal",
    "company_name": "Alvarez & Marsal",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "aon-uae",
-   "company_name": "Aon (UAE)",
    "note": "HTTP 403"
   },
   {
@@ -621,11 +611,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "biogen",
-   "company_name": "Biogen",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "boehringer-ingelheim",
    "company_name": "Boehringer Ingelheim",
    "note": "page empty or blocked"
@@ -643,6 +628,11 @@
   {
    "company_id": "burjeel-holdings",
    "company_name": "Burjeel Holdings",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "cma-cgm",
+   "company_name": "CMA CGM",
    "note": "HTTP 403"
   },
   {
@@ -751,9 +741,9 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gold-s-gym-uae",
-   "company_name": "Gold's Gym UAE",
-   "note": "HTTP 403"
+   "company_id": "gate-gourmet-uae",
+   "company_name": "Gate Gourmet UAE",
+   "note": "HTTP 429"
   },
   {
    "company_id": "habib-bank-ag-zurich",
@@ -876,6 +866,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "nov",
+   "company_name": "NOV",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "nakheel",
    "company_name": "Nakheel",
    "note": "page empty or blocked"
@@ -976,11 +971,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "shangri-la-group",
-   "company_name": "Shangri-La Group",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "sharaf-dg",
    "company_name": "Sharaf DG",
    "note": "HTTP 403"
@@ -1006,6 +996,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "svitzer",
+   "company_name": "Svitzer",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "tuv-sud-middle-east",
    "company_name": "TUV SUD Middle East",
    "note": "HTTP 403"
@@ -1019,6 +1014,16 @@
    "company_id": "thuraya",
    "company_name": "Thuraya",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "tradeling",
+   "company_name": "Tradeling",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "united-arab-bank",
+   "company_name": "United Arab Bank",
+   "note": "page empty or blocked"
   },
   {
    "company_id": "virgin-mobile-uae",
@@ -1044,15 +1049,15 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 78
+   "n": 77
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 27
+   "n": 28
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
-   "n": 20
+   "n": 21
   },
   {
    "note": "HTTP 404",
@@ -1063,12 +1068,12 @@
    "n": 10
   },
   {
-   "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
-   "n": 9
+   "note": "HTTP 429",
+   "n": 10
   },
   {
-   "note": "HTTP 429",
-   "n": 8
+   "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
+   "n": 9
   },
   {
    "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
@@ -1076,30 +1081,30 @@
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
-   "n": 5
+   "n": 4
   },
   {
    "note": "HTTP 503",
    "n": 3
   },
   {
-   "note": "HTTP 500",
-   "n": 2
+   "note": "HTTP 522",
+   "n": 1
   },
   {
-   "note": "page.evaluate: Execution context was des",
-   "n": 2
+   "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
+   "n": 1
   },
   {
-   "note": "page.goto: net::ERR_CONNECTION_REFUSED a",
+   "note": "HTTP 401",
+   "n": 1
+  },
+  {
+   "note": "HTTP 406",
    "n": 1
   },
   {
    "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
-   "n": 1
-  },
-  {
-   "note": "HTTP 521",
    "n": 1
   }
  ]
