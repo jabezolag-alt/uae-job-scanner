@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-26T16:47:03.483Z",
+ "generated": "2026-12-26T19:51:15.447Z",
  "scan_by_day": [
   {
    "d": "2026-12-26T00:00:00.000Z",
    "total": 1085,
-   "ok": 889,
-   "failed": 196
+   "ok": 888,
+   "failed": 197
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-26T16:47:02.077Z"
+   "max": "2026-12-26T19:51:14.293Z"
   }
  ],
  "unreviewed": [
@@ -611,6 +611,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "biogen",
+   "company_name": "Biogen",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "boehringer-ingelheim",
    "company_name": "Boehringer Ingelheim",
    "note": "page empty or blocked"
@@ -741,11 +746,6 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gate-gourmet-uae",
-   "company_name": "Gate Gourmet UAE",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "habib-bank-ag-zurich",
    "company_name": "Habib Bank AG Zurich (UAE)",
    "note": "HTTP 403"
@@ -866,11 +866,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "nov",
-   "company_name": "NOV",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "nakheel",
    "company_name": "Nakheel",
    "note": "page empty or blocked"
@@ -929,6 +924,11 @@
    "company_id": "rockwell-automation",
    "company_name": "Rockwell Automation",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "smec",
+   "company_name": "SMEC",
+   "note": "HTTP 429"
   },
   {
    "company_id": "starzplay",
@@ -1016,11 +1016,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "tradeling",
-   "company_name": "Tradeling",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "united-arab-bank",
    "company_name": "United Arab Bank",
    "note": "page empty or blocked"
@@ -1049,11 +1044,11 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 77
+   "n": 76
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 28
+   "n": 27
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
@@ -1064,11 +1059,11 @@
    "n": 19
   },
   {
-   "note": "page empty or blocked",
+   "note": "HTTP 429",
    "n": 10
   },
   {
-   "note": "HTTP 429",
+   "note": "page empty or blocked",
    "n": 10
   },
   {
@@ -1088,6 +1083,14 @@
    "n": 3
   },
   {
+   "note": "page.evaluate: Execution context was des",
+   "n": 1
+  },
+  {
+   "note": "HTTP 410",
+   "n": 1
+  },
+  {
    "note": "HTTP 522",
    "n": 1
   },
@@ -1096,15 +1099,7 @@
    "n": 1
   },
   {
-   "note": "HTTP 401",
-   "n": 1
-  },
-  {
-   "note": "HTTP 406",
-   "n": 1
-  },
-  {
-   "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
+   "note": "page.goto: net::ERR_CONNECTION_RESET at ",
    "n": 1
   }
  ]
