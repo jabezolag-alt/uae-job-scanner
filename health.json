@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T17:08:55.281Z",
+ "generated": "2026-12-27T19:57:45.140Z",
  "scan_by_day": [
   {
    "d": "2026-12-27T00:00:00.000Z",
@@ -10,7 +10,7 @@
  ],
  "last_scan": [
   {
-   "max": "2026-12-27T17:08:53.845Z"
+   "max": "2026-12-27T19:57:43.570Z"
   }
  ],
  "unreviewed": [
@@ -305,12 +305,6 @@
    "company_name": "Cummins",
    "url": "https://www.cummins.com/careers",
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://w"
-  },
-  {
-   "company_id": "danube-properties",
-   "company_name": "Danube Properties",
-   "url": "https://www.danubeproperties.com/careers",
-   "note": "HTTP 404"
   },
   {
    "company_id": "depa-group",
@@ -611,11 +605,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "biogen",
-   "company_name": "Biogen",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "boehringer-ingelheim",
    "company_name": "Boehringer Ingelheim",
    "note": "page empty or blocked"
@@ -664,6 +653,11 @@
    "company_id": "compass-group-middle-east",
    "company_name": "Compass Group Middle East",
    "note": "page empty or blocked"
+  },
+  {
+   "company_id": "crowe-uae",
+   "company_name": "Crowe UAE",
+   "note": "HTTP 403"
   },
   {
    "company_id": "decathlon-uae",
@@ -719,11 +713,6 @@
    "company_id": "emax",
    "company_name": "Emax",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "flowserve",
-   "company_name": "Flowserve",
-   "note": "page empty or blocked"
   },
   {
    "company_id": "g4s-uae",
@@ -881,6 +870,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "noon",
+   "company_name": "Noon",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "novartis",
    "company_name": "Novartis",
    "note": "HTTP 403"
@@ -901,8 +895,8 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "rtx-raytheon",
-   "company_name": "RTX (Raytheon)",
+   "company_id": "pfizer",
+   "company_name": "Pfizer",
    "note": "HTTP 403"
   },
   {
@@ -1029,21 +1023,16 @@
    "company_id": "weatherford",
    "company_name": "Weatherford",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "wood-wood-group",
-   "company_name": "Wood (Wood Group)",
-   "note": "HTTP 403"
   }
  ],
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 74
+   "n": 75
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 25
+   "n": 27
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
@@ -1051,19 +1040,19 @@
   },
   {
    "note": "HTTP 404",
-   "n": 19
+   "n": 18
   },
   {
    "note": "page empty or blocked",
-   "n": 11
-  },
-  {
-   "note": "HTTP 429",
    "n": 10
   },
   {
-   "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
+   "note": "HTTP 429",
    "n": 9
+  },
+  {
+   "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
+   "n": 8
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
@@ -1079,11 +1068,7 @@
   },
   {
    "note": "page.evaluate: Execution context was des",
-   "n": 1
-  },
-  {
-   "note": "HTTP 410",
-   "n": 1
+   "n": 2
   },
   {
    "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
@@ -1095,6 +1080,10 @@
   },
   {
    "note": "HTTP 401",
+   "n": 1
+  },
+  {
+   "note": "HTTP 500",
    "n": 1
   }
  ]
