@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-27T12:09:17.454Z",
+ "generated": "2026-12-27T17:08:55.281Z",
  "scan_by_day": [
   {
    "d": "2026-12-27T00:00:00.000Z",
    "total": 1085,
-   "ok": 890,
-   "failed": 195
+   "ok": 892,
+   "failed": 193
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-27T12:09:16.130Z"
+   "max": "2026-12-27T17:08:53.845Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 1
+   "n": 0
   }
  ],
  "candidates_by_day": [
@@ -78,13 +78,13 @@
  ],
  "reviewed_old_unreviewed": [
   {
-   "oldest_unreviewed": "2026-12-27T11:24:11.244Z"
+   "oldest_unreviewed": null
   }
  ],
  "seen_jobs_by_status": [
   {
    "status": "skipped",
-   "n": 4496
+   "n": 4501
   },
   {
    "status": "active",
@@ -481,6 +481,12 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://c"
   },
   {
+   "company_id": "national-paints",
+   "company_name": "National Paints",
+   "url": "https://www.national-paints.com/careers",
+   "note": "page.goto: net::ERR_CONNECTION_CLOSED at https://w"
+  },
+  {
    "company_id": "nyuad",
    "company_name": "New York University Abu Dhabi (NYUAD)",
    "url": "https://abudhabi-nyu.icims.com/",
@@ -563,11 +569,6 @@
    "company_id": "ajmal-perfumes",
    "company_name": "Ajmal Perfumes",
    "note": "page empty or blocked"
-  },
-  {
-   "company_id": "alshaya-group",
-   "company_name": "Alshaya Group",
-   "note": "HTTP 403"
   },
   {
    "company_id": "alvarez-and-marsal",
@@ -665,11 +666,6 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "crowe-uae",
-   "company_name": "Crowe UAE",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "decathlon-uae",
    "company_name": "Decathlon UAE",
    "note": "page empty or blocked"
@@ -725,9 +721,9 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "ericsson-uae",
-   "company_name": "Ericsson UAE",
-   "note": "HTTP 403"
+   "company_id": "flowserve",
+   "company_name": "Flowserve",
+   "note": "page empty or blocked"
   },
   {
    "company_id": "g4s-uae",
@@ -738,16 +734,6 @@
    "company_id": "gallagher-arthur-j-gallagher",
    "company_name": "Gallagher (Arthur J. Gallagher)",
    "note": "page empty or blocked"
-  },
-  {
-   "company_id": "gate-gourmet-uae",
-   "company_name": "Gate Gourmet UAE",
-   "note": "HTTP 429"
-  },
-  {
-   "company_id": "gold-s-gym-uae",
-   "company_name": "Gold's Gym UAE",
-   "note": "HTTP 403"
   },
   {
    "company_id": "habib-bank-ag-zurich",
@@ -792,6 +778,11 @@
   {
    "company_id": "ipsen",
    "company_name": "Ipsen",
+   "note": "HTTP 429"
+  },
+  {
+   "company_id": "jotun-uae",
+   "company_name": "Jotun UAE",
    "note": "HTTP 429"
   },
   {
@@ -910,8 +901,8 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "pfizer",
-   "company_name": "Pfizer",
+   "company_id": "rtx-raytheon",
+   "company_name": "RTX (Raytheon)",
    "note": "HTTP 403"
   },
   {
@@ -995,6 +986,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "svitzer",
+   "company_name": "Svitzer",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "tuv-sud-middle-east",
    "company_name": "TUV SUD Middle East",
    "note": "HTTP 403"
@@ -1033,16 +1029,21 @@
    "company_id": "weatherford",
    "company_name": "Weatherford",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "wood-wood-group",
+   "company_name": "Wood (Wood Group)",
+   "note": "HTTP 403"
   }
  ],
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 77
+   "n": 74
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 27
+   "n": 25
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
@@ -1054,15 +1055,15 @@
   },
   {
    "note": "page empty or blocked",
-   "n": 10
+   "n": 11
   },
   {
    "note": "HTTP 429",
-   "n": 9
+   "n": 10
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
-   "n": 8
+   "n": 9
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
@@ -1077,23 +1078,23 @@
    "n": 3
   },
   {
-   "note": "HTTP 500",
-   "n": 2
+   "note": "page.evaluate: Execution context was des",
+   "n": 1
   },
   {
-   "note": "page.goto: net::ERR_CONNECTION_RESET at ",
+   "note": "HTTP 410",
+   "n": 1
+  },
+  {
+   "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
+   "n": 1
+  },
+  {
+   "note": "HTTP 522",
    "n": 1
   },
   {
    "note": "HTTP 401",
-   "n": 1
-  },
-  {
-   "note": "HTTP 406",
-   "n": 1
-  },
-  {
-   "note": "HTTP 400",
    "n": 1
   }
  ]
