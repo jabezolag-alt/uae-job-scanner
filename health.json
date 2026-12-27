@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-26T19:51:15.447Z",
+ "generated": "2026-12-27T12:09:17.454Z",
  "scan_by_day": [
   {
-   "d": "2026-12-26T00:00:00.000Z",
+   "d": "2026-12-27T00:00:00.000Z",
    "total": 1085,
-   "ok": 888,
-   "failed": 197
+   "ok": 890,
+   "failed": 195
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-26T19:51:14.293Z"
+   "max": "2026-12-27T12:09:16.130Z"
   }
  ],
  "unreviewed": [
@@ -19,6 +19,10 @@
   }
  ],
  "candidates_by_day": [
+  {
+   "d": "2026-12-27T00:00:00.000Z",
+   "n": 1
+  },
   {
    "d": "2026-12-26T00:00:00.000Z",
    "n": 3
@@ -70,21 +74,17 @@
   {
    "d": "2026-12-14T00:00:00.000Z",
    "n": 10
-  },
-  {
-   "d": "2026-12-12T00:00:00.000Z",
-   "n": 5
   }
  ],
  "reviewed_old_unreviewed": [
   {
-   "oldest_unreviewed": "2026-12-26T15:53:43.185Z"
+   "oldest_unreviewed": "2026-12-27T11:24:11.244Z"
   }
  ],
  "seen_jobs_by_status": [
   {
    "status": "skipped",
-   "n": 4495
+   "n": 4496
   },
   {
    "status": "active",
@@ -301,10 +301,10 @@
    "note": "HTTP 404"
   },
   {
-   "company_id": "dnv",
-   "company_name": "DNV",
-   "url": "https://jobs.dnv.com/",
-   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAME_ALERT at"
+   "company_id": "cummins",
+   "company_name": "Cummins",
+   "url": "https://www.cummins.com/careers",
+   "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://w"
   },
   {
    "company_id": "danube-properties",
@@ -481,12 +481,6 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://c"
   },
   {
-   "company_id": "national-paints",
-   "company_name": "National Paints",
-   "url": "https://www.national-paints.com/careers",
-   "note": "page.goto: net::ERR_CONNECTION_CLOSED at https://w"
-  },
-  {
    "company_id": "nyuad",
    "company_name": "New York University Abu Dhabi (NYUAD)",
    "url": "https://abudhabi-nyu.icims.com/",
@@ -569,6 +563,11 @@
    "company_id": "ajmal-perfumes",
    "company_name": "Ajmal Perfumes",
    "note": "page empty or blocked"
+  },
+  {
+   "company_id": "alshaya-group",
+   "company_name": "Alshaya Group",
+   "note": "HTTP 403"
   },
   {
    "company_id": "alvarez-and-marsal",
@@ -671,11 +670,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "cummins",
-   "company_name": "Cummins",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "decathlon-uae",
    "company_name": "Decathlon UAE",
    "note": "page empty or blocked"
@@ -746,6 +740,16 @@
    "note": "page empty or blocked"
   },
   {
+   "company_id": "gate-gourmet-uae",
+   "company_name": "Gate Gourmet UAE",
+   "note": "HTTP 429"
+  },
+  {
+   "company_id": "gold-s-gym-uae",
+   "company_name": "Gold's Gym UAE",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "habib-bank-ag-zurich",
    "company_name": "Habib Bank AG Zurich (UAE)",
    "note": "HTTP 403"
@@ -788,11 +792,6 @@
   {
    "company_id": "ipsen",
    "company_name": "Ipsen",
-   "note": "HTTP 429"
-  },
-  {
-   "company_id": "jotun-uae",
-   "company_name": "Jotun UAE",
    "note": "HTTP 429"
   },
   {
@@ -996,11 +995,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "svitzer",
-   "company_name": "Svitzer",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "tuv-sud-middle-east",
    "company_name": "TUV SUD Middle East",
    "note": "HTTP 403"
@@ -1044,7 +1038,7 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 76
+   "n": 77
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
@@ -1052,30 +1046,30 @@
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
-   "n": 21
+   "n": 22
   },
   {
    "note": "HTTP 404",
    "n": 19
   },
   {
-   "note": "HTTP 429",
-   "n": 10
-  },
-  {
    "note": "page empty or blocked",
    "n": 10
   },
   {
-   "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
+   "note": "HTTP 429",
    "n": 9
   },
   {
-   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
-   "n": 5
+   "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
+   "n": 8
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
+   "n": 4
+  },
+  {
+   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
    "n": 4
   },
   {
@@ -1083,23 +1077,23 @@
    "n": 3
   },
   {
-   "note": "page.evaluate: Execution context was des",
-   "n": 1
-  },
-  {
-   "note": "HTTP 410",
-   "n": 1
-  },
-  {
-   "note": "HTTP 522",
-   "n": 1
-  },
-  {
-   "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
-   "n": 1
+   "note": "HTTP 500",
+   "n": 2
   },
   {
    "note": "page.goto: net::ERR_CONNECTION_RESET at ",
+   "n": 1
+  },
+  {
+   "note": "HTTP 401",
+   "n": 1
+  },
+  {
+   "note": "HTTP 406",
+   "n": 1
+  },
+  {
+   "note": "HTTP 400",
    "n": 1
   }
  ]
