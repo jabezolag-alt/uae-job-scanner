@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-28T14:00:11.579Z",
+ "generated": "2026-12-28T21:04:15.344Z",
  "scan_by_day": [
   {
    "d": "2026-12-28T00:00:00.000Z",
    "total": 1085,
-   "ok": 866,
-   "failed": 219
+   "ok": 861,
+   "failed": 224
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-28T14:00:10.032Z"
+   "max": "2026-12-28T21:04:13.875Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 5
+   "n": 3
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-28T00:00:00.000Z",
-   "n": 5
+   "n": 8
   },
   {
    "d": "2026-12-27T00:00:00.000Z",
@@ -78,13 +78,13 @@
  ],
  "reviewed_old_unreviewed": [
   {
-   "oldest_unreviewed": "2026-12-28T13:07:41.310Z"
+   "oldest_unreviewed": "2026-12-28T20:04:20.062Z"
   }
  ],
  "seen_jobs_by_status": [
   {
    "status": "skipped",
-   "n": 4501
+   "n": 4505
   },
   {
    "status": "active",
@@ -349,6 +349,12 @@
    "note": "HTTP 404"
   },
   {
+   "company_id": "dubai-holding-entertainment-global-village",
+   "company_name": "Dubai Holding Entertainment (Global Village)",
+   "url": "https://www.globalvillage.ae/en/careers",
+   "note": "HTTP 404"
+  },
+  {
    "company_id": "dubai-police",
    "company_name": "Dubai Police",
    "url": "https://ejob.dubaipolice.gov.ae/en",
@@ -555,6 +561,11 @@
  ],
  "blocked": [
   {
+   "company_id": "amea-power",
+   "company_name": "AMEA Power",
+   "note": "page empty or blocked"
+  },
+  {
    "company_id": "abu-dhabi-ship-building",
    "company_name": "Abu Dhabi Ship Building (ADSB)",
    "note": "HTTP 403"
@@ -615,6 +626,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "baxter-international",
+   "company_name": "Baxter International",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "bayer",
    "company_name": "Bayer",
    "note": "HTTP 403"
@@ -628,11 +644,6 @@
    "company_id": "big-bus-tours",
    "company_name": "Big Bus Tours",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "biogen",
-   "company_name": "Biogen",
-   "note": "HTTP 429"
   },
   {
    "company_id": "boehringer-ingelheim",
@@ -700,11 +711,6 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "dubai-college",
-   "company_name": "Dubai College",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "dubai-department-of-economy-and-tourism-det",
    "company_name": "Dubai Department of Economy and Tourism (DET)",
    "note": "HTTP 403"
@@ -765,11 +771,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "emirates-insurance-company",
-   "company_name": "Emirates Insurance Company",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "emircom",
    "company_name": "Emircom",
    "note": "page empty or blocked"
@@ -778,6 +779,11 @@
    "company_id": "emrill",
    "company_name": "Emrill",
    "note": "page empty or blocked"
+  },
+  {
+   "company_id": "eni",
+   "company_name": "Eni",
+   "note": "HTTP 403"
   },
   {
    "company_id": "ericsson-uae",
@@ -850,18 +856,13 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "ipsen",
-   "company_name": "Ipsen",
-   "note": "HTTP 429"
+   "company_id": "jacky-s-electronics",
+   "company_name": "Jacky's Electronics",
+   "note": "page empty or blocked"
   },
   {
    "company_id": "jebel-ali-free-zone",
    "company_name": "Jebel Ali Free Zone (JAFZA)",
-   "note": "page empty or blocked"
-  },
-  {
-   "company_id": "joyalukkas",
-   "company_name": "Joyalukkas",
    "note": "page empty or blocked"
   },
   {
@@ -873,11 +874,6 @@
    "company_id": "kezad",
    "company_name": "KEZAD",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "kone-middle-east",
-   "company_name": "KONE Middle East",
-   "note": "HTTP 429"
   },
   {
    "company_id": "kanoo-group",
@@ -910,14 +906,24 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "legrand",
+   "company_name": "Legrand",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "linde",
+   "company_name": "Linde",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "louvre-abu-dhabi",
    "company_name": "Louvre Abu Dhabi",
    "note": "HTTP 403"
   },
   {
-   "company_id": "louvre-hotels-group",
-   "company_name": "Louvre Hotels Group",
-   "note": "HTTP 403"
+   "company_id": "mag-property-development",
+   "company_name": "MAG Property Development",
+   "note": "HTTP 429"
   },
   {
    "company_id": "msc-mediterranean-shipping-company-uae",
@@ -943,6 +949,11 @@
    "company_id": "nakheel",
    "company_name": "Nakheel",
    "note": "page empty or blocked"
+  },
+  {
+   "company_id": "national-bank-of-umm-al-qaiwain-nbq",
+   "company_name": "National Bank of Umm Al Qaiwain (NBQ)",
+   "note": "HTTP 403"
   },
   {
    "company_id": "nestle-middle-east",
@@ -1070,6 +1081,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "shell",
+   "company_name": "Shell",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "six-senses-hotels-resorts-spas",
    "company_name": "Six Senses Hotels Resorts Spas",
    "note": "HTTP 403"
@@ -1110,9 +1126,9 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "united-arab-bank",
-   "company_name": "United Arab Bank",
-   "note": "page empty or blocked"
+   "company_id": "vox-cinemas",
+   "company_name": "VOX Cinemas",
+   "note": "HTTP 403"
   },
   {
    "company_id": "wsp-middle-east",
@@ -1138,11 +1154,11 @@
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 76
+   "n": 81
   },
   {
    "note": "page empty or blocked",
-   "n": 33
+   "n": 32
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
@@ -1154,31 +1170,31 @@
   },
   {
    "note": "HTTP 404",
-   "n": 18
+   "n": 19
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
-   "n": 9
+   "n": 8
   },
   {
    "note": "HTTP 429",
-   "n": 7
-  },
-  {
-   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
-   "n": 4
+   "n": 5
   },
   {
    "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
    "n": 4
   },
   {
-   "note": "page.goto: net::ERR_CONNECTION_REFUSED a",
-   "n": 2
+   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
+   "n": 4
+  },
+  {
+   "note": "page.evaluate: Execution context was des",
+   "n": 3
   },
   {
    "note": "HTTP 503",
-   "n": 2
+   "n": 3
   },
   {
    "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
@@ -1189,11 +1205,11 @@
    "n": 2
   },
   {
-   "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
+   "note": "HTTP 406",
    "n": 1
   },
   {
-   "note": "HTTP 500",
+   "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
    "n": 1
   }
  ]
