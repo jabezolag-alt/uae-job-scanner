@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-29T13:13:13.614Z",
+ "generated": "2026-12-29T18:13:14.473Z",
  "scan_by_day": [
   {
    "d": "2026-12-29T00:00:00.000Z",
    "total": 1085,
-   "ok": 898,
-   "failed": 187
+   "ok": 892,
+   "failed": 193
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-29T13:13:12.167Z"
+   "max": "2026-12-29T18:13:13.078Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 10
+   "n": 4
   }
  ],
  "candidates_by_day": [
   {
    "d": "2026-12-29T00:00:00.000Z",
-   "n": 10
+   "n": 14
   },
   {
    "d": "2026-12-28T00:00:00.000Z",
@@ -78,13 +78,13 @@
  ],
  "reviewed_old_unreviewed": [
   {
-   "oldest_unreviewed": "2026-12-29T12:18:38.899Z"
+   "oldest_unreviewed": "2026-12-29T17:09:52.811Z"
   }
  ],
  "seen_jobs_by_status": [
   {
    "status": "skipped",
-   "n": 4508
+   "n": 4518
   },
   {
    "status": "active",
@@ -289,6 +289,12 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://w"
   },
   {
+   "company_id": "atlas-copco",
+   "company_name": "Atlas Copco",
+   "url": "http://www.atlascopcogroup.com/en/careers",
+   "note": "HTTP 404"
+  },
+  {
    "company_id": "bin-hendi-group",
    "company_name": "Bin Hendi Group",
    "url": "https://www.binhendi.com",
@@ -481,6 +487,12 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://c"
   },
   {
+   "company_id": "national-paints",
+   "company_name": "National Paints",
+   "url": "https://www.national-paints.com/careers",
+   "note": "page.goto: net::ERR_CONNECTION_CLOSED at https://w"
+  },
+  {
    "company_id": "nyuad",
    "company_name": "New York University Abu Dhabi (NYUAD)",
    "url": "https://abudhabi-nyu.icims.com/",
@@ -570,11 +582,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "azizi-developments",
-   "company_name": "Azizi Developments",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "baker-mckenzie-middle-east",
    "company_name": "Baker McKenzie Middle East",
    "note": "HTTP 429"
@@ -635,6 +642,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "carrefour-uae",
+   "company_name": "Carrefour UAE",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "choithrams",
    "company_name": "Choithrams",
    "note": "HTTP 403"
@@ -662,6 +674,11 @@
   {
    "company_id": "cummins",
    "company_name": "Cummins",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "dana-gas",
+   "company_name": "Dana Gas",
    "note": "HTTP 403"
   },
   {
@@ -740,6 +757,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "habib-bank-limited-uae",
+   "company_name": "Habib Bank Limited UAE",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "hamdan-bin-mohammed-smart-university-hbmsu",
    "company_name": "Hamdan Bin Mohammed Smart University (HBMSU)",
    "note": "HTTP 403"
@@ -757,11 +779,6 @@
   {
    "company_id": "ihg-hotels-resorts-uae",
    "company_name": "IHG Hotels & Resorts UAE",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "irena",
-   "company_name": "IRENA (International Renewable Energy Agency)",
    "note": "HTTP 403"
   },
   {
@@ -795,23 +812,18 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "lg-electronics-gulf",
+   "company_name": "LG Electronics Gulf",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "llh-hospital",
    "company_name": "LLH Hospital",
    "note": "HTTP 403"
   },
   {
-   "company_id": "larsen-toubro-middle-east",
-   "company_name": "Larsen & Toubro (Middle East)",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "louvre-abu-dhabi",
    "company_name": "Louvre Abu Dhabi",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "louvre-hotels-group",
-   "company_name": "Louvre Hotels Group",
    "note": "HTTP 403"
   },
   {
@@ -893,6 +905,11 @@
    "company_id": "rasasi-perfumes",
    "company_name": "Rasasi Perfumes",
    "note": "page empty or blocked"
+  },
+  {
+   "company_id": "rayna-tours",
+   "company_name": "Rayna Tours",
+   "note": "HTTP 403"
   },
   {
    "company_id": "rockwell-automation",
@@ -980,6 +997,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "tradeling",
+   "company_name": "Tradeling",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "united-arab-bank",
    "company_name": "United Arab Bank",
    "note": "page empty or blocked"
@@ -1003,12 +1025,17 @@
    "company_id": "weatherford",
    "company_name": "Weatherford",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "wood-wood-group",
+   "company_name": "Wood (Wood Group)",
+   "note": "HTTP 403"
   }
  ],
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 76
+   "n": 79
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
@@ -1020,7 +1047,7 @@
   },
   {
    "note": "HTTP 404",
-   "n": 19
+   "n": 20
   },
   {
    "note": "page empty or blocked",
@@ -1028,14 +1055,14 @@
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
-   "n": 9
-  },
-  {
-   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
-   "n": 4
+   "n": 8
   },
   {
    "note": "HTTP 429",
+   "n": 4
+  },
+  {
+   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
    "n": 4
   },
   {
@@ -1051,19 +1078,19 @@
    "n": 2
   },
   {
-   "note": "HTTP 406",
+   "note": "HTTP 410",
    "n": 1
   },
   {
-   "note": "HTTP 400",
+   "note": "HTTP 522",
+   "n": 1
+  },
+  {
+   "note": "HTTP 401",
    "n": 1
   },
   {
    "note": "HTTP 500",
-   "n": 1
-  },
-  {
-   "note": "HTTP 521",
    "n": 1
   }
  ]
