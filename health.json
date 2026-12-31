@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-31T18:14:30.697Z",
+ "generated": "2026-12-31T22:00:50.938Z",
  "scan_by_day": [
   {
    "d": "2026-12-31T00:00:00.000Z",
    "total": 1085,
-   "ok": 893,
-   "failed": 192
+   "ok": 889,
+   "failed": 196
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-31T18:14:29.194Z"
+   "max": "2026-12-31T22:00:49.633Z"
   }
  ],
  "unreviewed": [
@@ -481,12 +481,6 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://c"
   },
   {
-   "company_id": "national-paints",
-   "company_name": "National Paints",
-   "url": "https://www.national-paints.com/careers",
-   "note": "page.goto: net::ERR_CONNECTION_CLOSED at https://w"
-  },
-  {
    "company_id": "nyuad",
    "company_name": "New York University Abu Dhabi (NYUAD)",
    "url": "https://abudhabi-nyu.icims.com/",
@@ -571,11 +565,6 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "alshaya-group",
-   "company_name": "Alshaya Group",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "alvarez-and-marsal",
    "company_name": "Alvarez & Marsal",
    "note": "HTTP 403"
@@ -614,6 +603,11 @@
    "company_id": "big-bus-tours",
    "company_name": "Big Bus Tours",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "biogen",
+   "company_name": "Biogen",
+   "note": "page empty or blocked"
   },
   {
    "company_id": "boehringer-ingelheim",
@@ -668,11 +662,6 @@
   {
    "company_id": "crowe-uae",
    "company_name": "Crowe UAE",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "cummins",
-   "company_name": "Cummins",
    "note": "HTTP 403"
   },
   {
@@ -736,11 +725,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "ericsson-uae",
-   "company_name": "Ericsson UAE",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "g4s-uae",
    "company_name": "G4S UAE",
    "note": "page empty or blocked"
@@ -748,6 +732,11 @@
   {
    "company_id": "gallagher-arthur-j-gallagher",
    "company_name": "Gallagher (Arthur J. Gallagher)",
+   "note": "page empty or blocked"
+  },
+  {
+   "company_id": "gate-gourmet-uae",
+   "company_name": "Gate Gourmet UAE",
    "note": "page empty or blocked"
   },
   {
@@ -794,6 +783,16 @@
    "company_id": "invest-bank",
    "company_name": "Invest Bank",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "ipsen",
+   "company_name": "Ipsen",
+   "note": "HTTP 429"
+  },
+  {
+   "company_id": "jotun-uae",
+   "company_name": "Jotun UAE",
+   "note": "HTTP 429"
   },
   {
    "company_id": "jumeirah-golf-estates",
@@ -849,6 +848,16 @@
    "company_id": "medeor-hospital",
    "company_name": "Medeor Hospital",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "mohammed-bin-rashid-al-maktoum-global-initiatives",
+   "company_name": "Mohammed bin Rashid Al Maktoum Global Initiatives",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "nov",
+   "company_name": "NOV",
+   "note": "HTTP 429"
   },
   {
    "company_id": "nakheel",
@@ -1001,6 +1010,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "thomson-reuters-middle-east",
+   "company_name": "Thomson Reuters Middle East",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "thuraya",
    "company_name": "Thuraya",
    "note": "HTTP 403"
@@ -1026,19 +1040,19 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "wood-wood-group",
-   "company_name": "Wood (Wood Group)",
+   "company_id": "wio-bank",
+   "company_name": "Wio Bank",
    "note": "HTTP 403"
   }
  ],
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 81
+   "n": 79
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 26
+   "n": 27
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
@@ -1049,19 +1063,19 @@
    "n": 19
   },
   {
+   "note": "page empty or blocked",
+   "n": 11
+  },
+  {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
    "n": 10
   },
   {
-   "note": "page empty or blocked",
-   "n": 9
+   "note": "HTTP 429",
+   "n": 8
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
-   "n": 4
-  },
-  {
-   "note": "HTTP 429",
    "n": 4
   },
   {
@@ -1073,15 +1087,15 @@
    "n": 3
   },
   {
+   "note": "page.evaluate: Execution context was des",
+   "n": 2
+  },
+  {
    "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
    "n": 2
   },
   {
-   "note": "HTTP 500",
-   "n": 2
-  },
-  {
-   "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
+   "note": "HTTP 406",
    "n": 1
   },
   {
