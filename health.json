@@ -1,16 +1,16 @@
 {
- "generated": "2027-01-01T18:24:32.817Z",
+ "generated": "2027-01-01T22:25:31.789Z",
  "scan_by_day": [
   {
    "d": "2027-01-01T00:00:00.000Z",
    "total": 1085,
-   "ok": 890,
-   "failed": 195
+   "ok": 892,
+   "failed": 193
   }
  ],
  "last_scan": [
   {
-   "max": "2027-01-01T18:24:31.389Z"
+   "max": "2027-01-01T22:25:30.276Z"
   }
  ],
  "unreviewed": [
@@ -677,11 +677,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "dewa",
-   "company_name": "DEWA (Dubai Electricity & Water)",
-   "note": "page empty or blocked"
-  },
-  {
    "company_id": "decathlon-uae",
    "company_name": "Decathlon UAE",
    "note": "page empty or blocked"
@@ -705,6 +700,11 @@
    "company_id": "difc",
    "company_name": "Dubai International Financial Centre (DIFC)",
    "note": "HTTP 429"
+  },
+  {
+   "company_id": "dubai-opera",
+   "company_name": "Dubai Opera",
+   "note": "HTTP 403"
   },
   {
    "company_id": "ducab",
@@ -747,9 +747,9 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gate-gourmet-uae",
-   "company_name": "Gate Gourmet UAE",
-   "note": "HTTP 429"
+   "company_id": "ghantoot-group",
+   "company_name": "Ghantoot Group",
+   "note": "page empty or blocked"
   },
   {
    "company_id": "habib-bank-ag-zurich",
@@ -802,9 +802,19 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "kezad",
+   "company_name": "KEZAD",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "khansaheb-civil-engineering",
    "company_name": "Khansaheb Civil Engineering",
    "note": "page empty or blocked"
+  },
+  {
+   "company_id": "kimberly-clark-middle-east",
+   "company_name": "Kimberly-Clark Middle East",
+   "note": "HTTP 403"
   },
   {
    "company_id": "llh-hospital",
@@ -987,11 +997,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "svitzer",
-   "company_name": "Svitzer",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "tuv-sud-middle-east",
    "company_name": "TUV SUD Middle East",
    "note": "HTTP 403"
@@ -1007,9 +1012,9 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "tradeling",
-   "company_name": "Tradeling",
-   "note": "HTTP 403"
+   "company_id": "united-arab-bank",
+   "company_name": "United Arab Bank",
+   "note": "page empty or blocked"
   },
   {
    "company_id": "virgin-mobile-uae",
@@ -1030,21 +1035,16 @@
    "company_id": "weatherford",
    "company_name": "Weatherford",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "wood-wood-group",
-   "company_name": "Wood (Wood Group)",
-   "note": "HTTP 403"
   }
  ],
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 78
+   "n": 79
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 28
+   "n": 27
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
@@ -1055,23 +1055,23 @@
    "n": 19
   },
   {
+   "note": "page empty or blocked",
+   "n": 11
+  },
+  {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
    "n": 10
   },
   {
-   "note": "page empty or blocked",
-   "n": 10
-  },
-  {
-   "note": "HTTP 429",
-   "n": 6
-  },
-  {
-   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
+   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
    "n": 4
   },
   {
-   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
+   "note": "HTTP 429",
+   "n": 4
+  },
+  {
+   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
    "n": 4
   },
   {
@@ -1083,8 +1083,8 @@
    "n": 2
   },
   {
-   "note": "page.evaluate: Execution context was des",
-   "n": 2
+   "note": "HTTP 406",
+   "n": 1
   },
   {
    "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
