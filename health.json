@@ -1,24 +1,34 @@
 {
- "generated": "2026-12-31T22:00:50.938Z",
+ "generated": "2027-01-01T13:08:48.709Z",
  "scan_by_day": [
   {
+   "d": "2027-01-01T00:00:00.000Z",
+   "total": 891,
+   "ok": 728,
+   "failed": 163
+  },
+  {
    "d": "2026-12-31T00:00:00.000Z",
-   "total": 1085,
-   "ok": 889,
-   "failed": 196
+   "total": 194,
+   "ok": 138,
+   "failed": 56
   }
  ],
  "last_scan": [
   {
-   "max": "2026-12-31T22:00:49.633Z"
+   "max": "2027-01-01T13:08:46.749Z"
   }
  ],
  "unreviewed": [
   {
-   "n": 4
+   "n": 2
   }
  ],
  "candidates_by_day": [
+  {
+   "d": "2027-01-01T00:00:00.000Z",
+   "n": 2
+  },
   {
    "d": "2026-12-31T00:00:00.000Z",
    "n": 8
@@ -70,25 +80,21 @@
   {
    "d": "2026-12-19T00:00:00.000Z",
    "n": 4
-  },
-  {
-   "d": "2026-12-18T00:00:00.000Z",
-   "n": 20
   }
  ],
  "reviewed_old_unreviewed": [
   {
-   "oldest_unreviewed": "2026-12-31T17:18:11.169Z"
+   "oldest_unreviewed": "2027-01-01T12:27:32.518Z"
   }
  ],
  "seen_jobs_by_status": [
   {
    "status": "skipped",
-   "n": 4534
+   "n": 4538
   },
   {
    "status": "active",
-   "n": 44
+   "n": 45
   },
   {
    "status": "new",
@@ -101,6 +107,11 @@
  ],
  "recent_active": [
   {
+   "company_name": "AHS",
+   "job_title": "Sales Training Manager",
+   "posted_date": "2026-12-29T00:00:00.000Z"
+  },
+  {
    "company_name": "Adnoc Global Trading",
    "job_title": "Senior Analyst, Talent Development",
    "posted_date": "2026-12-28T00:00:00.000Z"
@@ -112,13 +123,13 @@
   },
   {
    "company_name": "Apparel Group",
-   "job_title": "Executive - Talent & Performance",
-   "posted_date": "2026-12-22T00:00:00.000Z"
+   "job_title": "Executive - L&D",
+   "posted_date": "2026-11-30T00:00:00.000Z"
   },
   {
    "company_name": "Apparel Group",
-   "job_title": "Executive - L&D",
-   "posted_date": "2026-11-30T00:00:00.000Z"
+   "job_title": "Executive - Talent & Performance",
+   "posted_date": "2026-12-22T00:00:00.000Z"
   },
   {
    "company_name": "AstraZeneca",
@@ -142,6 +153,11 @@
   },
   {
    "company_name": "Confidential",
+   "job_title": "Learning and Development Manager",
+   "posted_date": "2026-12-21T00:00:00.000Z"
+  },
+  {
+   "company_name": "Confidential",
    "job_title": "Senior Executive - Learning & Talent Development (Dubai)",
    "posted_date": "2026-12-29T00:00:00.000Z"
   },
@@ -149,11 +165,6 @@
    "company_name": "Confidential",
    "job_title": "Talent Development Executive",
    "posted_date": "2026-12-18T00:00:00.000Z"
-  },
-  {
-   "company_name": "Confidential",
-   "job_title": "Learning and Development Manager",
-   "posted_date": "2026-12-21T00:00:00.000Z"
   },
   {
    "company_name": "Dubai Holding Community Management",
@@ -244,11 +255,6 @@
    "company_name": "Rixos Hotels",
    "job_title": "People and Development Manager",
    "posted_date": "2026-12-22T00:00:00.000Z"
-  },
-  {
-   "company_name": "Rixos Hotels",
-   "job_title": "Manager Learning and Development",
-   "posted_date": "2026-11-15T00:00:00.000Z"
   }
  ],
  "dead_links": [
@@ -287,6 +293,12 @@
    "company_name": "Arabian Construction Company (ACC)",
    "url": "https://www.acc-uae.com/careers",
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://w"
+  },
+  {
+   "company_id": "bank-of-sharjah",
+   "company_name": "Bank of Sharjah",
+   "url": "https://www.bankofsharjah.com/en/careers",
+   "note": "HTTP 404"
   },
   {
    "company_id": "bin-hendi-group",
@@ -361,12 +373,6 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://w"
   },
   {
-   "company_id": "dusit-international",
-   "company_name": "Dusit International",
-   "url": "https://dusit-international.com/en/careers",
-   "note": "HTTP 404"
-  },
-  {
    "company_id": "engie",
    "company_name": "ENGIE",
    "url": "https://careers.engie.com",
@@ -406,12 +412,6 @@
    "company_id": "forvis-mazars",
    "company_name": "Forvis Mazars",
    "url": "https://www.forvismazars.com/ae/en/join-us/apply-for-latest-openings",
-   "note": "HTTP 404"
-  },
-  {
-   "company_id": "gac-gulf-agency-company",
-   "company_name": "GAC (Gulf Agency Company)",
-   "url": "https://www.gac.com/careers",
    "note": "HTTP 404"
   },
   {
@@ -479,6 +479,18 @@
    "company_name": "Nabors",
    "url": "https://careers.nabors.com",
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://c"
+  },
+  {
+   "company_id": "national-bank-of-fujairah",
+   "company_name": "National Bank of Fujairah",
+   "url": "https://careers.nbf.ae/",
+   "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://c"
+  },
+  {
+   "company_id": "national-paints",
+   "company_name": "National Paints",
+   "url": "https://www.national-paints.com/careers",
+   "note": "page.goto: net::ERR_CONNECTION_CLOSED at https://w"
   },
   {
    "company_id": "nyuad",
@@ -555,6 +567,11 @@
  ],
  "blocked": [
   {
+   "company_id": "amea-power",
+   "company_name": "AMEA Power",
+   "note": "page empty or blocked"
+  },
+  {
    "company_id": "abu-dhabi-ship-building",
    "company_name": "Abu Dhabi Ship Building (ADSB)",
    "note": "HTTP 403"
@@ -563,6 +580,31 @@
    "company_id": "ajmal-perfumes",
    "company_name": "Ajmal Perfumes",
    "note": "page empty or blocked"
+  },
+  {
+   "company_id": "al-jaber-group",
+   "company_name": "Al Jaber Group",
+   "note": "page empty or blocked"
+  },
+  {
+   "company_id": "al-maya-group",
+   "company_name": "Al Maya Group",
+   "note": "page empty or blocked"
+  },
+  {
+   "company_id": "aldar-properties",
+   "company_name": "Aldar Properties",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "alpha-dhabi-holding",
+   "company_name": "Alpha Dhabi Holding",
+   "note": "page empty or blocked"
+  },
+  {
+   "company_id": "alshaya-group",
+   "company_name": "Alshaya Group",
+   "note": "HTTP 403"
   },
   {
    "company_id": "alvarez-and-marsal",
@@ -585,11 +627,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "bank-of-sharjah",
-   "company_name": "Bank of Sharjah",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "bayer",
    "company_name": "Bayer",
    "note": "HTTP 403"
@@ -607,7 +644,7 @@
   {
    "company_id": "biogen",
    "company_name": "Biogen",
-   "note": "page empty or blocked"
+   "note": "HTTP 429"
   },
   {
    "company_id": "boehringer-ingelheim",
@@ -630,6 +667,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "cae",
+   "company_name": "CAE",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "cma-cgm",
    "company_name": "CMA CGM",
    "note": "HTTP 403"
@@ -637,11 +679,6 @@
   {
    "company_id": "cargill",
    "company_name": "Cargill",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "choithrams",
-   "company_name": "Choithrams",
    "note": "HTTP 403"
   },
   {
@@ -660,8 +697,8 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "crowe-uae",
-   "company_name": "Crowe UAE",
+   "company_id": "cummins",
+   "company_name": "Cummins",
    "note": "HTTP 403"
   },
   {
@@ -720,8 +757,33 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "elsewedy-electric",
+   "company_name": "Elsewedy Electric",
+   "note": "page empty or blocked"
+  },
+  {
    "company_id": "emax",
    "company_name": "Emax",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "emirates-insurance-company",
+   "company_name": "Emirates Insurance Company",
+   "note": "page empty or blocked"
+  },
+  {
+   "company_id": "emircom",
+   "company_name": "Emircom",
+   "note": "page empty or blocked"
+  },
+  {
+   "company_id": "emrill",
+   "company_name": "Emrill",
+   "note": "page empty or blocked"
+  },
+  {
+   "company_id": "ericsson-uae",
+   "company_name": "Ericsson UAE",
    "note": "HTTP 403"
   },
   {
@@ -730,13 +792,18 @@
    "note": "page empty or blocked"
   },
   {
+   "company_id": "gac-gulf-agency-company",
+   "company_name": "GAC (Gulf Agency Company)",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "gallagher-arthur-j-gallagher",
    "company_name": "Gallagher (Arthur J. Gallagher)",
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gate-gourmet-uae",
-   "company_name": "Gate Gourmet UAE",
+   "company_id": "gulf-drug",
+   "company_name": "Gulf Drug",
    "note": "page empty or blocked"
   },
   {
@@ -770,6 +837,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "imt-dubai-institute-of-management-technology",
+   "company_name": "IMT Dubai (Institute of Management Technology)",
+   "note": "page empty or blocked"
+  },
+  {
    "company_id": "irena",
    "company_name": "IRENA (International Renewable Energy Agency)",
    "note": "HTTP 403"
@@ -795,6 +867,11 @@
    "note": "HTTP 429"
   },
   {
+   "company_id": "joyalukkas",
+   "company_name": "Joyalukkas",
+   "note": "page empty or blocked"
+  },
+  {
    "company_id": "jumeirah-golf-estates",
    "company_name": "Jumeirah Golf Estates",
    "note": "HTTP 403"
@@ -805,6 +882,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "kanoo-group",
+   "company_name": "Kanoo Group",
+   "note": "page empty or blocked"
+  },
+  {
    "company_id": "khansaheb-civil-engineering",
    "company_name": "Khansaheb Civil Engineering",
    "note": "page empty or blocked"
@@ -813,6 +895,11 @@
    "company_id": "kimberly-clark-middle-east",
    "company_name": "Kimberly-Clark Middle East",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "lg-electronics",
+   "company_name": "LG Electronics",
+   "note": "page empty or blocked"
   },
   {
    "company_id": "llh-hospital",
@@ -853,11 +940,6 @@
    "company_id": "mohammed-bin-rashid-al-maktoum-global-initiatives",
    "company_name": "Mohammed bin Rashid Al Maktoum Global Initiatives",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "nov",
-   "company_name": "NOV",
-   "note": "HTTP 429"
   },
   {
    "company_id": "nakheel",
@@ -915,8 +997,18 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "perkins-will",
+   "company_name": "Perkins&Will",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "pfizer",
    "company_name": "Pfizer",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "rak-hospital",
+   "company_name": "RAK Hospital",
    "note": "HTTP 403"
   },
   {
@@ -928,6 +1020,11 @@
    "company_id": "rayna-tours",
    "company_name": "Rayna Tours",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "redington-gulf",
+   "company_name": "Redington Gulf",
+   "note": "page empty or blocked"
   },
   {
    "company_id": "rockwell-automation",
@@ -965,6 +1062,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "saudi-german-health",
+   "company_name": "Saudi German Health",
+   "note": "page empty or blocked"
+  },
+  {
    "company_id": "schneider-electric",
    "company_name": "Schneider Electric",
    "note": "HTTP 403"
@@ -972,6 +1074,11 @@
   {
    "company_id": "schneider-electric-middle-east",
    "company_name": "Schneider Electric Middle East",
+   "note": "HTTP 403"
+  },
+  {
+   "company_id": "shangri-la-group",
+   "company_name": "Shangri-La Group",
    "note": "HTTP 403"
   },
   {
@@ -988,6 +1095,11 @@
    "company_id": "six-senses-hotels-resorts-spas",
    "company_name": "Six Senses Hotels Resorts Spas",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "sorbonne-university-abu-dhabi",
+   "company_name": "Sorbonne University Abu Dhabi",
+   "note": "page empty or blocked"
   },
   {
    "company_id": "space42",
@@ -1010,14 +1122,14 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "thomson-reuters-middle-east",
-   "company_name": "Thomson Reuters Middle East",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "thuraya",
    "company_name": "Thuraya",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "tristar-group",
+   "company_name": "Tristar Group",
+   "note": "page empty or blocked"
   },
   {
    "company_id": "virgin-mobile-uae",
@@ -1038,33 +1150,28 @@
    "company_id": "weatherford",
    "company_name": "Weatherford",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "wio-bank",
-   "company_name": "Wio Bank",
-   "note": "HTTP 403"
   }
  ],
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 79
+   "n": 84
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 27
-  },
-  {
-   "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
-   "n": 21
-  },
-  {
-   "note": "HTTP 404",
-   "n": 19
+   "n": 30
   },
   {
    "note": "page empty or blocked",
-   "n": 11
+   "n": 26
+  },
+  {
+   "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
+   "n": 22
+  },
+  {
+   "note": "HTTP 404",
+   "n": 18
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
@@ -1072,14 +1179,14 @@
   },
   {
    "note": "HTTP 429",
-   "n": 8
-  },
-  {
-   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
-   "n": 4
+   "n": 7
   },
   {
    "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
+   "n": 4
+  },
+  {
+   "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
    "n": 4
   },
   {
@@ -1087,23 +1194,23 @@
    "n": 3
   },
   {
-   "note": "page.evaluate: Execution context was des",
+   "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
    "n": 2
   },
   {
-   "note": "page.goto: net::ERR_CERT_DATE_INVALID at",
-   "n": 2
+   "note": "HTTP 500",
+   "n": 1
+  },
+  {
+   "note": "HTTP 401",
+   "n": 1
   },
   {
    "note": "HTTP 406",
    "n": 1
   },
   {
-   "note": "HTTP 521",
-   "n": 1
-  },
-  {
-   "note": "HTTP 471",
+   "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
    "n": 1
   }
  ]
