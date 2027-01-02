@@ -1,16 +1,16 @@
 {
- "generated": "2027-01-02T12:17:57.683Z",
+ "generated": "2027-01-02T17:17:25.966Z",
  "scan_by_day": [
   {
    "d": "2027-01-02T00:00:00.000Z",
    "total": 1085,
-   "ok": 876,
-   "failed": 209
+   "ok": 885,
+   "failed": 200
   }
  ],
  "last_scan": [
   {
-   "max": "2027-01-02T12:17:56.222Z"
+   "max": "2027-01-02T17:17:24.229Z"
   }
  ],
  "unreviewed": [
@@ -21,7 +21,7 @@
  "candidates_by_day": [
   {
    "d": "2027-01-02T00:00:00.000Z",
-   "n": 2
+   "n": 4
   },
   {
    "d": "2027-01-01T00:00:00.000Z",
@@ -78,13 +78,13 @@
  ],
  "reviewed_old_unreviewed": [
   {
-   "oldest_unreviewed": "2027-01-02T11:07:54.793Z"
+   "oldest_unreviewed": "2027-01-02T16:05:20.289Z"
   }
  ],
  "seen_jobs_by_status": [
   {
    "status": "skipped",
-   "n": 4542
+   "n": 4544
   },
   {
    "status": "active",
@@ -307,12 +307,6 @@
    "note": "page.goto: net::ERR_CERT_DATE_INVALID at https://c"
   },
   {
-   "company_id": "danube-properties",
-   "company_name": "Danube Properties",
-   "url": "https://www.danubeproperties.com/careers",
-   "note": "HTTP 404"
-  },
-  {
    "company_id": "depa-group",
    "company_name": "Depa Group",
    "url": "https://www.depa.com/careers",
@@ -485,6 +479,12 @@
    "company_name": "National Bank of Fujairah",
    "url": "https://careers.nbf.ae/",
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://c"
+  },
+  {
+   "company_id": "national-paints",
+   "company_name": "National Paints",
+   "url": "https://www.national-paints.com/careers",
+   "note": "page.goto: net::ERR_CONNECTION_CLOSED at https://w"
   },
   {
    "company_id": "nyuad",
@@ -661,28 +661,8 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "commercial-bank-dubai",
-   "company_name": "Commercial Bank of Dubai (CBD)",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "compass-group-middle-east",
    "company_name": "Compass Group Middle East",
-   "note": "page empty or blocked"
-  },
-  {
-   "company_id": "crowe-uae",
-   "company_name": "Crowe UAE",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "cummins",
-   "company_name": "Cummins",
-   "note": "HTTP 403"
-  },
-  {
-   "company_id": "dewa",
-   "company_name": "DEWA (Dubai Electricity & Water)",
    "note": "page empty or blocked"
   },
   {
@@ -691,8 +671,8 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "dubai-college",
-   "company_name": "Dubai College",
+   "company_id": "dubai-airports",
+   "company_name": "Dubai Airports",
    "note": "HTTP 403"
   },
   {
@@ -751,11 +731,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "ericsson-uae",
-   "company_name": "Ericsson UAE",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "g4s-uae",
    "company_name": "G4S UAE",
    "note": "page empty or blocked"
@@ -766,14 +741,9 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "gate-gourmet-uae",
-   "company_name": "Gate Gourmet UAE",
-   "note": "HTTP 429"
-  },
-  {
-   "company_id": "gilead-sciences",
-   "company_name": "Gilead Sciences",
-   "note": "HTTP 429"
+   "company_id": "gold-s-gym-uae",
+   "company_name": "Gold's Gym UAE",
+   "note": "HTTP 403"
   },
   {
    "company_id": "habib-bank-ag-zurich",
@@ -821,16 +791,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "ipsen",
-   "company_name": "Ipsen",
-   "note": "HTTP 429"
-  },
-  {
-   "company_id": "jotun-uae",
-   "company_name": "Jotun UAE",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "jumeirah-golf-estates",
    "company_name": "Jumeirah Golf Estates",
    "note": "HTTP 403"
@@ -839,6 +799,11 @@
    "company_id": "kezad",
    "company_name": "KEZAD",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "kone-middle-east",
+   "company_name": "KONE Middle East",
+   "note": "page empty or blocked"
   },
   {
    "company_id": "khansaheb-civil-engineering",
@@ -951,11 +916,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "rtx-raytheon",
-   "company_name": "RTX (Raytheon)",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "rasasi-perfumes",
    "company_name": "Rasasi Perfumes",
    "note": "page empty or blocked"
@@ -969,6 +929,11 @@
    "company_id": "rockwell-automation",
    "company_name": "Rockwell Automation",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "smec",
+   "company_name": "SMEC",
+   "note": "HTTP 429"
   },
   {
    "company_id": "starzplay",
@@ -1011,11 +976,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "shangri-la-group",
-   "company_name": "Shangri-La Group",
-   "note": "HTTP 403"
-  },
-  {
    "company_id": "sharaf-dg",
    "company_name": "Sharaf DG",
    "note": "HTTP 403"
@@ -1041,11 +1001,6 @@
    "note": "HTTP 403"
   },
   {
-   "company_id": "svitzer",
-   "company_name": "Svitzer",
-   "note": "HTTP 429"
-  },
-  {
    "company_id": "tuv-sud-middle-east",
    "company_name": "TUV SUD Middle East",
    "note": "HTTP 403"
@@ -1059,6 +1014,11 @@
    "company_id": "thuraya",
    "company_name": "Thuraya",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "united-arab-bank",
+   "company_name": "United Arab Bank",
+   "note": "page empty or blocked"
   },
   {
    "company_id": "virgin-mobile-uae",
@@ -1079,21 +1039,16 @@
    "company_id": "weatherford",
    "company_name": "Weatherford",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "wood-wood-group",
-   "company_name": "Wood (Wood Group)",
-   "note": "HTTP 403"
   }
  ],
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 85
+   "n": 79
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 30
+   "n": 31
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
@@ -1101,31 +1056,27 @@
   },
   {
    "note": "HTTP 404",
-   "n": 19
+   "n": 18
+  },
+  {
+   "note": "page empty or blocked",
+   "n": 11
   },
   {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
    "n": 10
   },
   {
-   "note": "page empty or blocked",
-   "n": 10
-  },
-  {
    "note": "HTTP 429",
-   "n": 10
-  },
-  {
-   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
-   "n": 4
+   "n": 6
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
    "n": 4
   },
   {
-   "note": "page.evaluate: Execution context was des",
-   "n": 3
+   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
+   "n": 4
   },
   {
    "note": "HTTP 503",
@@ -1136,7 +1087,11 @@
    "n": 2
   },
   {
-   "note": "HTTP 500",
+   "note": "HTTP 410",
+   "n": 1
+  },
+  {
+   "note": "HTTP 401",
    "n": 1
   },
   {
@@ -1144,7 +1099,7 @@
    "n": 1
   },
   {
-   "note": "HTTP 521",
+   "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
    "n": 1
   }
  ]
