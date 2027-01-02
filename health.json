@@ -1,16 +1,16 @@
 {
- "generated": "2027-01-01T22:25:31.789Z",
+ "generated": "2027-01-02T12:17:57.683Z",
  "scan_by_day": [
   {
-   "d": "2027-01-01T00:00:00.000Z",
+   "d": "2027-01-02T00:00:00.000Z",
    "total": 1085,
-   "ok": 892,
-   "failed": 193
+   "ok": 876,
+   "failed": 209
   }
  ],
  "last_scan": [
   {
-   "max": "2027-01-01T22:25:30.276Z"
+   "max": "2027-01-02T12:17:56.222Z"
   }
  ],
  "unreviewed": [
@@ -19,6 +19,10 @@
   }
  ],
  "candidates_by_day": [
+  {
+   "d": "2027-01-02T00:00:00.000Z",
+   "n": 2
+  },
   {
    "d": "2027-01-01T00:00:00.000Z",
    "n": 4
@@ -70,25 +74,21 @@
   {
    "d": "2026-12-20T00:00:00.000Z",
    "n": 1
-  },
-  {
-   "d": "2026-12-19T00:00:00.000Z",
-   "n": 4
   }
  ],
  "reviewed_old_unreviewed": [
   {
-   "oldest_unreviewed": "2027-01-01T17:52:47.587Z"
+   "oldest_unreviewed": "2027-01-02T11:07:54.793Z"
   }
  ],
  "seen_jobs_by_status": [
   {
    "status": "skipped",
-   "n": 4540
+   "n": 4542
   },
   {
    "status": "active",
-   "n": 45
+   "n": 46
   },
   {
    "status": "new",
@@ -96,7 +96,7 @@
   },
   {
    "status": "deleted",
-   "n": 46
+   "n": 47
   }
  ],
  "recent_active": [
@@ -117,13 +117,13 @@
   },
   {
    "company_name": "Apparel Group",
-   "job_title": "Executive - L&D",
-   "posted_date": "2026-11-30T00:00:00.000Z"
+   "job_title": "Executive - Talent & Performance",
+   "posted_date": "2026-12-22T00:00:00.000Z"
   },
   {
    "company_name": "Apparel Group",
-   "job_title": "Executive - Talent & Performance",
-   "posted_date": "2026-12-22T00:00:00.000Z"
+   "job_title": "Executive - L&D",
+   "posted_date": "2026-11-30T00:00:00.000Z"
   },
   {
    "company_name": "AstraZeneca",
@@ -147,8 +147,8 @@
   },
   {
    "company_name": "Confidential",
-   "job_title": "Learning and Development Manager",
-   "posted_date": "2026-12-21T00:00:00.000Z"
+   "job_title": "Talent Development Executive",
+   "posted_date": "2026-12-18T00:00:00.000Z"
   },
   {
    "company_name": "Confidential",
@@ -157,8 +157,8 @@
   },
   {
    "company_name": "Confidential",
-   "job_title": "Talent Development Executive",
-   "posted_date": "2026-12-18T00:00:00.000Z"
+   "job_title": "Learning and Development Manager",
+   "posted_date": "2026-12-21T00:00:00.000Z"
   },
   {
    "company_name": "Dubai Holding Community Management",
@@ -181,6 +181,11 @@
    "posted_date": "2026-12-16T00:00:00.000Z"
   },
   {
+   "company_name": "GMG",
+   "job_title": "Learning And Development Specialist",
+   "posted_date": "2026-12-21T00:00:00.000Z"
+  },
+  {
    "company_name": "Gastronomica ME",
    "job_title": "Regional Learning and Development Manager",
    "posted_date": "2026-12-16T00:00:00.000Z"
@@ -191,19 +196,14 @@
    "posted_date": "2026-12-24T00:00:00.000Z"
   },
   {
-   "company_name": "Hilton",
-   "job_title": "Learning & Development Executive",
-   "posted_date": "2026-12-24T00:00:00.000Z"
-  },
-  {
-   "company_name": "Hilton UAE",
-   "job_title": "Learning & Development Executive",
-   "posted_date": "2026-12-24T00:00:00.000Z"
-  },
-  {
    "company_name": "Hilton UAE",
    "job_title": "Director of Learning & Development | The Mangroves Abu Dhabi, LXR Hotels & Resorts",
    "posted_date": "2026-12-25T00:00:00.000Z"
+  },
+  {
+   "company_name": "Hilton UAE",
+   "job_title": "Learning & Development Executive",
+   "posted_date": "2026-12-24T00:00:00.000Z"
   },
   {
    "company_name": "IHG Hotels & Resorts UAE",
@@ -241,14 +241,14 @@
    "posted_date": "2026-12-11T00:00:00.000Z"
   },
   {
+   "company_name": "RTC1 Recruitment Services",
+   "job_title": "Learning and Development Manager",
+   "posted_date": "2026-12-31T00:00:00.000Z"
+  },
+  {
    "company_name": "Richemont",
    "job_title": "HR Business Partner - 12 Months FTC",
    "posted_date": "2026-12-29T00:00:00.000Z"
-  },
-  {
-   "company_name": "Rixos Hotels",
-   "job_title": "People and Development Manager",
-   "posted_date": "2026-12-22T00:00:00.000Z"
   }
  ],
  "dead_links": [
@@ -487,12 +487,6 @@
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://c"
   },
   {
-   "company_id": "national-paints",
-   "company_name": "National Paints",
-   "url": "https://www.national-paints.com/careers",
-   "note": "page.goto: net::ERR_CONNECTION_CLOSED at https://w"
-  },
-  {
    "company_id": "nyuad",
    "company_name": "New York University Abu Dhabi (NYUAD)",
    "url": "https://abudhabi-nyu.icims.com/",
@@ -617,6 +611,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "biogen",
+   "company_name": "Biogen",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "boehringer-ingelheim",
    "company_name": "Boehringer Ingelheim",
    "note": "page empty or blocked"
@@ -662,6 +661,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "commercial-bank-dubai",
+   "company_name": "Commercial Bank of Dubai (CBD)",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "compass-group-middle-east",
    "company_name": "Compass Group Middle East",
    "note": "page empty or blocked"
@@ -677,9 +681,19 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "dewa",
+   "company_name": "DEWA (Dubai Electricity & Water)",
+   "note": "page empty or blocked"
+  },
+  {
    "company_id": "decathlon-uae",
    "company_name": "Decathlon UAE",
    "note": "page empty or blocked"
+  },
+  {
+   "company_id": "dubai-college",
+   "company_name": "Dubai College",
+   "note": "HTTP 403"
   },
   {
    "company_id": "dubai-department-of-economy-and-tourism-det",
@@ -737,6 +751,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "ericsson-uae",
+   "company_name": "Ericsson UAE",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "g4s-uae",
    "company_name": "G4S UAE",
    "note": "page empty or blocked"
@@ -747,9 +766,14 @@
    "note": "page empty or blocked"
   },
   {
-   "company_id": "ghantoot-group",
-   "company_name": "Ghantoot Group",
-   "note": "page empty or blocked"
+   "company_id": "gate-gourmet-uae",
+   "company_name": "Gate Gourmet UAE",
+   "note": "HTTP 429"
+  },
+  {
+   "company_id": "gilead-sciences",
+   "company_name": "Gilead Sciences",
+   "note": "HTTP 429"
   },
   {
    "company_id": "habib-bank-ag-zurich",
@@ -795,6 +819,16 @@
    "company_id": "invest-bank",
    "company_name": "Invest Bank",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "ipsen",
+   "company_name": "Ipsen",
+   "note": "HTTP 429"
+  },
+  {
+   "company_id": "jotun-uae",
+   "company_name": "Jotun UAE",
+   "note": "HTTP 429"
   },
   {
    "company_id": "jumeirah-golf-estates",
@@ -917,6 +951,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "rtx-raytheon",
+   "company_name": "RTX (Raytheon)",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "rasasi-perfumes",
    "company_name": "Rasasi Perfumes",
    "note": "page empty or blocked"
@@ -972,6 +1011,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "shangri-la-group",
+   "company_name": "Shangri-La Group",
+   "note": "HTTP 403"
+  },
+  {
    "company_id": "sharaf-dg",
    "company_name": "Sharaf DG",
    "note": "HTTP 403"
@@ -997,6 +1041,11 @@
    "note": "HTTP 403"
   },
   {
+   "company_id": "svitzer",
+   "company_name": "Svitzer",
+   "note": "HTTP 429"
+  },
+  {
    "company_id": "tuv-sud-middle-east",
    "company_name": "TUV SUD Middle East",
    "note": "HTTP 403"
@@ -1010,11 +1059,6 @@
    "company_id": "thuraya",
    "company_name": "Thuraya",
    "note": "HTTP 403"
-  },
-  {
-   "company_id": "united-arab-bank",
-   "company_name": "United Arab Bank",
-   "note": "page empty or blocked"
   },
   {
    "company_id": "virgin-mobile-uae",
@@ -1035,16 +1079,21 @@
    "company_id": "weatherford",
    "company_name": "Weatherford",
    "note": "HTTP 403"
+  },
+  {
+   "company_id": "wood-wood-group",
+   "company_name": "Wood (Wood Group)",
+   "note": "HTTP 403"
   }
  ],
  "fail_notes": [
   {
    "note": "HTTP 403",
-   "n": 79
+   "n": 85
   },
   {
    "note": "page.goto: Timeout 30000ms exceeded.\nCal",
-   "n": 27
+   "n": 30
   },
   {
    "note": "page.goto: net::ERR_NAME_NOT_RESOLVED at",
@@ -1055,24 +1104,28 @@
    "n": 19
   },
   {
-   "note": "page empty or blocked",
-   "n": 11
-  },
-  {
    "note": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
    "n": 10
+  },
+  {
+   "note": "page empty or blocked",
+   "n": 10
+  },
+  {
+   "note": "HTTP 429",
+   "n": 10
+  },
+  {
+   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
+   "n": 4
   },
   {
    "note": "page.goto: net::ERR_CERT_COMMON_NAME_INV",
    "n": 4
   },
   {
-   "note": "HTTP 429",
-   "n": 4
-  },
-  {
-   "note": "page.goto: net::ERR_SSL_UNRECOGNIZED_NAM",
-   "n": 4
+   "note": "page.evaluate: Execution context was des",
+   "n": 3
   },
   {
    "note": "HTTP 503",
@@ -1083,15 +1136,11 @@
    "n": 2
   },
   {
-   "note": "HTTP 406",
-   "n": 1
-  },
-  {
-   "note": "page.goto: net::ERR_CONNECTION_CLOSED at",
-   "n": 1
-  },
-  {
    "note": "HTTP 500",
+   "n": 1
+  },
+  {
+   "note": "HTTP 406",
    "n": 1
   },
   {
